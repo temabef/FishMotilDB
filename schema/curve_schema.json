@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/temabef/FishMotilDB/schema/curve_schema.json",
+  "title": "FishMotilDB Curve Record",
+  "description": "Schema for a single fish sperm motility time-course curve in FishMotilDB.",
+  "type": "object",
+  "required": [
+    "curve_id",
+    "species_latin",
+    "species_common",
+    "treatment_category",
+    "treatment_name",
+    "motility_method",
+    "sperm_state",
+    "time_unit",
+    "time_points",
+    "motility_pct",
+    "motility_type",
+    "source_doi",
+    "source_figure",
+    "extraction_method",
+    "curator",
+    "quality_flag"
+  ],
+  "properties": {
+    "curve_id": {
+      "type": "string",
+      "description": "Unique identifier for this curve. Format: species_treatment_doisuffix_year_NNN",
+      "pattern": "^[a-z0-9_]+$"
+    },
+    "species_latin": {
+      "type": "string",
+      "description": "Scientific name of the fish species.",
+      "examples": ["Danio rerio", "Rhodeus ocellatus"]
+    },
+    "species_common": {
+      "type": "string",
+      "description": "Common name of the fish species.",
+      "examples": ["zebrafish", "rosy bitterling"]
+    },
+    "treatment_category": {
+      "type": "string",
+      "description": "Broad category of the treatment applied.",
+      "enum": ["control", "antioxidant", "cryoprotectant", "pollutant", "osmolality", "other"]
+    },
+    "treatment_name": {
+      "type": "string",
+      "description": "Specific name of the treatment or compound. Use 'none' for controls.",
+      "examples": ["vitamin E", "DMSO", "none"]
+    },
+    "treatment_conc": {
+      "type": ["number", "null"],
+      "description": "Concentration of the treatment. Null for controls or if not reported.",
+      "minimum": 0
+    },
+    "treatment_conc_unit": {
+      "type": ["string", "null"],
+      "description": "Unit of the treatment concentration.",
+      "examples": ["mM", "mg/L", "%", "µM"]
+    },
+    "activation_medium": {
+      "type": ["string", "null"],
+      "description": "The medium used to activate sperm motility.",
+      "examples": ["freshwater", "seawater", "Ringer's solution"]
+    },
+    "temperature_c": {
+      "type": ["number", "null"],
+      "description": "Temperature in degrees Celsius during the experiment.",
+      "minimum": 0,
+      "maximum": 45
+    },
+    "osmolality_mosm": {
+      "type": ["number", "null"],
+      "description": "Osmolality in mOsm/kg of the activation medium.",
+      "minimum": 0
+    },
+    "ph": {
+      "type": ["number", "null"],
+      "description": "pH of the activation medium.",
+      "minimum": 0,
+      "maximum": 14
+    },
+    "motility_method": {
+      "type": "string",
+      "description": "Method used to measure sperm motility.",
+      "enum": ["CASA", "visual", "other"]
+    },
+    "sperm_state": {
+      "type": "string",
+      "description": "State of the sperm at time of measurement.",
+      "enum": ["fresh", "cryopreserved", "post-thaw"]
+    },
+    "time_unit": {
+      "type": "string",
+      "description": "Unit of the time points.",
+      "enum": ["seconds", "minutes"]
+    },
+    "time_points": {
+      "type": "array",
+      "description": "Array of time values at which motility was measured.",
+      "items": {
+        "type": "number",
+        "minimum": 0
+      },
+      "minItems": 2
+    },
+    "motility_pct": {
+      "type": "array",
+      "description": "Array of motility percentages corresponding to each time point.",
+      "items": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 100
+      },
+      "minItems": 2
+    },
+    "motility_type": {
+      "type": "string",
+      "description": "Type of motility measured.",
+      "enum": ["total", "progressive", "rapid"]
+    },
+    "source_doi": {
+      "type": "string",
+      "description": "DOI of the source publication. Use 'unpublished_labname_year' for unpublished lab data."
+    },
+    "source_figure": {
+      "type": "string",
+      "description": "Figure or table number from which the data was extracted.",
+      "examples": ["Fig. 3A", "Table 2", "Supplementary Fig. S1"]
+    },
+    "extraction_method": {
+      "type": "string",
+      "description": "How the data was extracted from the source.",
+      "enum": ["webplotdigitizer", "tabular", "author_provided"]
+    },
+    "curator": {
+      "type": "string",
+      "description": "Name or identifier of the person who curated this curve."
+    },
+    "quality_flag": {
+      "type": "string",
+      "description": "Quality assessment of the extracted data.",
+      "enum": ["verified", "unverified", "low_confidence"]
+    },
+    "notes": {
+      "type": ["string", "null"],
+      "description": "Free-text notes about the curve, assumptions, or data quality issues."
+    }
+  },
+  "additionalProperties": false
+}

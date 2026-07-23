@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use FishMotilDB in your research, please cite it as below."
+type: software
+title: "FishMotilDB: A Curated Database of Fish Sperm Motility Curves"
+authors:
+  - family-names: "Kolawole"
+    given-names: "Temi"
+    orcid: ""  # TODO: Add your ORCID
+repository-code: "https://github.com/temabef/FishMotilDB"
+license: MIT
+version: 0.0.1
+date-released: "2026-07-23"
+keywords:
+  - aquaculture
+  - fish sperm
+  - motility
+  - spermatology
+  - CASA
+  - dose-response
+  - meta-analysis
+  - cryopreservation
+abstract: >-
+  FishMotilDB is a curated, open-access database of fish sperm motility
+  time-course curves, coupled with a Python package and interactive web
+  dashboard for exploration, curve fitting, and dose-response meta-analysis.
+  The database contains standardised motility decline curves extracted from
+  published literature and contributed lab data across multiple fish species,
+  treatments, and experimental conditions.
