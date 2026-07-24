@@ -1,0 +1,34 @@
+{
+  "curve_id": "s10544_015_9957_6_fig4c_microfluidic_activat",
+  "species_latin": "Danio rerio",
+  "species_common": "Zebrafish",
+  "treatment_category": "control",
+  "treatment_name": "Microfluidic Activation",
+  "motility_method": "CASA",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    14.08,
+    27.15,
+    40.34,
+    53.48,
+    66.69,
+    79.89
+  ],
+  "motility_pct": [
+    36.63,
+    25.56,
+    12.34,
+    6.09,
+    2.08,
+    2.74
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1007/s10544-015-9957-6",
+  "source_authors": "Scherr T, Knapp GL, Guitreau A, Park DS, Tiersch T, Nandakumar K, Monroe WT.",
+  "source_year": 2015,
+  "source_figure": "Fig4c",
+  "extraction_method": "webplotdigitizer",
+  "curator": "skolawole",
+  "quality_flag": "unverified"
+}

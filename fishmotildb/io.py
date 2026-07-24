@@ -10,7 +10,7 @@ import json
 import os
 from dataclasses import dataclass, field
 from pathlib import Path
-from typing import Any
+from typing import Any, Optional
 
 import pandas as pd
 from jsonschema import Draft202012Validator, ValidationError
@@ -43,6 +43,8 @@ class CurveRecord:
     extraction_method: str
     curator: str
     quality_flag: str
+    source_authors: Optional[str] = None
+    source_year: Optional[int] = None
     treatment_conc: float | None = None
     treatment_conc_unit: str | None = None
     activation_medium: str | None = None

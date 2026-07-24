@@ -54,3 +54,5 @@ htmlcov/
 # Data (keep raw/ and compiled/ tracked, but ignore large temp files)
 data/temp/
 *.tmp
+tmp/
+output/

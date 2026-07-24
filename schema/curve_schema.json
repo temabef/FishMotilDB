@@ -123,6 +123,14 @@
       "type": "string",
       "description": "DOI of the source publication. Use 'unpublished_labname_year' for unpublished lab data."
     },
+    "source_authors": {
+      "type": ["string", "null"],
+      "description": "Authors of the source publication."
+    },
+    "source_year": {
+      "type": ["number", "null"],
+      "description": "Publication year."
+    },
     "source_figure": {
       "type": "string",
       "description": "Figure or table number from which the data was extracted.",

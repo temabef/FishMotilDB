@@ -5,10 +5,10 @@ This document describes how motility curves in FishMotilDB are collected, digiti
 ## Scope
 
 ### Species
-Initial scope: **[TO BE DEFINED — insert your chosen MVP species here]**
+Initial scope: **Zebrafish (*Danio rerio*)**
 
 ### Treatment Categories
-Initial scope: **[TO BE DEFINED — insert your chosen treatment category]**
+Initial scope: **Cryopreservation / Post-thaw treatments**
 
 ### Inclusion Criteria
 

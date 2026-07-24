@@ -51,6 +51,13 @@ dev = [
     "pytest>=7.0",
     "pytest-cov>=4.0",
 ]
+extraction = [
+    "playwright",
+    "pdf2image",
+    "opencv-python",
+    "requests",
+]
+
 
 [project.urls]
 Homepage = "https://github.com/temabef/FishMotilDB"
