@@ -107,7 +107,7 @@ If you use FishMotilDB in your research, please cite:
 ```bibtex
 @software{fishmotildb,
   title = {FishMotilDB: A Curated Database of Fish Sperm Motility Curves},
-  author = {Kolawole, Temi},
+  author = {Kolawole, Saheed Oluwasola},
   year = {2026},
   url = {https://github.com/temabef/FishMotilDB}
 }
