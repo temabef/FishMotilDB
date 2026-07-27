@@ -1,0 +1,32 @@
+{
+  "curve_id": "ijms24087035_fig4a_fresh_diabetic",
+  "species_latin": "Danio rerio",
+  "species_common": "Zebrafish",
+  "treatment_category": "disease_model",
+  "treatment_name": "Fresh Diabetic",
+  "motility_method": "CASA",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    16.33,
+    27.24,
+    38.15,
+    48.98,
+    59.88
+  ],
+  "motility_pct": [
+    43.81,
+    38.53,
+    28.0,
+    20.07,
+    14.49
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.3390/ijms24087035",
+  "source_authors": "Diogo P, Martins G, Simão M, Marreiros A, Eufrásio AC, Cabrita E, Gavaia PJ.",
+  "source_year": 2023,
+  "source_figure": "Fig4A",
+  "extraction_method": "webplotdigitizer",
+  "curator": "skolawole",
+  "quality_flag": "unverified"
+}

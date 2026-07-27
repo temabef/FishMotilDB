@@ -1,0 +1,26 @@
+{
+  "curve_id": "ani11061558_fig3a_pooled_e400",
+  "species_latin": "Danio rerio",
+  "species_common": "Zebrafish",
+  "treatment_category": "extender",
+  "treatment_name": "Pooled E400",
+  "motility_method": "CASA",
+  "sperm_state": "fresh",
+  "time_unit": "hours",
+  "time_points": [
+    13.64,
+    23.12
+  ],
+  "motility_pct": [
+    6.09,
+    0.07
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.3390/ani11061558",
+  "source_authors": "Cheng Y, Franěk R, Rodina M, Xin M, Cosson J, Zhang S, Linhart O.",
+  "source_year": 2021,
+  "source_figure": "Fig3A",
+  "extraction_method": "webplotdigitizer",
+  "curator": "skolawole",
+  "quality_flag": "unverified"
+}

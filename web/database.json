@@ -1,0 +1,498 @@
+[
+  {
+    "curve_id": "ani11061558_fig2a_e400_extender",
+    "species_latin": "Danio rerio",
+    "species_common": "Zebrafish",
+    "treatment_category": "extender",
+    "treatment_name": "E400 Extender",
+    "motility_method": "CASA",
+    "sperm_state": "fresh",
+    "time_unit": "hours",
+    "time_points": [
+      9.85,
+      16.52,
+      23.21
+    ],
+    "motility_pct": [
+      56.6,
+      36.8,
+      6.6
+    ],
+    "motility_type": "progressive",
+    "source_doi": "10.3390/ani11061558",
+    "source_authors": "Cheng Y, Fran\u011bk R, Rodina M, Xin M, Cosson J, Zhang S, Linhart O.",
+    "source_year": 2021,
+    "source_figure": "Fig2A",
+    "extraction_method": "webplotdigitizer",
+    "curator": "skolawole",
+    "quality_flag": "unverified"
+  },
+  {
+    "curve_id": "ani11061558_fig2a_kurokura_extender",
+    "species_latin": "Danio rerio",
+    "species_common": "Zebrafish",
+    "treatment_category": "extender",
+    "treatment_name": "Kurokura Extender",
+    "motility_method": "CASA",
+    "sperm_state": "fresh",
+    "time_unit": "hours",
+    "time_points": [
+      11.52,
+      18.18,
+      24.83
+    ],
+    "motility_pct": [
+      51.95,
+      20.05,
+      0.68
+    ],
+    "motility_type": "progressive",
+    "source_doi": "10.3390/ani11061558",
+    "source_authors": "Cheng Y, Fran\u011bk R, Rodina M, Xin M, Cosson J, Zhang S, Linhart O.",
+    "source_year": 2021,
+    "source_figure": "Fig2A",
+    "extraction_method": "webplotdigitizer",
+    "curator": "skolawole",
+    "quality_flag": "unverified"
+  },
+  {
+    "curve_id": "ani11061558_fig3a_pooled_e400",
+    "species_latin": "Danio rerio",
+    "species_common": "Zebrafish",
+    "treatment_category": "extender",
+    "treatment_name": "Pooled E400",
+    "motility_method": "CASA",
+    "sperm_state": "fresh",
+    "time_unit": "hours",
+    "time_points": [
+      13.64,
+      23.12
+    ],
+    "motility_pct": [
+      6.09,
+      0.07
+    ],
+    "motility_type": "progressive",
+    "source_doi": "10.3390/ani11061558",
+    "source_authors": "Cheng Y, Fran\u011bk R, Rodina M, Xin M, Cosson J, Zhang S, Linhart O.",
+    "source_year": 2021,
+    "source_figure": "Fig3A",
+    "extraction_method": "webplotdigitizer",
+    "curator": "skolawole",
+    "quality_flag": "unverified"
+  },
+  {
+    "curve_id": "ani11061558_fig3a_pooled_kurokura",
+    "species_latin": "Danio rerio",
+    "species_common": "Zebrafish",
+    "treatment_category": "extender",
+    "treatment_name": "Pooled Kurokura",
+    "motility_method": "CASA",
+    "sperm_state": "fresh",
+    "time_unit": "hours",
+    "time_points": [
+      15.96,
+      24.83
+    ],
+    "motility_pct": [
+      2.85,
+      0.37
+    ],
+    "motility_type": "progressive",
+    "source_doi": "10.3390/ani11061558",
+    "source_authors": "Cheng Y, Fran\u011bk R, Rodina M, Xin M, Cosson J, Zhang S, Linhart O.",
+    "source_year": 2021,
+    "source_figure": "Fig3A",
+    "extraction_method": "webplotdigitizer",
+    "curator": "skolawole",
+    "quality_flag": "unverified"
+  },
+  {
+    "curve_id": "ani11061558_fig3b_individual_e400",
+    "species_latin": "Danio rerio",
+    "species_common": "Zebrafish",
+    "treatment_category": "extender",
+    "treatment_name": "Individual E400",
+    "motility_method": "CASA",
+    "sperm_state": "fresh",
+    "time_unit": "hours",
+    "time_points": [
+      13.56,
+      22.81
+    ],
+    "motility_pct": [
+      23.31,
+      0.84
+    ],
+    "motility_type": "progressive",
+    "source_doi": "10.3390/ani11061558",
+    "source_authors": "Cheng Y, Fran\u011bk R, Rodina M, Xin M, Cosson J, Zhang S, Linhart O.",
+    "source_year": 2021,
+    "source_figure": "Fig3B",
+    "extraction_method": "webplotdigitizer",
+    "curator": "skolawole",
+    "quality_flag": "unverified"
+  },
+  {
+    "curve_id": "ani11061558_fig3b_individual_kurokura",
+    "species_latin": "Danio rerio",
+    "species_common": "Zebrafish",
+    "treatment_category": "extender",
+    "treatment_name": "Individual Kurokura",
+    "motility_method": "CASA",
+    "sperm_state": "fresh",
+    "time_unit": "hours",
+    "time_points": [
+      15.86,
+      25.09
+    ],
+    "motility_pct": [
+      24.12,
+      0.82
+    ],
+    "motility_type": "progressive",
+    "source_doi": "10.3390/ani11061558",
+    "source_authors": "Cheng Y, Fran\u011bk R, Rodina M, Xin M, Cosson J, Zhang S, Linhart O.",
+    "source_year": 2021,
+    "source_figure": "Fig3B",
+    "extraction_method": "webplotdigitizer",
+    "curator": "skolawole",
+    "quality_flag": "unverified"
+  },
+  {
+    "curve_id": "ijms24087035_fig4a_cryopreserved_diabet",
+    "species_latin": "Danio rerio",
+    "species_common": "Zebrafish",
+    "treatment_category": "disease_model",
+    "treatment_name": "Cryopreserved Diabetic",
+    "motility_method": "CASA",
+    "sperm_state": "fresh",
+    "time_unit": "seconds",
+    "time_points": [
+      16.42,
+      27.26,
+      38.25,
+      49.1,
+      59.91
+    ],
+    "motility_pct": [
+      2.83,
+      9.56,
+      3.31,
+      0.93,
+      1.63
+    ],
+    "motility_type": "progressive",
+    "source_doi": "10.3390/ijms24087035",
+    "source_authors": "Diogo P, Martins G, Sim\u00e3o M, Marreiros A, Eufr\u00e1sio AC, Cabrita E, Gavaia PJ.",
+    "source_year": 2023,
+    "source_figure": "Fig4A",
+    "extraction_method": "webplotdigitizer",
+    "curator": "skolawole",
+    "quality_flag": "unverified"
+  },
+  {
+    "curve_id": "ijms24087035_fig4a_cryopreserved_untrea",
+    "species_latin": "Danio rerio",
+    "species_common": "Zebrafish",
+    "treatment_category": "disease_model",
+    "treatment_name": "Cryopreserved Untreated",
+    "motility_method": "CASA",
+    "sperm_state": "fresh",
+    "time_unit": "seconds",
+    "time_points": [
+      16.45,
+      27.35,
+      38.2,
+      49.09,
+      59.99
+    ],
+    "motility_pct": [
+      10.19,
+      7.63,
+      5.55,
+      6.0,
+      4.53
+    ],
+    "motility_type": "progressive",
+    "source_doi": "10.3390/ijms24087035",
+    "source_authors": "Diogo P, Martins G, Sim\u00e3o M, Marreiros A, Eufr\u00e1sio AC, Cabrita E, Gavaia PJ.",
+    "source_year": 2023,
+    "source_figure": "Fig4A",
+    "extraction_method": "webplotdigitizer",
+    "curator": "skolawole",
+    "quality_flag": "unverified"
+  },
+  {
+    "curve_id": "ijms24087035_fig4a_fresh_diabetic",
+    "species_latin": "Danio rerio",
+    "species_common": "Zebrafish",
+    "treatment_category": "disease_model",
+    "treatment_name": "Fresh Diabetic",
+    "motility_method": "CASA",
+    "sperm_state": "fresh",
+    "time_unit": "seconds",
+    "time_points": [
+      16.33,
+      27.24,
+      38.15,
+      48.98,
+      59.88
+    ],
+    "motility_pct": [
+      43.81,
+      38.53,
+      28.0,
+      20.07,
+      14.49
+    ],
+    "motility_type": "progressive",
+    "source_doi": "10.3390/ijms24087035",
+    "source_authors": "Diogo P, Martins G, Sim\u00e3o M, Marreiros A, Eufr\u00e1sio AC, Cabrita E, Gavaia PJ.",
+    "source_year": 2023,
+    "source_figure": "Fig4A",
+    "extraction_method": "webplotdigitizer",
+    "curator": "skolawole",
+    "quality_flag": "unverified"
+  },
+  {
+    "curve_id": "ijms24087035_fig4a_fresh_untreated",
+    "species_latin": "Danio rerio",
+    "species_common": "Zebrafish",
+    "treatment_category": "disease_model",
+    "treatment_name": "Fresh Untreated",
+    "motility_method": "CASA",
+    "sperm_state": "fresh",
+    "time_unit": "seconds",
+    "time_points": [
+      16.32,
+      27.27,
+      38.13,
+      49.03,
+      59.94
+    ],
+    "motility_pct": [
+      48.82,
+      43.18,
+      36.63,
+      33.89,
+      25.65
+    ],
+    "motility_type": "progressive",
+    "source_doi": "10.3390/ijms24087035",
+    "source_authors": "Diogo P, Martins G, Sim\u00e3o M, Marreiros A, Eufr\u00e1sio AC, Cabrita E, Gavaia PJ.",
+    "source_year": 2023,
+    "source_figure": "Fig4A",
+    "extraction_method": "webplotdigitizer",
+    "curator": "skolawole",
+    "quality_flag": "unverified"
+  },
+  {
+    "curve_id": "j_cryobiol_2021_10_003_fig1_control",
+    "species_latin": "Danio rerio",
+    "species_common": "Zebrafish",
+    "treatment_category": "control",
+    "treatment_name": "Control",
+    "motility_method": "CASA",
+    "sperm_state": "fresh",
+    "time_unit": "minutes",
+    "time_points": [
+      10.75,
+      20.58,
+      30.37,
+      40.26,
+      50.13,
+      60.0
+    ],
+    "motility_pct": [
+      54.15,
+      47.19,
+      42.28,
+      39.28,
+      39.23,
+      31.11
+    ],
+    "motility_type": "progressive",
+    "source_doi": "10.1016/j.cryobiol.2021.10.003",
+    "source_authors": "Yang H, Hu E, Matthews JL, Varga ZM, Tiersch TR.",
+    "source_year": 2022,
+    "source_figure": "Fig1",
+    "extraction_method": "webplotdigitizer",
+    "curator": "skolawole",
+    "quality_flag": "unverified"
+  },
+  {
+    "curve_id": "j_cryobiol_2021_10_003_fig1_dma",
+    "species_latin": "Danio rerio",
+    "species_common": "Zebrafish",
+    "treatment_category": "cryoprotectant",
+    "treatment_name": "DMA",
+    "motility_method": "CASA",
+    "sperm_state": "fresh",
+    "time_unit": "minutes",
+    "time_points": [
+      10.75,
+      20.62,
+      30.39,
+      40.29,
+      50.11,
+      60.0
+    ],
+    "motility_pct": [
+      49.14,
+      41.12,
+      31.27,
+      26.26,
+      23.41,
+      21.3
+    ],
+    "motility_type": "progressive",
+    "source_doi": "10.1016/j.cryobiol.2021.10.003",
+    "source_authors": "Yang H, Hu E, Matthews JL, Varga ZM, Tiersch TR.",
+    "source_year": 2022,
+    "source_figure": "Fig1",
+    "extraction_method": "webplotdigitizer",
+    "curator": "skolawole",
+    "quality_flag": "unverified"
+  },
+  {
+    "curve_id": "j_cryobiol_2021_10_003_fig1_dmf",
+    "species_latin": "Danio rerio",
+    "species_common": "Zebrafish",
+    "treatment_category": "cryoprotectant",
+    "treatment_name": "DMF",
+    "motility_method": "CASA",
+    "sperm_state": "fresh",
+    "time_unit": "minutes",
+    "time_points": [
+      10.76,
+      20.58,
+      30.42,
+      40.29,
+      50.13,
+      60.03
+    ],
+    "motility_pct": [
+      48.14,
+      43.18,
+      39.65,
+      34.32,
+      31.37,
+      23.25
+    ],
+    "motility_type": "progressive",
+    "source_doi": "10.1016/j.cryobiol.2021.10.003",
+    "source_authors": "Yang H, Hu E, Matthews JL, Varga ZM, Tiersch TR.",
+    "source_year": 2022,
+    "source_figure": "Fig1",
+    "extraction_method": "webplotdigitizer",
+    "curator": "skolawole",
+    "quality_flag": "unverified"
+  },
+  {
+    "curve_id": "j_cryobiol_2021_10_003_fig1_methanol",
+    "species_latin": "Danio rerio",
+    "species_common": "Zebrafish",
+    "treatment_category": "cryoprotectant",
+    "treatment_name": "Methanol",
+    "motility_method": "CASA",
+    "sperm_state": "fresh",
+    "time_unit": "minutes",
+    "time_points": [
+      10.75,
+      20.62,
+      30.41,
+      40.29,
+      50.13,
+      60.0
+    ],
+    "motility_pct": [
+      48.82,
+      43.97,
+      38.07,
+      35.85,
+      33.85,
+      28.15
+    ],
+    "motility_type": "progressive",
+    "source_doi": "10.1016/j.cryobiol.2021.10.003",
+    "source_authors": "Yang H, Hu E, Matthews JL, Varga ZM, Tiersch TR.",
+    "source_year": 2022,
+    "source_figure": "Fig1",
+    "extraction_method": "webplotdigitizer",
+    "curator": "skolawole",
+    "quality_flag": "unverified"
+  },
+  {
+    "curve_id": "s10544_015_9957_6_fig4b_manual_activation",
+    "species_latin": "Danio rerio",
+    "species_common": "Zebrafish",
+    "treatment_category": "control",
+    "treatment_name": "Manual Activation",
+    "motility_method": "CASA",
+    "sperm_state": "fresh",
+    "time_unit": "seconds",
+    "time_points": [
+      11.17,
+      21.18,
+      31.14,
+      40.84,
+      50.35,
+      60.47,
+      70.0,
+      79.7
+    ],
+    "motility_pct": [
+      28.57,
+      14.9,
+      10.25,
+      13.54,
+      11.42,
+      21.57,
+      12.95,
+      15.88
+    ],
+    "motility_type": "progressive",
+    "source_doi": "10.1007/s10544-015-9957-6",
+    "source_authors": "Scherr T, Knapp GL, Guitreau A, Park DS, Tiersch T, Nandakumar K, Monroe WT.",
+    "source_year": 2015,
+    "source_figure": "Fig4b",
+    "extraction_method": "webplotdigitizer",
+    "curator": "skolawole",
+    "quality_flag": "unverified"
+  },
+  {
+    "curve_id": "s10544_015_9957_6_fig4c_microfluidic_activat",
+    "species_latin": "Danio rerio",
+    "species_common": "Zebrafish",
+    "treatment_category": "control",
+    "treatment_name": "Microfluidic Activation",
+    "motility_method": "CASA",
+    "sperm_state": "fresh",
+    "time_unit": "seconds",
+    "time_points": [
+      14.08,
+      27.15,
+      40.34,
+      53.48,
+      66.69,
+      79.89
+    ],
+    "motility_pct": [
+      36.63,
+      25.56,
+      12.34,
+      6.09,
+      2.08,
+      2.74
+    ],
+    "motility_type": "progressive",
+    "source_doi": "10.1007/s10544-015-9957-6",
+    "source_authors": "Scherr T, Knapp GL, Guitreau A, Park DS, Tiersch T, Nandakumar K, Monroe WT.",
+    "source_year": 2015,
+    "source_figure": "Fig4c",
+    "extraction_method": "webplotdigitizer",
+    "curator": "skolawole",
+    "quality_flag": "unverified"
+  }
+]

@@ -41,7 +41,7 @@
     "treatment_category": {
       "type": "string",
       "description": "Broad category of the treatment applied.",
-      "enum": ["control", "antioxidant", "cryoprotectant", "pollutant", "osmolality", "other"]
+      "enum": ["control", "antioxidant", "cryoprotectant", "pollutant", "osmolality", "extender", "disease_model", "other"]
     },
     "treatment_name": {
       "type": "string",
@@ -93,7 +93,7 @@
     "time_unit": {
       "type": "string",
       "description": "Unit of the time points.",
-      "enum": ["seconds", "minutes"]
+      "enum": ["seconds", "minutes", "hours", "days"]
     },
     "time_points": {
       "type": "array",

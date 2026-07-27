@@ -24,7 +24,7 @@ from fishmotildb.io import validate_curve
 
 # ── Valid enum values (from schema) ──────────────────────────────────
 
-VALID_CATEGORIES = ["control", "antioxidant", "cryoprotectant", "pollutant", "osmolality", "other"]
+VALID_CATEGORIES = ["control", "antioxidant", "cryoprotectant", "pollutant", "osmolality", "extender", "disease_model", "other"]
 VALID_STATES = ["fresh", "cryopreserved", "post-thaw"]
 VALID_MOTILITY = ["total", "progressive", "rapid"]
 VALID_METHODS = ["CASA", "visual"]
@@ -43,7 +43,7 @@ def read_wpd_csv(csv_path: str) -> tuple[list[float], list[float]]:
                 try:
                     t = float(row[0].strip())
                     m = float(row[1].strip())
-                    times.append(round(t, 2))
+                    times.append(round(max(0.0, t), 2))
                     motilities.append(round(m, 2))
                 except ValueError:
                     continue
@@ -125,6 +125,8 @@ def main():
     parser.add_argument("--figure", help="Figure reference")
     parser.add_argument("--treatment", help="Treatment name")
     parser.add_argument("--category", choices=VALID_CATEGORIES, default="control")
+    parser.add_argument("--time-unit", choices=["seconds", "minutes", "hours", "days"], default="seconds",
+                        help="Unit of time for the x-axis (default: seconds)")
     parser.add_argument("--interactive", "-i", action="store_true", help="Prompt for fields")
     args = parser.parse_args()
     
@@ -209,7 +211,7 @@ def main():
         "treatment_name": treatment,
         "motility_method": method,
         "sperm_state": state,
-        "time_unit": "seconds",
+        "time_unit": args.time_unit,
         "time_points": times,
         "motility_pct": motilities,
         "motility_type": motility_type,
@@ -232,6 +234,17 @@ def main():
         sys.exit(1)
         
     output_path = PROJECT_ROOT / "data" / "raw" / f"{curve_id}.json"
+    
+    if output_path.exists():
+        print(f"\n⚠️ WARNING: A curve from this paper ({figure} - {treatment}) already exists in the database!")
+        if args.interactive:
+            ans = input("   Do you want to overwrite it with this new data? (y/N): ").strip().lower()
+            if ans != 'y':
+                print("   Aborted. Existing curve was kept.")
+                sys.exit(0)
+        else:
+            print("   Overwriting existing file (silent mode).")
+            
     output_path.parent.mkdir(parents=True, exist_ok=True)
     
     with open(output_path, "w", encoding="utf-8") as f:

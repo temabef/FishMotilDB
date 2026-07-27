@@ -1,0 +1,34 @@
+{
+  "curve_id": "j_cryobiol_2021_10_003_fig1_methanol",
+  "species_latin": "Danio rerio",
+  "species_common": "Zebrafish",
+  "treatment_category": "cryoprotectant",
+  "treatment_name": "Methanol",
+  "motility_method": "CASA",
+  "sperm_state": "fresh",
+  "time_unit": "minutes",
+  "time_points": [
+    10.75,
+    20.62,
+    30.41,
+    40.29,
+    50.13,
+    60.0
+  ],
+  "motility_pct": [
+    48.82,
+    43.97,
+    38.07,
+    35.85,
+    33.85,
+    28.15
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1016/j.cryobiol.2021.10.003",
+  "source_authors": "Yang H, Hu E, Matthews JL, Varga ZM, Tiersch TR.",
+  "source_year": 2022,
+  "source_figure": "Fig1",
+  "extraction_method": "webplotdigitizer",
+  "curator": "skolawole",
+  "quality_flag": "unverified"
+}

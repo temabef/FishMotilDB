@@ -1,0 +1,32 @@
+{
+  "curve_id": "ijms24087035_fig4a_cryopreserved_untrea",
+  "species_latin": "Danio rerio",
+  "species_common": "Zebrafish",
+  "treatment_category": "disease_model",
+  "treatment_name": "Cryopreserved Untreated",
+  "motility_method": "CASA",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    16.45,
+    27.35,
+    38.2,
+    49.09,
+    59.99
+  ],
+  "motility_pct": [
+    10.19,
+    7.63,
+    5.55,
+    6.0,
+    4.53
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.3390/ijms24087035",
+  "source_authors": "Diogo P, Martins G, Simão M, Marreiros A, Eufrásio AC, Cabrita E, Gavaia PJ.",
+  "source_year": 2023,
+  "source_figure": "Fig4A",
+  "extraction_method": "webplotdigitizer",
+  "curator": "skolawole",
+  "quality_flag": "unverified"
+}

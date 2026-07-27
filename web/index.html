@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FishMotilDB | Dashboard</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar glass-panel">
+            <div class="logo">
+                <span class="logo-icon">🐟</span>
+                <h2>FishMotilDB</h2>
+            </div>
+            
+            <div class="filter-section">
+                <h3>Filters</h3>
+                
+                <div class="filter-group">
+                    <label for="time-unit-filter">Experiment Type</label>
+                    <select id="time-unit-filter">
+                        <!-- Options populated by JS -->
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="species-filter">Species</label>
+                    <select id="species-filter">
+                        <option value="all">All Species</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="category-filter">Treatment Category</label>
+                    <select id="category-filter">
+                        <option value="all">All Categories</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="treatment-filter">Treatment Name</label>
+                    <select id="treatment-filter">
+                        <option value="all">All Treatments</option>
+                    </select>
+                </div>
+                
+                <div class="stats-box">
+                    <div class="stat-item">
+                        <span class="stat-label">Curves Loaded</span>
+                        <span class="stat-value" id="total-curves">0</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="top-nav glass-panel">
+                <h1>Motility Analysis</h1>
+                <p>Curated Database of Fish Sperm Motility Curves</p>
+            </header>
+
+            <div class="chart-container glass-panel">
+                <div class="chart-header">
+                    <h2>Sperm Motility Decay Kinetics</h2>
+                    <p class="subtitle">Comparing total motility percentage over time post-activation/storage.</p>
+                </div>
+                <div class="canvas-wrapper">
+                    <canvas id="motilityChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Curve Details Table -->
+            <div class="details-container glass-panel">
+                <h2>Curve Metadata</h2>
+                <div class="table-wrapper">
+                    <table id="metadata-table">
+                        <thead>
+                            <tr>
+                                <th>Source Paper</th>
+                                <th>Species</th>
+                                <th>Treatment</th>
+                                <th>Method</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="metadata-body">
+                            <!-- Populated by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- App Logic -->
+    <script src="app.js"></script>
+</body>
+</html>

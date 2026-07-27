@@ -1,0 +1,28 @@
+{
+  "curve_id": "ani11061558_fig2a_kurokura_extender",
+  "species_latin": "Danio rerio",
+  "species_common": "Zebrafish",
+  "treatment_category": "extender",
+  "treatment_name": "Kurokura Extender",
+  "motility_method": "CASA",
+  "sperm_state": "fresh",
+  "time_unit": "hours",
+  "time_points": [
+    11.52,
+    18.18,
+    24.83
+  ],
+  "motility_pct": [
+    51.95,
+    20.05,
+    0.68
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.3390/ani11061558",
+  "source_authors": "Cheng Y, Franěk R, Rodina M, Xin M, Cosson J, Zhang S, Linhart O.",
+  "source_year": 2021,
+  "source_figure": "Fig2A",
+  "extraction_method": "webplotdigitizer",
+  "curator": "skolawole",
+  "quality_flag": "unverified"
+}
