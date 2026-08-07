@@ -1,0 +1,34 @@
+{
+  "curve_id": "sahin_2013_e1",
+  "species_latin": "Oncorhynchus mykiss",
+  "species_common": "Rainbow Trout",
+  "treatment_category": "extender",
+  "treatment_name": "E1",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "stored",
+  "time_unit": "hours",
+  "time_points": [
+    12,
+    24,
+    36,
+    48,
+    60,
+    72
+  ],
+  "motility_pct": [
+    79.4,
+    68.9,
+    56.7,
+    53.3,
+    47.2,
+    23.9
+  ],
+  "motility_type": "total",
+  "source_doi": "10.13189/ujar.2013.010304",
+  "source_authors": "\u015eahin T. et al.",
+  "source_year": 2013,
+  "source_figure": "Table 3",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

@@ -1,0 +1,38 @@
+{
+  "curve_id": "ravinder_1997_fig_1c_22c_storage_c__22_c_bww",
+  "species_latin": "Cyprinus carpio",
+  "species_common": "Common Carp",
+  "treatment_category": "extender",
+  "treatment_name": "(c) 22\u00b0C_BWW",
+  "motility_method": "CASA",
+  "sperm_state": "stored",
+  "time_unit": "hours",
+  "time_points": [
+    0,
+    2,
+    4,
+    8,
+    10,
+    12,
+    16,
+    20
+  ],
+  "motility_pct": [
+    92.0,
+    91.0,
+    87.0,
+    78.0,
+    63.0,
+    52.0,
+    37.0,
+    0.0
+  ],
+  "motility_type": "progressive",
+  "source_doi": "unknown",
+  "source_authors": "Ravinder K. et al.",
+  "source_year": 1997,
+  "source_figure": "Fig 1c 22C Storage",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

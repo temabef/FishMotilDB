@@ -1,0 +1,25 @@
+Time_s,Method,Percent_Motile_Cells
+10,2021 Fresh (Total),53.4
+20,2021 Fresh (Total),49.2
+30,2021 Fresh (Total),40.4
+10,2021 Cryopreserved (Total),32.1
+20,2021 Cryopreserved (Total),29.5
+30,2021 Cryopreserved (Total),18.7
+10,2022 Fresh (Total),51.8
+20,2022 Fresh (Total),48.7
+30,2022 Fresh (Total),42.5
+10,2022 Cryopreserved (Total),32.1
+20,2022 Cryopreserved (Total),7.8
+30,2022 Cryopreserved (Total),5.7
+10,2021 Fresh (Progressive),47.2
+20,2021 Fresh (Progressive),42.5
+30,2021 Fresh (Progressive),28.0
+10,2021 Cryopreserved (Progressive),25.9
+20,2021 Cryopreserved (Progressive),21.2
+30,2021 Cryopreserved (Progressive),9.8
+10,2022 Fresh (Progressive),45.6
+20,2022 Fresh (Progressive),38.9
+30,2022 Fresh (Progressive),31.6
+10,2022 Cryopreserved (Progressive),23.3
+20,2022 Cryopreserved (Progressive),4.7
+30,2022 Cryopreserved (Progressive),3.1

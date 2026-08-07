@@ -1,0 +1,30 @@
+{
+  "curve_id": "zhang_2022_fig_2a_perchec_solution___10_min_warming",
+  "species_latin": "Cyprinus carpio",
+  "species_common": "Common Carp",
+  "treatment_category": "control",
+  "treatment_name": "Perchec solution + 10 min warming",
+  "motility_method": "CASA",
+  "sperm_state": "stored",
+  "time_unit": "days",
+  "time_points": [
+    0,
+    3,
+    6,
+    9
+  ],
+  "motility_pct": [
+    75.0,
+    50.2,
+    43.5,
+    30.0
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1016/j.aquaculture.2022.739126",
+  "source_authors": "Zhang S. et al.",
+  "source_year": 2022,
+  "source_figure": "Fig 2A Transposed",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

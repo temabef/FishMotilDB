@@ -1,0 +1,17 @@
+Time_min,Method,Percent_Motile_Cells
+0,Control,51.8
+15,Control,46.1
+60,Control,43.7
+120,Control,29.8
+0,Glucose-methanol,46.5
+15,Glucose-methanol,46.1
+60,Glucose-methanol,38.4
+120,Glucose-methanol,20.4
+0,Morisawa,16.3
+15,Morisawa,13.5
+60,Morisawa,26.5
+120,Morisawa,48.6
+0,Kobayashi,13.1
+15,Kobayashi,13.1
+60,Kobayashi,40.0
+120,Kobayashi,37.1

@@ -1,0 +1,42 @@
+{
+  "curve_id": "billard_1999_male_1",
+  "species_latin": "Acipenser baerii",
+  "species_common": "Siberian sturgeon",
+  "treatment_category": "activation_media",
+  "treatment_name": "Male 1",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    6,
+    28,
+    41,
+    61,
+    71,
+    91,
+    100,
+    116,
+    122,
+    141
+  ],
+  "motility_pct": [
+    100.0,
+    90.2,
+    81.1,
+    71.3,
+    71.3,
+    51.4,
+    41.6,
+    22.0,
+    22.0,
+    7.7
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1111/j.1439-0426.1999.tb00234.x",
+  "source_authors": "Billard R. et al.",
+  "source_year": 1999,
+  "source_figure": "Fig 1",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

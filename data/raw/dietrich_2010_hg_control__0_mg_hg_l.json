@@ -1,0 +1,28 @@
+{
+  "curve_id": "dietrich_2010_hg_control__0_mg_hg_l",
+  "species_latin": "Oncorhynchus mykiss",
+  "species_common": "Rainbow Trout",
+  "treatment_category": "control",
+  "treatment_name": "Control (0 mg Hg/l)",
+  "motility_method": "CASA",
+  "sperm_state": "stored",
+  "time_unit": "hours",
+  "time_points": [
+    0,
+    4,
+    24
+  ],
+  "motility_pct": [
+    71.2,
+    83.5,
+    69.8
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/j.aquatox.2009.12.010",
+  "source_authors": "Dietrich G.J. et al.",
+  "source_year": 2010,
+  "source_figure": "Fig 1",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

@@ -9,7 +9,7 @@ Modules:
 """
 
 __version__ = "0.0.1"
-__author__ = "Temi Kolawole"
+__author__ = "Saheed Kolawole"
 
 from fishmotildb.io import load_curve, load_database, validate_curve
 from fishmotildb.models import (

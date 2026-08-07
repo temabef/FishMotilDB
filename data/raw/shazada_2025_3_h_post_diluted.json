@@ -1,0 +1,32 @@
+{
+  "curve_id": "shazada_2025_3_h_post_diluted",
+  "species_latin": "Cyprinus carpio",
+  "species_common": "Common Carp",
+  "treatment_category": "extender",
+  "treatment_name": "3 h post-diluted",
+  "motility_method": "CASA",
+  "sperm_state": "stored",
+  "time_unit": "days",
+  "time_points": [
+    0,
+    1,
+    3,
+    5,
+    7
+  ],
+  "motility_pct": [
+    94.6,
+    80.0,
+    66.2,
+    56.2,
+    39.2
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1016/j.anireprosci.2025.107763",
+  "source_authors": "Shazada N. E. et al.",
+  "source_year": 2025,
+  "source_figure": "Fig 2A",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

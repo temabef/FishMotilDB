@@ -1,0 +1,121 @@
+Time_h,Method,Percent_Motile_Cells
+0,(a) 5°C_Stored as such (Control),83.0
+4,(a) 5°C_Stored as such (Control),81.0
+8,(a) 5°C_Stored as such (Control),85.0
+12,(a) 5°C_Stored as such (Control),82.0
+16,(a) 5°C_Stored as such (Control),78.0
+24,(a) 5°C_Stored as such (Control),71.0
+36,(a) 5°C_Stored as such (Control),72.0
+48,(a) 5°C_Stored as such (Control),54.0
+60,(a) 5°C_Stored as such (Control),47.0
+72,(a) 5°C_Stored as such (Control),41.0
+84,(a) 5°C_Stored as such (Control),31.0
+0,(a) 5°C_KCl buffer,80.0
+4,(a) 5°C_KCl buffer,83.0
+8,(a) 5°C_KCl buffer,81.0
+12,(a) 5°C_KCl buffer,83.0
+16,(a) 5°C_KCl buffer,81.0
+24,(a) 5°C_KCl buffer,41.0
+36,(a) 5°C_KCl buffer,0.0
+48,(a) 5°C_KCl buffer,0.0
+60,(a) 5°C_KCl buffer,0.0
+72,(a) 5°C_KCl buffer,0.0
+84,(a) 5°C_KCl buffer,0.0
+0,(a) 5°C_TLP,88.0
+4,(a) 5°C_TLP,91.0
+8,(a) 5°C_TLP,93.0
+12,(a) 5°C_TLP,92.0
+16,(a) 5°C_TLP,85.0
+24,(a) 5°C_TLP,88.0
+36,(a) 5°C_TLP,51.0
+48,(a) 5°C_TLP,31.0
+60,(a) 5°C_TLP,10.0
+72,(a) 5°C_TLP,8.0
+84,(a) 5°C_TLP,0.0
+0,(a) 5°C_BWW,88.0
+4,(a) 5°C_BWW,90.0
+8,(a) 5°C_BWW,89.0
+12,(a) 5°C_BWW,88.0
+16,(a) 5°C_BWW,83.0
+24,(a) 5°C_BWW,88.0
+36,(a) 5°C_BWW,85.0
+48,(a) 5°C_BWW,62.0
+60,(a) 5°C_BWW,56.0
+72,(a) 5°C_BWW,60.0
+84,(a) 5°C_BWW,21.0
+0,(b) 2°C_Stored as such (Control),80.0
+4,(b) 2°C_Stored as such (Control),82.0
+8,(b) 2°C_Stored as such (Control),85.0
+12,(b) 2°C_Stored as such (Control),84.0
+16,(b) 2°C_Stored as such (Control),86.0
+24,(b) 2°C_Stored as such (Control),62.0
+36,(b) 2°C_Stored as such (Control),55.0
+48,(b) 2°C_Stored as such (Control),32.0
+60,(b) 2°C_Stored as such (Control),18.0
+72,(b) 2°C_Stored as such (Control),15.0
+84,(b) 2°C_Stored as such (Control),0.0
+0,(b) 2°C_KCl buffer,70.0
+4,(b) 2°C_KCl buffer,60.0
+8,(b) 2°C_KCl buffer,17.0
+12,(b) 2°C_KCl buffer,0.0
+16,(b) 2°C_KCl buffer,0.0
+24,(b) 2°C_KCl buffer,0.0
+36,(b) 2°C_KCl buffer,0.0
+48,(b) 2°C_KCl buffer,0.0
+60,(b) 2°C_KCl buffer,0.0
+72,(b) 2°C_KCl buffer,0.0
+84,(b) 2°C_KCl buffer,0.0
+0,(b) 2°C_TLP,89.0
+4,(b) 2°C_TLP,86.0
+8,(b) 2°C_TLP,87.0
+12,(b) 2°C_TLP,85.0
+16,(b) 2°C_TLP,74.0
+24,(b) 2°C_TLP,55.0
+36,(b) 2°C_TLP,33.0
+48,(b) 2°C_TLP,18.0
+60,(b) 2°C_TLP,0.0
+72,(b) 2°C_TLP,0.0
+84,(b) 2°C_TLP,0.0
+0,(b) 2°C_BWW,88.0
+4,(b) 2°C_BWW,87.0
+8,(b) 2°C_BWW,91.0
+12,(b) 2°C_BWW,88.0
+16,(b) 2°C_BWW,83.0
+24,(b) 2°C_BWW,69.0
+36,(b) 2°C_BWW,60.0
+48,(b) 2°C_BWW,32.0
+60,(b) 2°C_BWW,15.0
+72,(b) 2°C_BWW,0.0
+84,(b) 2°C_BWW,0.0
+0,(c) 22°C_Stored as such (Control),85.0
+2,(c) 22°C_Stored as such (Control),60.0
+4,(c) 22°C_Stored as such (Control),42.0
+8,(c) 22°C_Stored as such (Control),25.0
+10,(c) 22°C_Stored as such (Control),24.0
+12,(c) 22°C_Stored as such (Control),30.0
+16,(c) 22°C_Stored as such (Control),16.0
+20,(c) 22°C_Stored as such (Control),0.0
+0,(c) 22°C_KCl buffer,85.0
+2,(c) 22°C_KCl buffer,74.0
+4,(c) 22°C_KCl buffer,41.0
+8,(c) 22°C_KCl buffer,0.0
+10,(c) 22°C_KCl buffer,0.0
+12,(c) 22°C_KCl buffer,0.0
+16,(c) 22°C_KCl buffer,0.0
+20,(c) 22°C_KCl buffer,0.0
+0,(c) 22°C_TLP,92.0
+2,(c) 22°C_TLP,93.0
+4,(c) 22°C_TLP,88.0
+8,(c) 22°C_TLP,66.0
+10,(c) 22°C_TLP,60.0
+12,(c) 22°C_TLP,40.0
+16,(c) 22°C_TLP,20.0
+20,(c) 22°C_TLP,0.0
+0,(c) 22°C_BWW,92.0
+2,(c) 22°C_BWW,91.0
+4,(c) 22°C_BWW,87.0
+8,(c) 22°C_BWW,78.0
+10,(c) 22°C_BWW,63.0
+12,(c) 22°C_BWW,52.0
+16,(c) 22°C_BWW,37.0
+20,(c) 22°C_BWW,0.0

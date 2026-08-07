@@ -1,0 +1,32 @@
+{
+  "curve_id": "alavi_2004_nacl_100_mm",
+  "species_latin": "Acipenser persicus",
+  "species_common": "Persian Sturgeon",
+  "treatment_category": "ions",
+  "treatment_name": "NaCl 100 mM",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    5,
+    15,
+    30,
+    45,
+    60
+  ],
+  "motility_pct": [
+    48.2,
+    27.5,
+    13.8,
+    10.8,
+    7.2
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1530/rep.1.00244",
+  "source_authors": "Alavi S.M.H. et al.",
+  "source_year": 2004,
+  "source_figure": "Fig 3a",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

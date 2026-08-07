@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=2">
     <!-- Chart.js -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
@@ -17,10 +17,22 @@
     <div class="dashboard">
         <!-- Sidebar Navigation -->
         <aside class="sidebar glass-panel">
-            <div class="logo">
-                <span class="logo-icon">🐟</span>
-                <h2>FishMotilDB</h2>
+            <div class="sidebar-header">
+                <div class="logo">
+                    <img src="logo.png" alt="FishMotilDB Logo" class="logo-image">
+                    <div>
+                        <h2>FishMotilDB</h2>
+                        <p>Teleost Sperm Motility Database</p>
+                    </div>
+                </div>
+                <button id="about-btn" class="about-btn" style="margin-top: 8px;">ℹ️ Understanding the Data</button>
             </div>
+            
+            <nav class="sidebar-nav">
+                <button class="nav-btn active" data-page="dashboard">📊 Dashboard</button>
+                <button class="nav-btn" data-page="about">ℹ️ About the Project</button>
+                <button class="nav-btn" data-page="contribute">🤝 How to Contribute</button>
+            </nav>
             
             <div class="filter-section">
                 <h3>Filters</h3>
@@ -64,24 +76,43 @@
 
         <!-- Main Content Area -->
         <main class="main-content">
-            <header class="top-nav glass-panel">
-                <h1>Motility Analysis</h1>
-                <p>Curated Database of Fish Sperm Motility Curves</p>
-            </header>
+            <!-- DASHBOARD PAGE -->
+            <div id="page-dashboard" class="page-section active">
+                <header class="top-nav glass-panel">
+                    <h1>Motility Analysis</h1>
+                    <p>Curated Database of Fish Sperm Motility Curves</p>
+                </header>
 
             <div class="chart-container glass-panel">
                 <div class="chart-header">
                     <h2>Sperm Motility Decay Kinetics</h2>
                     <p class="subtitle">Comparing total motility percentage over time post-activation/storage.</p>
                 </div>
-                <div class="canvas-wrapper">
-                    <canvas id="motilityChart"></canvas>
+                <div class="chart-body">
+                    <div class="canvas-wrapper">
+                        <canvas id="motilityChart"></canvas>
+                    </div>
+                    <div class="custom-legend" id="custom-legend">
+                        <div class="legend-header">
+                            <span class="legend-title">Curves</span>
+                            <button class="legend-toggle-all" id="legend-toggle-all" title="Toggle all curves">👁️</button>
+                        </div>
+                        <div class="legend-search-container">
+                            <input type="text" id="legend-search" class="search-input" placeholder="Search curves...">
+                        </div>
+                        <ul class="legend-list" id="legend-list">
+                            <!-- Populated by JS -->
+                        </ul>
+                    </div>
                 </div>
             </div>
 
             <!-- Curve Details Table -->
             <div class="details-container glass-panel">
-                <h2>Curve Metadata</h2>
+                <div class="details-header">
+                    <h2>Curve Metadata</h2>
+                    <input type="text" id="table-search" class="search-input" placeholder="Search authors, treatments, species...">
+                </div>
                 <div class="table-wrapper">
                     <table id="metadata-table">
                         <thead>
@@ -99,7 +130,63 @@
                     </table>
                 </div>
             </div>
+            </div> <!-- End Dashboard Page -->
+
+            <!-- ABOUT PAGE -->
+            <div id="page-about" class="page-section" style="display: none;">
+                <div class="glass-panel text-content">
+                    <h1>About FishMotilDB</h1>
+                    <p>FishMotilDB is an open-source, curated database designed to standardize computer-assisted sperm analysis (CASA) data for teleost fishes. It is maintained by <strong>Saheed Kolawole, PhD researcher at the University of South Bohemia in Vodňany</strong>.</p>
+                    
+                    <h2>The Problem</h2>
+                    <p>Fish sperm motility is highly sensitive to environmental osmolality and typically characterized by a short, rapid burst of activity. Because this activation is so transient (often lasting only 30–60 seconds before complete cessation of movement), comparing data across different laboratories is notoriously difficult.</p>
+                    
+                    <h2>Understanding the Time Units</h2>
+                    <ul>
+                        <li><strong>Seconds (Post-Activation):</strong> Measures the actual explosive swimming sprint. Sperm are activated with water, and motility is tracked as they burn through their ATP.</li>
+                        <li><strong>Minutes (Equilibration/Toxicity):</strong> Measures short-term survival. Inactive sperm are exposed to drugs or toxic cryoprotectants before activation.</li>
+                        <li><strong>Hours/Days (Cold Storage):</strong> Measures long-term shelf-life. Inactive sperm are kept in extenders at 4°C.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- CONTRIBUTE PAGE -->
+            <div id="page-contribute" class="page-section" style="display: none;">
+                <div class="glass-panel text-content">
+                    <h1>How to Contribute</h1>
+                    <p>We rely on the global aquaculture and cryopreservation research community to grow FishMotilDB. If you have high-quality, high-resolution CASA kinetic data, we want to include it!</p>
+                    
+                    <h2>Formatting Your Data</h2>
+                    <p>Your data must be submitted as a two-column CSV file:</p>
+                    <pre><code>Time_s,Percent_Motile_Cells
+3,58.0
+10,53.5
+20,48.0</code></pre>
+                    
+                    <h2>Submission Process</h2>
+                    <p>1. Fork our GitHub repository: <a href="https://github.com/temabef/FishMotilDB" target="_blank" class="btn-link">🐙 temabef/FishMotilDB ↗</a></p>
+                    <p>2. Upload your CSV files to the <code>data/submissions/</code> folder.</p>
+                    <p>3. Include a <code>metadata.json</code> file linking the DOI of your publication.</p>
+                    <p>4. Open a Pull Request!</p>
+                </div>
+            </div>
+
         </main>
+    </div>
+
+    <!-- About Modal -->
+    <div id="about-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Understanding the Data</h2>
+            <p>FishMotilDB aggregates diverse kinetic experiments. Because fish sperm have a very short active lifespan, the time units represent fundamentally different biological assays:</p>
+            <ul>
+                <li><strong>Seconds (Post-Activation):</strong> Measures the actual explosive swimming sprint. Sperm are activated with water, and motility is tracked as they burn through their ATP (usually crashing within 30-60 seconds).</li>
+                <li><strong>Minutes (Equilibration/Toxicity):</strong> Measures short-term survival. Inactive sperm are exposed to drugs or toxic cryoprotectants. At each time point, a sample is activated to see how many survived the chemical exposure.</li>
+                <li><strong>Hours/Days (Cold Storage):</strong> Measures long-term shelf-life. Inactive sperm are kept in extenders at 4°C. At each time point, a sample is activated to see how many survived prolonged cold storage.</li>
+            </ul>
+            <p><strong>Note:</strong> To prevent mathematically invalid comparisons, the dashboard requires you to filter by <em>Experiment Type</em> before comparing curves.</p>
+        </div>
     </div>
 
     <!-- App Logic -->

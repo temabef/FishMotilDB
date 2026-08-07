@@ -1,0 +1,15 @@
+Time_s,Method,Percent_Motile_Cells
+15,Fresh sperm (Regression),79.0
+30,Fresh sperm (Regression),68.5
+45,Fresh sperm (Regression),62.4
+60,Fresh sperm (Regression),58.0
+75,Fresh sperm (Regression),54.6
+90,Fresh sperm (Regression),51.9
+105,Fresh sperm (Regression),49.5
+15,Thawed sperm (Regression),74.8
+30,Thawed sperm (Regression),49.9
+45,Thawed sperm (Regression),35.3
+60,Thawed sperm (Regression),25.0
+75,Thawed sperm (Regression),17.0
+90,Thawed sperm (Regression),10.4
+105,Thawed sperm (Regression),4.9

@@ -1,0 +1,26 @@
+{
+  "curve_id": "cheng_2022_aqrep_fresh_sperm",
+  "species_latin": "Cyprinus carpio",
+  "species_common": "Common Carp",
+  "treatment_category": "control",
+  "treatment_name": "Fresh sperm",
+  "motility_method": "CASA",
+  "sperm_state": "stored",
+  "time_unit": "seconds",
+  "time_points": [
+    15,
+    45
+  ],
+  "motility_pct": [
+    82.8,
+    57.9
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1016/j.aqrep.2022.101160",
+  "source_authors": "Cheng Y. et al.",
+  "source_year": 2022,
+  "source_figure": "Fig 1A",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

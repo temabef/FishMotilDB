@@ -1,0 +1,32 @@
+{
+  "curve_id": "lahnsteiner_1996_buffered_nacl_solution",
+  "species_latin": "Oncorhynchus mykiss",
+  "species_common": "Rainbow Trout",
+  "treatment_category": "activation_media",
+  "treatment_name": "Buffered NaCl Solution",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    10,
+    20,
+    30,
+    40,
+    50
+  ],
+  "motility_pct": [
+    57.8,
+    35.3,
+    20.5,
+    9.6,
+    3.2
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1300/J028v06n04_05",
+  "source_authors": "Lahnsteiner F. et al.",
+  "source_year": 1996,
+  "source_figure": "Fig 2",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

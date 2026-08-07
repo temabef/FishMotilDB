@@ -1,0 +1,38 @@
+{
+  "curve_id": "kollar_2018_cu2_0_mg_l",
+  "species_latin": "Danio rerio",
+  "species_common": "Zebrafish",
+  "treatment_category": "control",
+  "treatment_name": "Cu2+ 0 mg/L",
+  "motility_method": "CASA",
+  "sperm_state": "fresh",
+  "time_unit": "minutes",
+  "time_points": [
+    30,
+    60,
+    90,
+    120,
+    150,
+    180,
+    210,
+    240
+  ],
+  "motility_pct": [
+    72.7,
+    71.4,
+    69.6,
+    68.3,
+    64.6,
+    62.7,
+    58.4,
+    57.8
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1007/s11356-018-1755-6",
+  "source_authors": "Koll\u00e1r T. et al.",
+  "source_year": 2018,
+  "source_figure": "Cu2+ Exposure",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

@@ -1,0 +1,30 @@
+{
+  "curve_id": "kowalski_2014_sterlet__air",
+  "species_latin": "Acipenser ruthenus",
+  "species_common": "Sterlet",
+  "treatment_category": "storage",
+  "treatment_name": "Sterlet (Air)",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "stored",
+  "time_unit": "days",
+  "time_points": [
+    1,
+    4,
+    7,
+    10
+  ],
+  "motility_pct": [
+    90.0,
+    83.0,
+    75.0,
+    70.0
+  ],
+  "motility_type": "total",
+  "source_doi": "10.4194/1303-2712-v14_3_26",
+  "source_authors": "Kowalski R.K. et al.",
+  "source_year": 2014,
+  "source_figure": "Fig 1B",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

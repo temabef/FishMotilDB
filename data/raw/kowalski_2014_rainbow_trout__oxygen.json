@@ -1,0 +1,38 @@
+{
+  "curve_id": "kowalski_2014_rainbow_trout__oxygen",
+  "species_latin": "Oncorhynchus mykiss",
+  "species_common": "Rainbow trout",
+  "treatment_category": "storage",
+  "treatment_name": "Rainbow trout (Oxygen)",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "stored",
+  "time_unit": "days",
+  "time_points": [
+    1,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21
+  ],
+  "motility_pct": [
+    86.1,
+    84.6,
+    83.6,
+    75.1,
+    48.3,
+    29.4,
+    9.0,
+    0.0
+  ],
+  "motility_type": "total",
+  "source_doi": "10.4194/1303-2712-v14_3_26",
+  "source_authors": "Kowalski R.K. et al.",
+  "source_year": 2014,
+  "source_figure": "Fig 1A",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

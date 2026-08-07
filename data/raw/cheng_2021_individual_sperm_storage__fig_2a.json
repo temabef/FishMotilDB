@@ -1,0 +1,28 @@
+{
+  "curve_id": "cheng_2021_individual_sperm_storage__fig_2a",
+  "species_latin": "Cyprinus carpio",
+  "species_common": "Common Carp",
+  "treatment_category": "control",
+  "treatment_name": "Individual Sperm Storage (Fig 2A)",
+  "motility_method": "CASA",
+  "sperm_state": "stored",
+  "time_unit": "hours",
+  "time_points": [
+    1,
+    48,
+    96
+  ],
+  "motility_pct": [
+    89.0,
+    62.4,
+    28.3
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.3390/ijms22115925",
+  "source_authors": "Cheng Y. et al.",
+  "source_year": 2021,
+  "source_figure": "Fig 1A / Fig 2A",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

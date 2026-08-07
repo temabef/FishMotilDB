@@ -1,0 +1,30 @@
+{
+  "curve_id": "jenkins_1997_aged_hbss__closed_diamonds",
+  "species_latin": "Ictalurus punctatus",
+  "species_common": "Channel catfish",
+  "treatment_category": "control",
+  "treatment_name": "Aged HBSS (Closed Diamonds) (Cold Storage 4\u00b0C)",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "stored",
+  "time_unit": "days",
+  "time_points": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "motility_pct": [
+    60.0,
+    40.0,
+    25.0,
+    0.0
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1111/j.1749-7345.1997.tb00644.x",
+  "source_authors": "Jenkins J.A. and Tiersch T.R.",
+  "source_year": 1997,
+  "source_figure": "Fig 1",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

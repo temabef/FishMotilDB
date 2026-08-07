@@ -1,0 +1,38 @@
+{
+  "curve_id": "kollar_2018_zn2_200_mg_l",
+  "species_latin": "Danio rerio",
+  "species_common": "Zebrafish",
+  "treatment_category": "control",
+  "treatment_name": "Zn2+ 200 mg/L",
+  "motility_method": "CASA",
+  "sperm_state": "fresh",
+  "time_unit": "minutes",
+  "time_points": [
+    30,
+    60,
+    90,
+    120,
+    150,
+    180,
+    210,
+    240
+  ],
+  "motility_pct": [
+    71.9,
+    68.1,
+    65.6,
+    53.1,
+    37.5,
+    23.1,
+    12.5,
+    5.6
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1007/s11356-018-1755-6",
+  "source_authors": "Koll\u00e1r T. et al.",
+  "source_year": 2018,
+  "source_figure": "Zn2+ Exposure",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

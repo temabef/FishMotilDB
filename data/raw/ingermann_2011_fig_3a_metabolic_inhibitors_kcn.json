@@ -1,0 +1,30 @@
+{
+  "curve_id": "ingermann_2011_fig_3a_metabolic_inhibitors_kcn",
+  "species_latin": "Danio rerio",
+  "species_common": "Zebrafish",
+  "treatment_category": "other",
+  "treatment_name": "KCN",
+  "motility_method": "CASA",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    15.0,
+    30.0,
+    60.0,
+    90.0
+  ],
+  "motility_pct": [
+    91.0,
+    87.0,
+    67.0,
+    19.0
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1016/j.cbpa.2010.12.008",
+  "source_authors": "Ingermann R. L. et al.",
+  "source_year": 2011,
+  "source_figure": "Fig 3A Metabolic Inhibitors",
+  "extraction_method": "ai_visual_estimate",
+  "curator": "Antigravity AI",
+  "quality_flag": "unverified"
+}

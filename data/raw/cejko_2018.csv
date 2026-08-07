@@ -1,0 +1,25 @@
+Time_h,Method,Percent_Motile_Cells
+0,Undiluted sperm,92.6
+24,Undiluted sperm,81.9
+48,Undiluted sperm,55.7
+72,Undiluted sperm,35.8
+0,x2 (1:1 dilution),92.3
+24,x2 (1:1 dilution),56.1
+48,x2 (1:1 dilution),53.1
+72,x2 (1:1 dilution),34.7
+0,x5 (1:4 dilution),91.5
+24,x5 (1:4 dilution),80.1
+48,x5 (1:4 dilution),72.7
+72,x5 (1:4 dilution),54.6
+0,x10 (1:9 dilution),94.5
+24,x10 (1:9 dilution),87.5
+48,x10 (1:9 dilution),72.0
+72,x10 (1:9 dilution),66.4
+0,x20 (1:19 dilution),91.1
+24,x20 (1:19 dilution),82.7
+48,x20 (1:19 dilution),72.3
+72,x20 (1:19 dilution),54.6
+0,x40 (1:39 dilution),91.5
+24,x40 (1:39 dilution),77.9
+48,x40 (1:39 dilution),69.7
+72,x40 (1:39 dilution),52.8

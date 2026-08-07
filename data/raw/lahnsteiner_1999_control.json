@@ -1,0 +1,30 @@
+{
+  "curve_id": "lahnsteiner_1999_control",
+  "species_latin": "Chalcalburnus chalcoides",
+  "species_common": "Danube Bleak",
+  "treatment_category": "control",
+  "treatment_name": "Control",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    10,
+    60,
+    120,
+    180
+  ],
+  "motility_pct": [
+    50.1,
+    15.2,
+    6.6,
+    0.8
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1002/(SICI)1097-010X(19990901)284:4<454::AID-JEZ12>3.0.CO;2-O",
+  "source_authors": "Lahnsteiner F. et al.",
+  "source_year": 1999,
+  "source_figure": "Table 1",
+  "extraction_method": "manual",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

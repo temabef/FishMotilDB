@@ -1,0 +1,32 @@
+{
+  "curve_id": "shaliutina_2022_storage_motility_rate",
+  "species_latin": "Cyprinus carpio",
+  "species_common": "Common Carp",
+  "treatment_category": "control",
+  "treatment_name": "Storage_Motility_Rate",
+  "motility_method": "CASA",
+  "sperm_state": "stored",
+  "time_unit": "hours",
+  "time_points": [
+    0,
+    24,
+    48,
+    72,
+    144
+  ],
+  "motility_pct": [
+    90.1,
+    82.6,
+    80.1,
+    64.0,
+    37.2
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1016/j.anireprosci.2022.106991",
+  "source_authors": "Shaliutina-Kole\u0161ov\u00e1 A. et al.",
+  "source_year": 2022,
+  "source_figure": "Motility vs Storage Time",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

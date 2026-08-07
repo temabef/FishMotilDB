@@ -1,0 +1,40 @@
+{
+  "curve_id": "nynca_2012_all_samples_motility",
+  "species_latin": "Oncorhynchus mykiss",
+  "species_common": "Rainbow Trout",
+  "treatment_category": "control",
+  "treatment_name": "All Samples Motility",
+  "motility_method": "CASA",
+  "sperm_state": "stored",
+  "time_unit": "days",
+  "time_points": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "motility_pct": [
+    77.8,
+    71.4,
+    61.9,
+    54.5,
+    48.7,
+    41.3,
+    30.7,
+    23.8,
+    16.4
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1111/jai.12053",
+  "source_authors": "Nynca J. et al.",
+  "source_year": 2012,
+  "source_figure": "Fig 1 & 2",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

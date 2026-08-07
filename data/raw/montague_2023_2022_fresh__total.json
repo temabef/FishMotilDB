@@ -1,0 +1,28 @@
+{
+  "curve_id": "montague_2023_2022_fresh__total",
+  "species_latin": "Ictalurus furcatus",
+  "species_common": "Blue catfish",
+  "treatment_category": "control",
+  "treatment_name": "2022 Fresh (Total)",
+  "motility_method": "CASA",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    10,
+    20,
+    30
+  ],
+  "motility_pct": [
+    51.8,
+    48.7,
+    42.5
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/j.aquaculture.2023.739611",
+  "source_authors": "Montague H.R. et al.",
+  "source_year": 2023,
+  "source_figure": "Fig 2",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

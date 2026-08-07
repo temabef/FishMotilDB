@@ -1,0 +1,28 @@
+{
+  "curve_id": "dietrich_2010_hg_high_dose__10_mg_hg_l",
+  "species_latin": "Oncorhynchus mykiss",
+  "species_common": "Rainbow Trout",
+  "treatment_category": "toxin",
+  "treatment_name": "High Dose (10 mg Hg/l)",
+  "motility_method": "CASA",
+  "sperm_state": "stored",
+  "time_unit": "hours",
+  "time_points": [
+    0,
+    4,
+    24
+  ],
+  "motility_pct": [
+    43.2,
+    20.1,
+    65.5
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/j.aquatox.2009.12.010",
+  "source_authors": "Dietrich G.J. et al.",
+  "source_year": 2010,
+  "source_figure": "Fig 1",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

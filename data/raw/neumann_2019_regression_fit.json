@@ -1,0 +1,38 @@
+{
+  "curve_id": "neumann_2019_regression_fit",
+  "species_latin": "Rhamdia quelen",
+  "species_common": "Gray catfish",
+  "treatment_category": "cryoprotectant",
+  "treatment_name": "Cryopreserved Sperm",
+  "motility_method": "CASA",
+  "sperm_state": "cryopreserved",
+  "time_unit": "seconds",
+  "time_points": [
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45
+  ],
+  "motility_pct": [
+    68.2,
+    53.9,
+    39.0,
+    25.9,
+    16.0,
+    9.4,
+    5.4,
+    3.0
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/j.anireprosci.2019.01.001",
+  "source_authors": "Neumann G. et al.",
+  "source_year": 2019,
+  "source_figure": "Fig 1B",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

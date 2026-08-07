@@ -1,0 +1,66 @@
+Time_unit,Time,Method,Percent_Motile_Cells
+min,0.5,De-ionized water,92.7
+min,1.0,De-ionized water,84.9
+min,2.0,De-ionized water,55.0
+min,5.0,De-ionized water,45.0
+min,10.0,De-ionized water,29.9
+min,15.0,De-ionized water,19.8
+min,20.0,De-ionized water,3.3
+min,0.5,0.3% NaCl,97.7
+min,1.0,0.3% NaCl,85.7
+min,2.0,0.3% NaCl,69.8
+min,5.0,0.3% NaCl,45.0
+min,10.0,0.3% NaCl,7.8
+min,15.0,0.3% NaCl,2.8
+min,20.0,0.3% NaCl,0.0
+min,0.5,HBSS 170,90.2
+min,1.0,HBSS 170,87.7
+min,2.0,HBSS 170,69.8
+min,5.0,HBSS 170,50.0
+min,10.0,HBSS 170,15.3
+min,15.0,HBSS 170,5.0
+min,20.0,HBSS 170,0.0
+h,0.5,Abdominal massage,89.9
+h,2.0,Abdominal massage,85.2
+h,4.0,Abdominal massage,82.4
+h,10.0,Abdominal massage,76.4
+h,24.0,Abdominal massage,23.9
+h,48.0,Abdominal massage,0.0
+h,0.5,Dissecting with crushing,64.6
+h,2.0,Dissecting with crushing,37.4
+h,4.0,Dissecting with crushing,6.3
+h,10.0,Dissecting with crushing,0.0
+h,24.0,Dissecting with crushing,0.0
+h,48.0,Dissecting with crushing,0.0
+h,0.5,Dissecting without crushing,87.4
+h,2.0,Dissecting without crushing,81.4
+h,4.0,Dissecting without crushing,78.9
+h,10.0,Dissecting without crushing,60.3
+h,24.0,Dissecting without crushing,15.6
+h,48.0,Dissecting without crushing,0.0
+h,0.5,HBSS,92.0
+h,2.0,HBSS,86.7
+h,4.0,HBSS,81.9
+h,10.0,HBSS,66.8
+h,24.0,HBSS,3.5
+h,0.5,BSMIS,76.4
+h,2.0,BSMIS,60.1
+h,4.0,BSMIS,26.6
+h,10.0,BSMIS,3.3
+h,24.0,BSMIS,0.0
+h,2.0,pH 6.5,44.7
+h,4.0,pH 6.5,33.2
+h,10.0,pH 6.5,10.1
+h,24.0,pH 6.5,0.0
+h,2.0,pH 7.0,71.9
+h,4.0,pH 7.0,46.7
+h,10.0,pH 7.0,23.6
+h,24.0,pH 7.0,0.0
+h,2.0,pH 7.5,78.4
+h,4.0,pH 7.5,76.9
+h,10.0,pH 7.5,56.8
+h,24.0,pH 7.5,0.0
+h,2.0,pH 8.0,84.9
+h,4.0,pH 8.0,81.9
+h,10.0,pH 8.0,70.1
+h,24.0,pH 8.0,0.0

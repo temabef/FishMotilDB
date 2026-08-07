@@ -1,0 +1,38 @@
+{
+  "curve_id": "galo_2013_fish_6",
+  "species_latin": "Leiarius marmoratus",
+  "species_common": "Amazon catfish",
+  "treatment_category": "control",
+  "treatment_name": "Fish 6 (Cold Storage)",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "stored",
+  "time_unit": "hours",
+  "time_points": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "motility_pct": [
+    85.0,
+    85.0,
+    85.0,
+    85.0,
+    85.0,
+    60.0,
+    20.0,
+    20.0
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1590/1519-6984.00313",
+  "source_authors": "Galo J.M. et al.",
+  "source_year": 2013,
+  "source_figure": "Fig 2",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

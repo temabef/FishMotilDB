@@ -1,0 +1,42 @@
+{
+  "curve_id": "alavi_2004_kcl_0_2_mm",
+  "species_latin": "Acipenser persicus",
+  "species_common": "Persian Sturgeon",
+  "treatment_category": "ions",
+  "treatment_name": "KCl 0.2 mM",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    5,
+    15,
+    30,
+    45,
+    60,
+    90,
+    120,
+    150,
+    180,
+    210
+  ],
+  "motility_pct": [
+    72.5,
+    62.8,
+    49.2,
+    38.1,
+    28.8,
+    16.8,
+    10.2,
+    6.8,
+    7.8,
+    3.2
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1530/rep.1.00244",
+  "source_authors": "Alavi S.M.H. et al.",
+  "source_year": 2004,
+  "source_figure": "Fig 4a",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

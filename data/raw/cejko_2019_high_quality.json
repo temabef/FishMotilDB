@@ -1,0 +1,28 @@
+{
+  "curve_id": "cejko_2019_high_quality",
+  "species_latin": "Cyprinus carpio",
+  "species_common": "Common Carp",
+  "treatment_category": "extender",
+  "treatment_name": "ASP (High Quality Sperm)",
+  "motility_method": "CASA",
+  "sperm_state": "stored",
+  "time_unit": "hours",
+  "time_points": [
+    0,
+    1,
+    24
+  ],
+  "motility_pct": [
+    60.0,
+    83.0,
+    90.0
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1016/j.aquaculture.2019.03.049",
+  "source_authors": "Cejko B.I. et al.",
+  "source_year": 2019,
+  "source_figure": "Fig 1A",
+  "extraction_method": "visual_ai",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

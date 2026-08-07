@@ -1,0 +1,25 @@
+Time_days,Method,Percent_Motile_Cells
+0,Distilled water + 0 min warming,75.0
+3,Distilled water + 0 min warming,8.6
+6,Distilled water + 0 min warming,7.4
+9,Distilled water + 0 min warming,6.1
+0,Distilled water + 10 min warming,75.0
+3,Distilled water + 10 min warming,57.6
+6,Distilled water + 10 min warming,52.7
+9,Distilled water + 10 min warming,46.5
+0,Distilled water + 20 min warming,75.0
+3,Distilled water + 20 min warming,75.3
+6,Distilled water + 20 min warming,68.6
+9,Distilled water + 20 min warming,57.6
+0,Perchec solution + 0 min warming,75.0
+3,Perchec solution + 0 min warming,4.9
+6,Perchec solution + 0 min warming,5.5
+9,Perchec solution + 0 min warming,3.7
+0,Perchec solution + 10 min warming,75.0
+3,Perchec solution + 10 min warming,50.2
+6,Perchec solution + 10 min warming,43.5
+9,Perchec solution + 10 min warming,30.0
+0,Perchec solution + 20 min warming,75.0
+3,Perchec solution + 20 min warming,57.6
+6,Perchec solution + 20 min warming,48.4
+9,Perchec solution + 20 min warming,33.7

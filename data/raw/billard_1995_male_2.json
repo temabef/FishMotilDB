@@ -1,0 +1,38 @@
+{
+  "curve_id": "billard_1995_male_2",
+  "species_latin": "Cyprinus carpio",
+  "species_common": "Common Carp",
+  "treatment_category": "control",
+  "treatment_name": "male 2 (50 mM NaCl)",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "fresh",
+  "time_unit": "minutes",
+  "time_points": [
+    0.39,
+    0.59,
+    1.08,
+    1.57,
+    2.06,
+    3.07,
+    4.08,
+    5.08
+  ],
+  "motility_pct": [
+    97.7,
+    90.0,
+    48.5,
+    42.7,
+    26.9,
+    18.1,
+    12.7,
+    7.3
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/0044-8486(94)00231-C",
+  "source_authors": "Billard R. et al.",
+  "source_year": 1995,
+  "source_figure": "Fig 4",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

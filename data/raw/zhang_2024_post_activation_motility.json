@@ -1,0 +1,30 @@
+{
+  "curve_id": "zhang_2024_post_activation_motility",
+  "species_latin": "Cyprinus carpio",
+  "species_common": "Common Carp",
+  "treatment_category": "control",
+  "treatment_name": "Delayed Activation Kinetics (20C)",
+  "motility_method": "CASA",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    15,
+    45,
+    90,
+    180
+  ],
+  "motility_pct": [
+    15.2,
+    77.8,
+    79.1,
+    41.8
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1016/j.aquaculture.2024.740588",
+  "source_authors": "Zhang S. et al.",
+  "source_year": 2024,
+  "source_figure": "Fig 1E",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

@@ -1,0 +1,32 @@
+{
+  "curve_id": "alavi_2006_2nd_stripping__as3",
+  "species_latin": "Acipenser persicus",
+  "species_common": "Persian sturgeon",
+  "treatment_category": "activation_media",
+  "treatment_name": "2nd Stripping (AS3)",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    5,
+    15,
+    30,
+    45,
+    60
+  ],
+  "motility_pct": [
+    79.9,
+    64.9,
+    30.0,
+    20.1,
+    4.2
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1111/j.1439-0426.2007.00994.x",
+  "source_authors": "Alavi S.M.H. et al.",
+  "source_year": 2006,
+  "source_figure": "Fig 1",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

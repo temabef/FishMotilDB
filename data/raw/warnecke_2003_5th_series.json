@@ -1,0 +1,34 @@
+{
+  "curve_id": "warnecke_2003_5th_series",
+  "species_latin": "Cyprinus carpio",
+  "species_common": "Common Carp",
+  "treatment_category": "extender",
+  "treatment_name": "5th series",
+  "motility_method": "CASA",
+  "sperm_state": "stored",
+  "time_unit": "seconds",
+  "time_points": [
+    15,
+    20,
+    30,
+    40,
+    45,
+    60
+  ],
+  "motility_pct": [
+    70.0,
+    70.0,
+    63.0,
+    58.0,
+    30.0,
+    12.0
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1016/S0044-8486(02)00371-X",
+  "source_authors": "Warnecke D. & Pluta H.J.",
+  "source_year": 2003,
+  "source_figure": "Fig 1 (Motile Sperm)",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

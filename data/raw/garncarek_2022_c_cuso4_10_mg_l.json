@@ -1,0 +1,36 @@
+{
+  "curve_id": "garncarek_2022_c_cuso4_10_mg_l",
+  "species_latin": "Oncorhynchus mykiss",
+  "species_common": "Rainbow Trout",
+  "treatment_category": "disease_model",
+  "treatment_name": "C_CuSO4_10_mg/L",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "stored",
+  "time_unit": "hours",
+  "time_points": [
+    0,
+    2,
+    12,
+    24,
+    48,
+    72,
+    96
+  ],
+  "motility_pct": [
+    87.0,
+    80.0,
+    77.0,
+    70.0,
+    30.0,
+    20.0,
+    4.0
+  ],
+  "motility_type": "total",
+  "source_doi": "10.3390/ijerph19148486",
+  "source_authors": "Garncarek M. et al.",
+  "source_year": 2022,
+  "source_figure": "Fig 1 A-C",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

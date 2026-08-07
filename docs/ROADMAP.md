@@ -4,9 +4,25 @@ This document tracks our development progress, achievements, and future ambition
 
 ## 📊 Current Status
 
-- **Total Papers Processed:** 4
-- **Total Curves Extracted:** 16
+- **Total Papers Processed:** 64
+- **Total Curves Extracted:** 527
 - **Current Version:** v2.0 (Vanilla JS Architecture)
+
+---
+
+## 🐟 Species Roadmap
+
+To prove the robustness of the architecture, we are systematically expanding across diverse fish taxa with unique sperm biology:
+1. **Zebrafish (*Danio rerio*) - DONE:** Proved the concept using a biomedical model organism with rapid (1-2 min) motility decay.
+2. **Carp (*Cyprinus carpio*) - DONE:** Successfully hit our 50-curve milestone! Proved the architecture handles advanced temporal scales (days/hours) and complex cryopreservation equilibration toxicity.
+3. **Salmonids (e.g., Rainbow Trout, *Oncorhynchus mykiss*) - IN PROGRESS:** Crucial commercial species. We successfully introduced the first 3 curves for Trout! Known for highly concentrated sperm and very specific Potassium (K+) inhibition mechanisms.
+4. **Sturgeons (*Acipenseridae*) - DONE:** Proved our architecture against non-teleost fish. Amassed over 100 curves!
+5. **Catfish (*Siluriformes*) - DONE:** Warm-water aquaculture staples with distinct dilution requirements. Over 70 curves extracted!
+6. **Characiformes (e.g., Tambaqui, Pacu) - DONE:** Major South American aquaculture species.
+7. **Marine Perciformes (e.g., Sea Bream, Sea Bass) - PLANNED:** Hugely important for European and Mediterranean marine aquaculture.
+8. **Flatfish (e.g., Turbot, Halibut) - PLANNED:** Highly valuable marine species with unique salinity-dependent activation.
+9. **Tilapia (*Cichlidae*) - IN PROGRESS:** Global food-security staples with distinct motility kinetics.
+10. **Eels (*Anguillidae*) - PLANNED:** Fascinating reproductive biology and notoriously challenging artificial reproduction.
 
 ---
 
@@ -30,8 +46,12 @@ This document tracks our development progress, achievements, and future ambition
 
 ## 🚀 Future Horizons (Phase 3+)
 
-### 1. The Meta-Analysis Engine
-*Target: 20-30+ Curves*
+### 1. The Publication Target (1000 Curves / 100 Papers)
+*Target: 1000 Curves & 100 Papers*
+We are officially targeting a massive milestone of 1,000 extracted curves across 100 peer-reviewed papers before submitting the FishMotilDB manuscript. This scale will guarantee that the database is the definitive, undisputed global repository for fish sperm kinetics.
+
+### 2. The Meta-Analysis Engine
+*Target: Post-Publication*
 Once the database reaches critical mass, we will introduce a "Meta-Analysis Mode." Users will be able to select multiple treatments across entirely different papers and automatically generate statistical comparisons (e.g., comparing the decay half-life of 10% DMSO vs 5% Methanol across all published zebrafish studies).
 
 ### 2. Predictive Modeling (Machine Learning)
@@ -40,3 +60,7 @@ By leveraging our structured dataset, we plan to implement a predictive algorith
 
 ### 3. Public Deployment & Vercel Hosting
 Because our v2.0 architecture is entirely static HTML/JS/CSS, we will deploy the final application to **Vercel's Hobby Tier**. This guarantees massive bandwidth, zero maintenance costs, and a permanent, highly accessible home for the global research community to query the data.
+
+### 4. Phase 4: FishSpermMorphoDB (Computer Vision & Morphology)
+*Target: Post-Publication Expansion*
+While Phase 1-3 focus strictly on *kinetic function* (motility decline), Phase 4 will introduce a visual morphological atlas. Research shows that cryopreservation causes highly specific physical defects (e.g., macrocephaly, loose heads, curled/broken tails). Currently, there is a lack of standardization in how these are classified. We will build an AI-powered visual database where researchers can upload microscopy images of thawed sperm, and our custom Machine Learning model will automatically classify and quantify the structural damage, eventually correlating morphological defects mathematically with the kinetic decay curves.

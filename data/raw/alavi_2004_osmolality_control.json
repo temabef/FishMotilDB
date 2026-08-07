@@ -1,0 +1,42 @@
+{
+  "curve_id": "alavi_2004_osmolality_control",
+  "species_latin": "Acipenser persicus",
+  "species_common": "Persian Sturgeon",
+  "treatment_category": "osmolarity",
+  "treatment_name": "Osmolality Control",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    5,
+    15,
+    30,
+    45,
+    60,
+    90,
+    120,
+    150,
+    180,
+    210
+  ],
+  "motility_pct": [
+    81.5,
+    73.2,
+    60.2,
+    41.2,
+    31.5,
+    25.2,
+    11.8,
+    11.2,
+    5.2,
+    3.5
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1530/rep.1.00244",
+  "source_authors": "Alavi S.M.H. et al.",
+  "source_year": 2004,
+  "source_figure": "Fig 7a",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

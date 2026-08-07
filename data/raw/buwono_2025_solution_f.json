@@ -1,0 +1,28 @@
+{
+  "curve_id": "buwono_2025_solution_f",
+  "species_latin": "Clarias gariepinus",
+  "species_common": "African sharptooth catfish",
+  "treatment_category": "control",
+  "treatment_name": "Solution F",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    50,
+    100,
+    150
+  ],
+  "motility_pct": [
+    43.9,
+    42.4,
+    40.3
+  ],
+  "motility_type": "total",
+  "source_doi": "10.9734/jabb/2025/v28i113321",
+  "source_authors": "Buwono I.D.",
+  "source_year": 2025,
+  "source_figure": "Fig 2",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

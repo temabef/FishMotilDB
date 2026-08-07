@@ -1,0 +1,32 @@
+{
+  "curve_id": "mansour_2005_semen_type_ii",
+  "species_latin": "Clarias gariepinus",
+  "species_common": "African catfish",
+  "treatment_category": "phenotype",
+  "treatment_name": "Semen Type II",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    10,
+    20,
+    30,
+    40,
+    50
+  ],
+  "motility_pct": [
+    75.4,
+    32.4,
+    7.0,
+    0.0,
+    0.0
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1111/j.1365-2109.2005.01363.x",
+  "source_authors": "Mansour N. et al.",
+  "source_year": 2005,
+  "source_figure": "Fig 1",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

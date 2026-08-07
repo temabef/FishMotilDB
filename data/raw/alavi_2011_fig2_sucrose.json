@@ -1,0 +1,32 @@
+{
+  "curve_id": "alavi_2011_fig2_sucrose",
+  "species_latin": "Acipenser ruthenus",
+  "species_common": "Sterlet",
+  "treatment_category": "chemical_inhibition",
+  "treatment_name": "Sucrose",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    15,
+    30,
+    60,
+    90,
+    120
+  ],
+  "motility_pct": [
+    100.0,
+    100.0,
+    86.2,
+    73.0,
+    56.5
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/j.cbpa.2011.05.026",
+  "source_authors": "Alavi S.M.H. et al.",
+  "source_year": 2011,
+  "source_figure": "Fig 2a",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

@@ -1,0 +1,30 @@
+{
+  "curve_id": "judycka_2017_control",
+  "species_latin": "Oncorhynchus mykiss",
+  "species_common": "Rainbow Trout",
+  "treatment_category": "activation_media",
+  "treatment_name": "Control",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "thawed",
+  "time_unit": "minutes",
+  "time_points": [
+    0,
+    15,
+    60,
+    120
+  ],
+  "motility_pct": [
+    51.8,
+    46.1,
+    43.7,
+    29.8
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/j.ygcen.2016.06.016",
+  "source_authors": "Judycka S. et al.",
+  "source_year": 2017,
+  "source_figure": "Fig 1A",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

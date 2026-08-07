@@ -1,0 +1,31 @@
+Time_s,Method,Percent_Motile_Cells
+10,A. persicus (Fresh),89.8
+20,A. persicus (Fresh),88.0
+30,A. persicus (Fresh),82.5
+40,A. persicus (Fresh),71.1
+50,A. persicus (Fresh),69.3
+90,A. persicus (Fresh),68.1
+10,A. persicus (1 day),88.0
+20,A. persicus (1 day),86.1
+30,A. persicus (1 day),79.5
+40,A. persicus (1 day),69.3
+50,A. persicus (1 day),68.1
+90,A. persicus (1 day),67.5
+10,A. persicus (2 days),86.1
+20,A. persicus (2 days),82.5
+30,A. persicus (2 days),76.5
+40,A. persicus (2 days),71.1
+50,A. persicus (2 days),69.9
+90,A. persicus (2 days),67.5
+10,A. persicus (3 days),84.9
+20,A. persicus (3 days),81.3
+30,A. persicus (3 days),70.5
+40,A. persicus (3 days),64.5
+50,A. persicus (3 days),61.4
+90,A. persicus (3 days),59.6
+10,A. persicus (6 days),78.9
+20,A. persicus (6 days),77.1
+30,A. persicus (6 days),69.3
+40,A. persicus (6 days),64.5
+50,A. persicus (6 days),49.4
+90,A. persicus (6 days),38.0

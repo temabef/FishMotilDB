@@ -1,0 +1,81 @@
+Time_Storage_Period,Method,Percent_Motile_Cells
+1 Hour,G1,91.0
+1 Hour,G2,92.5
+1 Hour,G3,91.0
+1 Hour,G4,90.1
+1 Hour,G5,86.4
+12 Hours,G1,75.9
+12 Hours,G2,71.7
+12 Hours,G3,74.7
+12 Hours,G4,77.7
+12 Hours,G5,73.5
+24 Hours,G1,53.6
+24 Hours,G2,54.8
+24 Hours,G3,57.8
+24 Hours,G4,57.8
+24 Hours,G5,56.6
+36 Hours,G1,21.7
+36 Hours,G2,26.5
+36 Hours,G3,25.3
+36 Hours,G4,23.5
+36 Hours,G5,25.9
+1 Hour,E21,96.0
+1 Hour,E22,90.5
+1 Hour,E23,92.0
+1 Hour,E24,98.0
+1 Hour,E25,96.0
+1 Hour,E26,93.0
+1 Hour,E27,95.0
+1 Hour,Undiluted sperm (Con),83.5
+12 Hours,E21,80.0
+12 Hours,E22,79.5
+12 Hours,E23,64.5
+12 Hours,E24,80.0
+12 Hours,E25,81.0
+12 Hours,E26,80.5
+12 Hours,E27,82.5
+12 Hours,Undiluted sperm (Con),35.5
+24 Hours,E21,51.0
+24 Hours,E22,54.0
+24 Hours,E23,4.0
+24 Hours,E24,26.5
+24 Hours,E25,66.5
+24 Hours,E26,68.0
+24 Hours,E27,71.0
+24 Hours,Undiluted sperm (Con),1.5
+36 Hours,E21,6.5
+36 Hours,E22,7.5
+36 Hours,E23,1.5
+36 Hours,E24,1.5
+36 Hours,E25,22.5
+36 Hours,E26,31.0
+36 Hours,E27,48.5
+36 Hours,Undiluted sperm (Con),0.0
+48 Hours,E21,1.0
+48 Hours,E22,1.0
+48 Hours,E23,1.0
+48 Hours,E24,1.0
+48 Hours,E25,1.0
+48 Hours,E26,3.5
+48 Hours,E27,5.0
+48 Hours,Undiluted sperm (Con),0.0
+Immediate,A,86.5
+Immediate,B,86.0
+Immediate,C,63.0
+Immediate,D,72.5
+Immediate,Undiluted sperm (Con),87.0
+12 Hours,A,76.5
+12 Hours,B,65.5
+12 Hours,C,41.5
+12 Hours,D,43.5
+12 Hours,Undiluted sperm (Con),42.5
+24 Hours,A,39.5
+24 Hours,B,11.5
+24 Hours,C,18.0
+24 Hours,D,10.5
+24 Hours,Undiluted sperm (Con),1.0
+36 Hours,A,5.0
+36 Hours,B,0.0
+36 Hours,C,0.0
+36 Hours,D,0.0
+36 Hours,Undiluted sperm (Con),0.0

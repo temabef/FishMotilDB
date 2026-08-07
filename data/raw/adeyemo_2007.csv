@@ -1,0 +1,29 @@
+Time_h,Method,Percent_Motile_Cells
+0,Trial 1,85
+24,Trial 1,60
+48,Trial 1,30
+72,Trial 1,10
+96,Trial 1,0
+120,Trial 1,0
+144,Trial 1,0
+0,Trial 2,90
+24,Trial 2,70
+48,Trial 2,40
+72,Trial 2,20
+96,Trial 2,15
+120,Trial 2,5
+144,Trial 2,0
+0,Trial 3,80
+24,Trial 3,40
+48,Trial 3,10
+72,Trial 3,0
+96,Trial 3,0
+120,Trial 3,0
+144,Trial 3,0
+0,Trial 4 (Control),90
+24,Trial 4 (Control),85
+48,Trial 4 (Control),65
+72,Trial 4 (Control),10
+96,Trial 4 (Control),0
+120,Trial 4 (Control),0
+144,Trial 4 (Control),0

@@ -1,0 +1,36 @@
+{
+  "curve_id": "adeyemo_2007_trial_3",
+  "species_latin": "Clarias gariepinus",
+  "species_common": "African catfish",
+  "treatment_category": "extender",
+  "treatment_name": "Trial 3 (Cold Storage 5\u00b0C)",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "stored",
+  "time_unit": "hours",
+  "time_points": [
+    0,
+    24,
+    48,
+    72,
+    96,
+    120,
+    144
+  ],
+  "motility_pct": [
+    80,
+    40,
+    10,
+    0,
+    0,
+    0,
+    0
+  ],
+  "motility_type": "total",
+  "source_doi": "10.4314/jasem.v11i1.46827",
+  "source_authors": "Adeyemo O.K. et al.",
+  "source_year": 2007,
+  "source_figure": "Table 3",
+  "extraction_method": "direct_from_table",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

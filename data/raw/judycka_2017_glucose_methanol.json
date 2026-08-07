@@ -1,0 +1,30 @@
+{
+  "curve_id": "judycka_2017_glucose_methanol",
+  "species_latin": "Oncorhynchus mykiss",
+  "species_common": "Rainbow Trout",
+  "treatment_category": "activation_media",
+  "treatment_name": "Glucose-methanol",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "thawed",
+  "time_unit": "minutes",
+  "time_points": [
+    0,
+    15,
+    60,
+    120
+  ],
+  "motility_pct": [
+    46.5,
+    46.1,
+    38.4,
+    20.4
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/j.ygcen.2016.06.016",
+  "source_authors": "Judycka S. et al.",
+  "source_year": 2017,
+  "source_figure": "Fig 1A",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

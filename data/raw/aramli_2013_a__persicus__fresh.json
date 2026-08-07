@@ -1,0 +1,34 @@
+{
+  "curve_id": "aramli_2013_a__persicus__fresh",
+  "species_latin": "Acipenser persicus",
+  "species_common": "Persian sturgeon",
+  "treatment_category": "control",
+  "treatment_name": "A. persicus (Fresh)",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    90
+  ],
+  "motility_pct": [
+    89.8,
+    88.0,
+    82.5,
+    71.1,
+    69.3,
+    68.1
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/j.anireprosci.2013.10.010",
+  "source_authors": "Aramli M.S. et al.",
+  "source_year": 2013,
+  "source_figure": "Fig 1",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

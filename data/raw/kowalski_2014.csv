@@ -1,0 +1,37 @@
+Time_days,Method,Percent_Motile_Cells
+1,Rainbow trout (Air),88.1
+3,Rainbow trout (Air),84.6
+6,Rainbow trout (Air),78.6
+9,Rainbow trout (Air),82.1
+12,Rainbow trout (Air),67.7
+15,Rainbow trout (Air),53.2
+18,Rainbow trout (Air),43.3
+21,Rainbow trout (Air),46.3
+24,Rainbow trout (Air),23.4
+27,Rainbow trout (Air),26.4
+30,Rainbow trout (Air),26.4
+33,Rainbow trout (Air),13.4
+1,Rainbow trout (Oxygen),86.1
+3,Rainbow trout (Oxygen),84.6
+6,Rainbow trout (Oxygen),83.6
+9,Rainbow trout (Oxygen),75.1
+12,Rainbow trout (Oxygen),48.3
+15,Rainbow trout (Oxygen),29.4
+18,Rainbow trout (Oxygen),9.0
+21,Rainbow trout (Oxygen),0.0
+1,Sterlet (Air),90.0
+4,Sterlet (Air),83.0
+7,Sterlet (Air),75.0
+10,Sterlet (Air),70.0
+1,Sterlet (Oxygen),87.0
+4,Sterlet (Oxygen),55.0
+7,Sterlet (Oxygen),12.0
+10,Sterlet (Oxygen),0.0
+1,Common carp (Air),61.0
+2,Common carp (Air),57.0
+3,Common carp (Air),48.0
+4,Common carp (Air),41.0
+1,Common carp (Oxygen),61.0
+2,Common carp (Oxygen),63.0
+3,Common carp (Oxygen),52.5
+4,Common carp (Oxygen),40.0

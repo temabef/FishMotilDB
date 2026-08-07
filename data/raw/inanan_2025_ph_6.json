@@ -1,0 +1,26 @@
+{
+  "curve_id": "inanan_2025_ph_6",
+  "species_latin": "Oreochromis niloticus",
+  "species_common": "Nile tilapia",
+  "treatment_category": "activation_media",
+  "treatment_name": "Activation at pH 6",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    12,
+    300
+  ],
+  "motility_pct": [
+    91.3,
+    38.9
+  ],
+  "motility_type": "total",
+  "source_doi": "10.24925/turjaf.v13i8.2103-2110.7693",
+  "source_authors": "Inanan B.E.",
+  "source_year": 2025,
+  "source_figure": "Fig 4",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

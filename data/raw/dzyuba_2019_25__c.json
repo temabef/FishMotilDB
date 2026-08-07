@@ -1,0 +1,42 @@
+{
+  "curve_id": "dzyuba_2019_25__c",
+  "species_latin": "Oreochromis niloticus",
+  "species_common": "Nile tilapia",
+  "treatment_category": "activation_media",
+  "treatment_name": "25 \u00b0C Activation",
+  "motility_method": "CASA",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    0,
+    100,
+    200,
+    300,
+    400,
+    500,
+    600,
+    700,
+    800,
+    850
+  ],
+  "motility_pct": [
+    95.3,
+    84.1,
+    72.9,
+    61.7,
+    50.5,
+    39.2,
+    28.0,
+    16.8,
+    5.6,
+    0.0
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/j.anireprosci.2019.01.010",
+  "source_authors": "Dzyuba B. et al.",
+  "source_year": 2019,
+  "source_figure": "Fig 1",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

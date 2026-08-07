@@ -1,0 +1,34 @@
+{
+  "curve_id": "j_theriogenology_2008_11_006_fig4a_90_mm_na",
+  "species_latin": "Danio rerio",
+  "species_common": "Zebrafish",
+  "treatment_category": "osmolality",
+  "treatment_name": "90 mM Na",
+  "motility_method": "CASA",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    10,
+    30,
+    63,
+    87,
+    123,
+    146
+  ],
+  "motility_pct": [
+    21.5,
+    76.5,
+    69.0,
+    64.0,
+    53.0,
+    48.0
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1016/j.theriogenology.2008.11.006",
+  "source_authors": "Wilson-Leedy J. G. et al.",
+  "source_year": 2008,
+  "source_figure": "Fig 4A",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

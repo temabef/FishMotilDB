@@ -1,0 +1,73 @@
+Time_s,Method,Percent_Motile_Cells
+10,A. gueldenstaedtii (Fresh),95.4
+20,A. gueldenstaedtii (Fresh),95.4
+30,A. gueldenstaedtii (Fresh),95.4
+40,A. gueldenstaedtii (Fresh),93.3
+50,A. gueldenstaedtii (Fresh),92.4
+90,A. gueldenstaedtii (Fresh),69.7
+10,A. gueldenstaedtii (1 day),95.4
+20,A. gueldenstaedtii (1 day),94.5
+30,A. gueldenstaedtii (1 day),94.5
+40,A. gueldenstaedtii (1 day),93.3
+50,A. gueldenstaedtii (1 day),92.4
+90,A. gueldenstaedtii (1 day),69.7
+10,A. gueldenstaedtii (2 days),95.4
+20,A. gueldenstaedtii (2 days),94.5
+30,A. gueldenstaedtii (2 days),94.5
+40,A. gueldenstaedtii (2 days),93.3
+50,A. gueldenstaedtii (2 days),87.0
+90,A. gueldenstaedtii (2 days),57.1
+10,A. gueldenstaedtii (3 days),95.4
+20,A. gueldenstaedtii (3 days),94.5
+30,A. gueldenstaedtii (3 days),94.5
+40,A. gueldenstaedtii (3 days),93.3
+50,A. gueldenstaedtii (3 days),84.0
+90,A. gueldenstaedtii (3 days),57.1
+10,A. gueldenstaedtii (6 days),84.9
+20,A. gueldenstaedtii (6 days),82.4
+30,A. gueldenstaedtii (6 days),64.7
+40,A. gueldenstaedtii (6 days),80.3
+50,A. gueldenstaedtii (6 days),47.5
+90,A. gueldenstaedtii (6 days),25.2
+10,A. gueldenstaedtii (9 days),0.0
+20,A. gueldenstaedtii (9 days),0.0
+30,A. gueldenstaedtii (9 days),0.0
+40,A. gueldenstaedtii (9 days),0.0
+50,A. gueldenstaedtii (9 days),0.0
+90,A. gueldenstaedtii (9 days),0.0
+10,A. baerii (Fresh),96.6
+20,A. baerii (Fresh),95.8
+30,A. baerii (Fresh),93.6
+40,A. baerii (Fresh),91.1
+50,A. baerii (Fresh),89.4
+90,A. baerii (Fresh),72.9
+10,A. baerii (1 day),96.6
+20,A. baerii (1 day),95.8
+30,A. baerii (1 day),93.6
+40,A. baerii (1 day),89.4
+50,A. baerii (1 day),87.3
+90,A. baerii (1 day),67.8
+10,A. baerii (2 days),96.6
+20,A. baerii (2 days),95.8
+30,A. baerii (2 days),92.8
+40,A. baerii (2 days),87.3
+50,A. baerii (2 days),75.4
+90,A. baerii (2 days),56.4
+10,A. baerii (3 days),96.6
+20,A. baerii (3 days),95.8
+30,A. baerii (3 days),89.4
+40,A. baerii (3 days),83.9
+50,A. baerii (3 days),71.2
+90,A. baerii (3 days),56.4
+10,A. baerii (6 days),85.2
+20,A. baerii (6 days),79.7
+30,A. baerii (6 days),63.1
+40,A. baerii (6 days),53.4
+50,A. baerii (6 days),45.3
+90,A. baerii (6 days),28.0
+10,A. baerii (9 days),0.0
+20,A. baerii (9 days),0.0
+30,A. baerii (9 days),0.0
+40,A. baerii (9 days),0.0
+50,A. baerii (9 days),0.0
+90,A. baerii (9 days),0.0

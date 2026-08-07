@@ -1,0 +1,25 @@
+Time_min,Method,Percent_Motile_Cells
+1,TM - XY,56.6
+3,TM - XY,35.5
+5,TM - XY,30.0
+7,TM - XY,18.4
+1,TM - XX,58.2
+3,TM - XX,37.6
+5,TM - XX,30.5
+7,TM - XX,23.7
+1,TM - YY,53.4
+3,TM - YY,34.5
+5,TM - YY,29.5
+7,TM - YY,17.6
+1,PM - XY,43.9
+3,PM - XY,22.4
+5,PM - XY,16.6
+7,PM - XY,8.9
+1,PM - XX,47.6
+3,PM - XX,23.7
+5,PM - XX,17.9
+7,PM - XX,12.6
+1,PM - YY,42.4
+3,PM - YY,21.6
+5,PM - YY,17.1
+7,PM - YY,8.9

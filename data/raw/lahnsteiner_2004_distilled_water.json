@@ -1,0 +1,32 @@
+{
+  "curve_id": "lahnsteiner_2004_distilled_water",
+  "species_latin": "Acipenser ruthenus",
+  "species_common": "Sterlet",
+  "treatment_category": "activation_media",
+  "treatment_name": "Distilled Water",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    10,
+    60,
+    120,
+    180,
+    240
+  ],
+  "motility_pct": [
+    90.3,
+    83.7,
+    67.5,
+    18.9,
+    3.9
+  ],
+  "motility_type": "total",
+  "source_doi": "Aquaculture Research, 2004, 35, 519-528",
+  "source_authors": "Lahnsteiner F. et al.",
+  "source_year": 2004,
+  "source_figure": "Table 1",
+  "extraction_method": "transcription",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

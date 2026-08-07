@@ -1,0 +1,127 @@
+Time_days,Species,Method,Percent_Motile_Cells
+0,O. mykiss,Fresh sperm,98.0
+1,O. mykiss,Fresh sperm,90.0
+2,O. mykiss,Fresh sperm,0.0
+3,O. mykiss,Fresh sperm,0.0
+4,O. mykiss,Fresh sperm,0.0
+5,O. mykiss,Fresh sperm,0.0
+6,O. mykiss,Fresh sperm,0.0
+7,O. mykiss,Fresh sperm,0.0
+0,O. mykiss,Control,98.0
+1,O. mykiss,Control,91.67
+2,O. mykiss,Control,82.50
+3,O. mykiss,Control,72.50
+4,O. mykiss,Control,37.00
+5,O. mykiss,Control,26.67
+6,O. mykiss,Control,13.33
+7,O. mykiss,Control,0.0
+0,O. mykiss,0.5 mM L-tryptophan,98.0
+1,O. mykiss,0.5 mM L-tryptophan,90.0
+2,O. mykiss,0.5 mM L-tryptophan,88.0
+3,O. mykiss,0.5 mM L-tryptophan,78.0
+4,O. mykiss,0.5 mM L-tryptophan,38.75
+5,O. mykiss,0.5 mM L-tryptophan,30.00
+6,O. mykiss,0.5 mM L-tryptophan,15.26
+7,O. mykiss,0.5 mM L-tryptophan,0.0
+0,O. mykiss,1 mM L-tryptophan,90.0
+1,O. mykiss,1 mM L-tryptophan,84.67
+2,O. mykiss,1 mM L-tryptophan,83.0
+3,O. mykiss,1 mM L-tryptophan,82.0
+4,O. mykiss,1 mM L-tryptophan,37.50
+5,O. mykiss,1 mM L-tryptophan,25.0
+6,O. mykiss,1 mM L-tryptophan,13.0
+7,O. mykiss,1 mM L-tryptophan,0.0
+0,O. mykiss,2 mM L-tryptophan,86.67
+1,O. mykiss,2 mM L-tryptophan,76.67
+2,O. mykiss,2 mM L-tryptophan,71.25
+3,O. mykiss,2 mM L-tryptophan,61.25
+4,O. mykiss,2 mM L-tryptophan,26.67
+5,O. mykiss,2 mM L-tryptophan,13.33
+6,O. mykiss,2 mM L-tryptophan,0.0
+7,O. mykiss,2 mM L-tryptophan,0.0
+0,O. mykiss,4 mM L-tryptophan,76.67
+1,O. mykiss,4 mM L-tryptophan,66.67
+2,O. mykiss,4 mM L-tryptophan,53.33
+3,O. mykiss,4 mM L-tryptophan,43.33
+4,O. mykiss,4 mM L-tryptophan,18.33
+5,O. mykiss,4 mM L-tryptophan,11.67
+6,O. mykiss,4 mM L-tryptophan,0.0
+7,O. mykiss,4 mM L-tryptophan,0.0
+0,S. fontinalis,Fresh sperm,89.50
+1,S. fontinalis,Fresh sperm,60.00
+2,S. fontinalis,Fresh sperm,40.00
+3,S. fontinalis,Fresh sperm,0.0
+4,S. fontinalis,Fresh sperm,0.0
+5,S. fontinalis,Fresh sperm,0.0
+6,S. fontinalis,Fresh sperm,0.0
+7,S. fontinalis,Fresh sperm,0.0
+8,S. fontinalis,Fresh sperm,0.0
+9,S. fontinalis,Fresh sperm,0.0
+10,S. fontinalis,Fresh sperm,0.0
+11,S. fontinalis,Fresh sperm,0.0
+12,S. fontinalis,Fresh sperm,0.0
+0,S. fontinalis,Control,90.0
+1,S. fontinalis,Control,66.67
+2,S. fontinalis,Control,57.20
+3,S. fontinalis,Control,15.0
+4,S. fontinalis,Control,13.33
+5,S. fontinalis,Control,0.0
+6,S. fontinalis,Control,0.0
+7,S. fontinalis,Control,0.0
+8,S. fontinalis,Control,0.0
+9,S. fontinalis,Control,0.0
+10,S. fontinalis,Control,0.0
+11,S. fontinalis,Control,0.0
+12,S. fontinalis,Control,0.0
+0,S. fontinalis,0.5 mM L-tryptophan,90.0
+1,S. fontinalis,0.5 mM L-tryptophan,78.0
+2,S. fontinalis,0.5 mM L-tryptophan,77.0
+3,S. fontinalis,0.5 mM L-tryptophan,59.17
+4,S. fontinalis,0.5 mM L-tryptophan,58.75
+5,S. fontinalis,0.5 mM L-tryptophan,54.33
+6,S. fontinalis,0.5 mM L-tryptophan,50.83
+7,S. fontinalis,0.5 mM L-tryptophan,44.17
+8,S. fontinalis,0.5 mM L-tryptophan,20.00
+9,S. fontinalis,0.5 mM L-tryptophan,15.00
+10,S. fontinalis,0.5 mM L-tryptophan,8.33
+11,S. fontinalis,0.5 mM L-tryptophan,0.0
+12,S. fontinalis,0.5 mM L-tryptophan,0.0
+0,S. fontinalis,1 mM L-tryptophan,87.50
+1,S. fontinalis,1 mM L-tryptophan,80.25
+2,S. fontinalis,1 mM L-tryptophan,76.0
+3,S. fontinalis,1 mM L-tryptophan,50.80
+4,S. fontinalis,1 mM L-tryptophan,17.0
+5,S. fontinalis,1 mM L-tryptophan,10.0
+6,S. fontinalis,1 mM L-tryptophan,7.0
+7,S. fontinalis,1 mM L-tryptophan,0.0
+8,S. fontinalis,1 mM L-tryptophan,0.0
+9,S. fontinalis,1 mM L-tryptophan,0.0
+10,S. fontinalis,1 mM L-tryptophan,0.0
+11,S. fontinalis,1 mM L-tryptophan,0.0
+12,S. fontinalis,1 mM L-tryptophan,0.0
+0,S. fontinalis,2 mM L-tryptophan,85.0
+1,S. fontinalis,2 mM L-tryptophan,83.33
+2,S. fontinalis,2 mM L-tryptophan,75.0
+3,S. fontinalis,2 mM L-tryptophan,22.50
+4,S. fontinalis,2 mM L-tryptophan,15.0
+5,S. fontinalis,2 mM L-tryptophan,6.67
+6,S. fontinalis,2 mM L-tryptophan,5.0
+7,S. fontinalis,2 mM L-tryptophan,0.0
+8,S. fontinalis,2 mM L-tryptophan,0.0
+9,S. fontinalis,2 mM L-tryptophan,0.0
+10,S. fontinalis,2 mM L-tryptophan,0.0
+11,S. fontinalis,2 mM L-tryptophan,0.0
+12,S. fontinalis,2 mM L-tryptophan,0.0
+0,S. fontinalis,4 mM L-tryptophan,83.75
+1,S. fontinalis,4 mM L-tryptophan,82.50
+2,S. fontinalis,4 mM L-tryptophan,72.50
+3,S. fontinalis,4 mM L-tryptophan,15.0
+4,S. fontinalis,4 mM L-tryptophan,12.50
+5,S. fontinalis,4 mM L-tryptophan,4.83
+6,S. fontinalis,4 mM L-tryptophan,3.0
+7,S. fontinalis,4 mM L-tryptophan,0.0
+8,S. fontinalis,4 mM L-tryptophan,0.0
+9,S. fontinalis,4 mM L-tryptophan,0.0
+10,S. fontinalis,4 mM L-tryptophan,0.0
+11,S. fontinalis,4 mM L-tryptophan,0.0
+12,S. fontinalis,4 mM L-tryptophan,0.0

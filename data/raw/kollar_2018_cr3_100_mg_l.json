@@ -1,0 +1,38 @@
+{
+  "curve_id": "kollar_2018_cr3_100_mg_l",
+  "species_latin": "Danio rerio",
+  "species_common": "Zebrafish",
+  "treatment_category": "control",
+  "treatment_name": "Cr3+ 100 mg/L",
+  "motility_method": "CASA",
+  "sperm_state": "fresh",
+  "time_unit": "minutes",
+  "time_points": [
+    30,
+    60,
+    90,
+    120,
+    150,
+    180,
+    210,
+    240
+  ],
+  "motility_pct": [
+    53.1,
+    45.0,
+    43.1,
+    41.9,
+    39.4,
+    36.9,
+    37.5,
+    38.8
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1007/s11356-018-1755-6",
+  "source_authors": "Koll\u00e1r T. et al.",
+  "source_year": 2018,
+  "source_figure": "Cr3+ Exposure",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

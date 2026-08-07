@@ -1,0 +1,30 @@
+{
+  "curve_id": "gennotte_2012_tm___xy",
+  "species_latin": "Oreochromis niloticus",
+  "species_common": "Nile tilapia",
+  "treatment_category": "phenotype",
+  "treatment_name": "Genotype XY (total motility)",
+  "motility_method": "CASA",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    60,
+    180,
+    300,
+    420
+  ],
+  "motility_pct": [
+    56.6,
+    35.5,
+    30.0,
+    18.4
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/j.theriogenology.2012.02.002",
+  "source_authors": "Gennotte V. et al.",
+  "source_year": 2012,
+  "source_figure": "Fig 1",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

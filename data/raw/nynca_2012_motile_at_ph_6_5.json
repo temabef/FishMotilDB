@@ -1,0 +1,40 @@
+{
+  "curve_id": "nynca_2012_motile_at_ph_6_5",
+  "species_latin": "Oncorhynchus mykiss",
+  "species_common": "Rainbow Trout",
+  "treatment_category": "control",
+  "treatment_name": "Motile at pH 6.5",
+  "motility_method": "CASA",
+  "sperm_state": "stored",
+  "time_unit": "days",
+  "time_points": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "motility_pct": [
+    84.7,
+    73.5,
+    65.6,
+    59.3,
+    58.7,
+    48.1,
+    33.3,
+    32.8,
+    23.3
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1111/jai.12053",
+  "source_authors": "Nynca J. et al.",
+  "source_year": 2012,
+  "source_figure": "Fig 1 & 2",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

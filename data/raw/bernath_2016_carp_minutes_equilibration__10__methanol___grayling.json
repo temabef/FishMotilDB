@@ -1,0 +1,28 @@
+{
+  "curve_id": "bernath_2016_carp_minutes_equilibration__10__methanol___grayling",
+  "species_latin": "Cyprinus carpio",
+  "species_common": "Common Carp",
+  "treatment_category": "cryopreservation",
+  "treatment_name": "Equilibration (10% Methanol + Grayling)",
+  "motility_method": "CASA",
+  "sperm_state": "equilibrated",
+  "time_unit": "minutes",
+  "time_points": [
+    0.0,
+    30.0,
+    60.0
+  ],
+  "motility_pct": [
+    85.7,
+    83.9,
+    79.2
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1016/j.ygcen.2016.08.013",
+  "source_authors": "Bern\u00e1th G. et al.",
+  "source_year": 2016,
+  "source_figure": "Fig 1A",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

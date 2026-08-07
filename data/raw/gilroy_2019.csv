@@ -1,0 +1,9 @@
+Time_s,Method,Percent_Motile_Cells
+0,Captive,72.9
+30,Captive,70.3
+60,Captive,72.9
+180,Captive,66.8
+0,Wild,87.9
+30,Wild,86.7
+60,Wild,87.9
+180,Wild,83.3

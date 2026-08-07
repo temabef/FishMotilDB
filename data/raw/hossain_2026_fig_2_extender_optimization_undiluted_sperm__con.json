@@ -1,0 +1,40 @@
+{
+  "curve_id": "hossain_2026_fig_2_extender_optimization_undiluted_sperm__con",
+  "species_latin": "Danio rerio",
+  "species_common": "Zebrafish",
+  "treatment_category": "control",
+  "treatment_name": "Undiluted sperm (Con)",
+  "motility_method": "CASA",
+  "sperm_state": "stored",
+  "time_unit": "hours",
+  "time_points": [
+    1.0,
+    1.0,
+    12.0,
+    12.0,
+    24.0,
+    24.0,
+    36.0,
+    36.0,
+    48.0
+  ],
+  "motility_pct": [
+    83.5,
+    87.0,
+    42.5,
+    35.5,
+    1.0,
+    1.5,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1016/j.anireprosci.2026.108254",
+  "source_authors": "Hossain M. S. et al.",
+  "source_year": 2026,
+  "source_figure": "Fig 2 Extender Optimization",
+  "extraction_method": "raw_data",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "verified"
+}

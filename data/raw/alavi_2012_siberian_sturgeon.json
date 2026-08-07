@@ -1,0 +1,42 @@
+{
+  "curve_id": "alavi_2012_siberian_sturgeon",
+  "species_latin": "Acipenser baerii",
+  "species_common": "Siberian sturgeon",
+  "treatment_category": "control",
+  "treatment_name": "Siberian sturgeon",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    30,
+    45,
+    60,
+    90,
+    120,
+    150,
+    180,
+    210,
+    240,
+    300
+  ],
+  "motility_pct": [
+    98.2,
+    90.0,
+    69.8,
+    60.0,
+    50.2,
+    45.0,
+    20.2,
+    15.0,
+    9.8,
+    5.2
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1007/s11160-012-9270-x",
+  "source_authors": "Alavi S.M.H. et al.",
+  "source_year": 2012,
+  "source_figure": "Fig 3a",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

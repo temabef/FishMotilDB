@@ -28,3 +28,21 @@ The curation process takes advantage of what humans do best (visual pattern reco
 
 ### Step 4: Verification
 1. The **Human** refreshes the Streamlit dashboard (`dashboard/app.py`) to see the new curves instantly appear!
+
+
+
+opening the server 
+python -m http.server 8000 --directory web
+
+available ports 1024-65535
+
+
+System Prompt to copy-paste for new LLM chats for charts
+
+Act as a scientific data digitizer specialized in reading multi-panel line plots (like sperm motility curves). 
+
+Key instructions for extraction:
+1. Always map the X-axis values strictly to the discrete labeled time points shown on the graph (e.g., 5, 15, 30, 45, 60, 75, 90 min) rather than interpolated decimal coordinates.
+2. Read Y-axis values accurately by using code/pixel geometry alignment across the 0-100% scale.
+3. Separate data series clearly by marker shapes (Diamonds ♦, Squares ■, Triangles ▲).
+4. Always provide the output formatted as clean, ready-to-copy CSV blocks for each graph panel, plus a combined CSV at the end.

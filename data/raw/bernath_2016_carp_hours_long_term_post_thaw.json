@@ -1,0 +1,30 @@
+{
+  "curve_id": "bernath_2016_carp_hours_long_term_post_thaw",
+  "species_latin": "Cyprinus carpio",
+  "species_common": "Common Carp",
+  "treatment_category": "cryopreservation",
+  "treatment_name": "Long-Term Post-Thaw",
+  "motility_method": "CASA",
+  "sperm_state": "thawed",
+  "time_unit": "hours",
+  "time_points": [
+    0.0,
+    2.0,
+    4.0,
+    6.0
+  ],
+  "motility_pct": [
+    55.7,
+    55.7,
+    49.1,
+    47.9
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1016/j.ygcen.2016.08.013",
+  "source_authors": "Bern\u00e1th G. et al.",
+  "source_year": 2016,
+  "source_figure": "Fig 6B",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

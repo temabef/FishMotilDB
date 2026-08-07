@@ -1,0 +1,30 @@
+{
+  "curve_id": "melo_maciel_2015_c__macropomum",
+  "species_latin": "Colossoma macropomum",
+  "species_common": "Tambaqui",
+  "treatment_category": "control",
+  "treatment_name": "Fresh Semen",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    10,
+    30,
+    60,
+    120
+  ],
+  "motility_pct": [
+    84.77,
+    80.43,
+    35.74,
+    9.19
+  ],
+  "motility_type": "total",
+  "source_doi": "10.5433/1679-0359.2015v36n6p4023",
+  "source_authors": "Melo-Maciel M.A.P. et al.",
+  "source_year": 2015,
+  "source_figure": "Table 1",
+  "extraction_method": "direct_from_table",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

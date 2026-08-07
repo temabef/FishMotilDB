@@ -1,0 +1,28 @@
+{
+  "curve_id": "zhang_2022b_old_1_2_3",
+  "species_latin": "Cyprinus carpio",
+  "species_common": "Common Carp",
+  "treatment_category": "control",
+  "treatment_name": "Old 1 2 3",
+  "motility_method": "CASA",
+  "sperm_state": "stored",
+  "time_unit": "days",
+  "time_points": [
+    0,
+    3,
+    6
+  ],
+  "motility_pct": [
+    61.7,
+    9.6,
+    6.2
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1007/s10695-022-01114-z",
+  "source_authors": "Zhang S. et al.",
+  "source_year": 2022,
+  "source_figure": "Fig 1A",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

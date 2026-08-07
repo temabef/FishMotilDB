@@ -1,0 +1,26 @@
+{
+  "curve_id": "rurangwa_2001_s1__10_months_frozen",
+  "species_latin": "Clarias gariepinus",
+  "species_common": "African catfish",
+  "treatment_category": "cryoprotectant",
+  "treatment_name": "S1 (10 months frozen)",
+  "motility_method": "CASA",
+  "sperm_state": "cryopreserved",
+  "time_unit": "seconds",
+  "time_points": [
+    12.5,
+    28.0
+  ],
+  "motility_pct": [
+    51.4,
+    27.7
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/S0093-691X(01)00441-1",
+  "source_authors": "Rurangwa E. et al.",
+  "source_year": 2001,
+  "source_figure": "Fig 3",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

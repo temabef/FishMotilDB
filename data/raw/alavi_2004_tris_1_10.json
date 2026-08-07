@@ -1,0 +1,40 @@
+{
+  "curve_id": "alavi_2004_tris_1_10",
+  "species_latin": "Acipenser persicus",
+  "species_common": "Persian Sturgeon",
+  "treatment_category": "activation_media",
+  "treatment_name": "Tris 1:10",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    5,
+    15,
+    30,
+    45,
+    60,
+    90,
+    120,
+    150,
+    180
+  ],
+  "motility_pct": [
+    80.2,
+    62.8,
+    36.5,
+    28.2,
+    17.2,
+    9.5,
+    6.8,
+    3.8,
+    6.5
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1530/rep.1.00244",
+  "source_authors": "Alavi S.M.H. et al.",
+  "source_year": 2004,
+  "source_figure": "Fig 2a",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

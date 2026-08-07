@@ -1,0 +1,20 @@
+Time_s,Method,Percent_Motile_Cells
+15,Mode I,51.4
+20,Mode I,49.5
+25,Mode I,36.9
+30,Mode I,30.7
+35,Mode I,35.5
+15,Mode II,50.5
+20,Mode II,40.9
+25,Mode II,35.5
+30,Mode II,29.6
+35,Mode II,23.8
+15,Mode III,74.9
+16,Mode III,65.5
+17,Mode III,63.3
+18,Mode III,56.0
+19,Mode III,49.6
+20,Mode III,45.8
+25,Mode III,41.8
+30,Mode III,34.4
+35,Mode III,35.5

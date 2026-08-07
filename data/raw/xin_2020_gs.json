@@ -1,0 +1,30 @@
+{
+  "curve_id": "xin_2020_gs",
+  "species_latin": "Acipenser ruthenus",
+  "species_common": "Sterlet",
+  "treatment_category": "extender",
+  "treatment_name": "GS",
+  "motility_method": "CASA",
+  "sperm_state": "fresh",
+  "time_unit": "hours",
+  "time_points": [
+    0.25,
+    6.0,
+    24.0,
+    96.0
+  ],
+  "motility_pct": [
+    86.9,
+    81.8,
+    85.4,
+    20.2
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/j.theriogenology.2020.07.004",
+  "source_authors": "Xin M. et al.",
+  "source_year": 2020,
+  "source_figure": "Extracted Data",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

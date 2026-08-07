@@ -1,0 +1,28 @@
+{
+  "curve_id": "shaliutina_2016_trout_beginning_of_spawning_season",
+  "species_latin": "Oncorhynchus mykiss",
+  "species_common": "Rainbow Trout",
+  "treatment_category": "control",
+  "treatment_name": "Beginning of Spawning Season",
+  "motility_method": "CASA",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    5,
+    10,
+    15
+  ],
+  "motility_pct": [
+    88.5,
+    58.0,
+    27.0
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1002/mrd.22737",
+  "source_authors": "Shaliutina-Kolesova A. et al.",
+  "source_year": 2016,
+  "source_figure": "Fig 2",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

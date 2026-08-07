@@ -1,0 +1,28 @@
+{
+  "curve_id": "dadras_2019_trout__14_c",
+  "species_latin": "Oncorhynchus mykiss",
+  "species_common": "Rainbow Trout",
+  "treatment_category": "temperature",
+  "treatment_name": "Trout (14\u00b0C)",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    10,
+    40,
+    50
+  ],
+  "motility_pct": [
+    86.7,
+    12.9,
+    0.0
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1007/s10695-019-00675-w",
+  "source_authors": "Dadras H. et al.",
+  "source_year": 2019,
+  "source_figure": "Fig 2 a,b",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

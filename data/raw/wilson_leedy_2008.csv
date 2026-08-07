@@ -1,0 +1,133 @@
+Time_s,Method,Percent_Motile_Cells
+10,0 mM NaCl,2.0
+30,0 mM NaCl,86.5
+63,0 mM NaCl,51.5
+87,0 mM NaCl,26.5
+123,0 mM NaCl,8.0
+146,0 mM NaCl,3.0
+10,40 mM NaCl,84.5
+30,40 mM NaCl,91.5
+63,40 mM NaCl,81.0
+87,40 mM NaCl,65.0
+123,40 mM NaCl,45.5
+146,40 mM NaCl,37.5
+10,80 mM NaCl,37.0
+30,80 mM NaCl,85.5
+63,80 mM NaCl,79.5
+87,80 mM NaCl,72.5
+123,80 mM NaCl,57.5
+146,80 mM NaCl,53.0
+10,100 mM NaCl,4.5
+30,100 mM NaCl,52.5
+63,100 mM NaCl,54.0
+87,100 mM NaCl,47.0
+123,100 mM NaCl,37.5
+146,100 mM NaCl,32.0
+10,120 mM NaCl,0.5
+30,120 mM NaCl,5.5
+63,120 mM NaCl,6.0
+87,120 mM NaCl,4.5
+123,120 mM NaCl,4.0
+146,120 mM NaCl,3.0
+10,Tap water (NaCl control),84.0
+30,Tap water (NaCl control),78.5
+63,Tap water (NaCl control),29.5
+87,Tap water (NaCl control),4.5
+123,Tap water (NaCl control),1.0
+146,Tap water (NaCl control),1.0
+10,0 mM Sucrose,0.0
+30,0 mM Sucrose,85.5
+63,0 mM Sucrose,48.5
+87,0 mM Sucrose,19.0
+123,0 mM Sucrose,3.5
+146,0 mM Sucrose,2.5
+10,80 mM Sucrose,75.0
+30,80 mM Sucrose,86.5
+63,80 mM Sucrose,76.5
+87,80 mM Sucrose,60.0
+123,80 mM Sucrose,46.5
+146,80 mM Sucrose,38.5
+10,160 mM Sucrose,23.0
+30,160 mM Sucrose,68.5
+63,160 mM Sucrose,63.0
+87,160 mM Sucrose,54.0
+123,160 mM Sucrose,40.0
+146,160 mM Sucrose,34.0
+10,200 mM Sucrose,0.0
+30,200 mM Sucrose,8.0
+63,200 mM Sucrose,10.0
+87,200 mM Sucrose,8.5
+123,200 mM Sucrose,5.5
+146,200 mM Sucrose,5.0
+10,240 mM Sucrose,0.0
+30,240 mM Sucrose,0.0
+63,240 mM Sucrose,0.0
+87,240 mM Sucrose,0.0
+123,240 mM Sucrose,0.0
+146,240 mM Sucrose,0.0
+10,Tap water (Sucrose control),81.0
+30,Tap water (Sucrose control),78.5
+63,Tap water (Sucrose control),20.0
+87,Tap water (Sucrose control),4.5
+123,Tap water (Sucrose control),1.0
+146,Tap water (Sucrose control),1.0
+10,0.1 mM CaCl2,92.0
+30,0.1 mM CaCl2,95.0
+63,0.1 mM CaCl2,88.5
+87,0.1 mM CaCl2,78.5
+123,0.1 mM CaCl2,67.5
+146,0.1 mM CaCl2,61.5
+10,1 mM CaCl2,91.5
+30,1 mM CaCl2,94.0
+63,1 mM CaCl2,84.5
+87,1 mM CaCl2,73.5
+123,1 mM CaCl2,56.5
+146,1 mM CaCl2,52.5
+10,5 mM CaCl2,85.5
+30,5 mM CaCl2,85.5
+63,5 mM CaCl2,70.0
+87,5 mM CaCl2,57.0
+123,5 mM CaCl2,46.5
+146,5 mM CaCl2,43.0
+10,5 mM EGTA,97.0
+30,5 mM EGTA,98.0
+63,5 mM EGTA,89.5
+87,5 mM EGTA,81.5
+123,5 mM EGTA,68.5
+146,5 mM EGTA,63.0
+10,0 mM (NaCl),85.5
+30,0 mM (NaCl),86.0
+63,0 mM (NaCl),51.5
+87,0 mM (NaCl),26.5
+123,0 mM (NaCl),8.0
+146,0 mM (NaCl),3.0
+10,0 mM (KCl),66.5
+30,0 mM (KCl),78.5
+63,0 mM (KCl),39.5
+87,0 mM (KCl),15.0
+123,0 mM (KCl),6.5
+146,0 mM (KCl),1.0
+10,90 mM Na,21.5
+30,90 mM Na,76.5
+63,90 mM Na,69.0
+87,90 mM Na,64.0
+123,90 mM Na,53.0
+146,90 mM Na,48.0
+10,90 mM K,26.0
+30,90 mM K,70.0
+63,90 mM K,62.5
+87,90 mM K,52.0
+123,90 mM K,41.0
+146,90 mM K,37.0
+10,110 mM Na,5.0
+30,110 mM Na,24.5
+63,110 mM Na,34.0
+87,110 mM Na,26.5
+123,110 mM Na,18.5
+146,110 mM Na,15.0
+10,110 mM K,2.0
+30,110 mM K,29.5
+63,110 mM K,28.5
+87,110 mM K,29.0
+123,110 mM K,22.5
+146,110 mM K,14.0

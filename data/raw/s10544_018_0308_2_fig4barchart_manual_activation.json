@@ -1,0 +1,38 @@
+{
+  "curve_id": "s10544_018_0308_2_fig4barchart_manual_activation",
+  "species_latin": "Danio rerio",
+  "species_common": "Zebrafish",
+  "treatment_category": "control",
+  "treatment_name": "Manual Activation",
+  "motility_method": "CASA",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    3.0,
+    10.0,
+    20.0,
+    30.0,
+    40.0,
+    50.0,
+    60.0,
+    70.0
+  ],
+  "motility_pct": [
+    58.0,
+    53.5,
+    48.0,
+    18.5,
+    6.0,
+    13.5,
+    4.0,
+    2.5
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1007/s10544-018-0308-2",
+  "source_authors": "Beckham J, Alam F, Omojola V, Scherr T, Guitreau A, Melvin A, Park DS, Choi JW, Tiersch TR, Monroe WT.",
+  "source_year": 2018,
+  "source_figure": "Fig4_BarChart",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

@@ -1,0 +1,32 @@
+{
+  "curve_id": "alavi_2011_1mm_ca2",
+  "species_latin": "Acipenser ruthenus",
+  "species_common": "Sterlet",
+  "treatment_category": "ions",
+  "treatment_name": "1mM Ca2+",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    15,
+    30,
+    60,
+    90,
+    120
+  ],
+  "motility_pct": [
+    100.0,
+    100.0,
+    97.2,
+    89.8,
+    83.8
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/j.cbpa.2011.05.026",
+  "source_authors": "Alavi S.M.H. et al.",
+  "source_year": 2011,
+  "source_figure": "Data Table/Fig",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

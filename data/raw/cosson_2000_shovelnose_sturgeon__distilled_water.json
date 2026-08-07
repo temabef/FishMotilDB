@@ -1,0 +1,32 @@
+{
+  "curve_id": "cosson_2000_shovelnose_sturgeon__distilled_water",
+  "species_latin": "Scaphirhynchus platorynchus",
+  "species_common": "Shovelnose Sturgeon",
+  "treatment_category": "activation_media",
+  "treatment_name": "Shovelnose Sturgeon (Distilled Water)",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    60,
+    120,
+    180,
+    240,
+    300
+  ],
+  "motility_pct": [
+    71.4,
+    58.1,
+    46.7,
+    40.3,
+    34.6
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1111/j.1095-8649.2000.tb02148.x",
+  "source_authors": "Cosson J. et al.",
+  "source_year": 2000,
+  "source_figure": "Fig 3b",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

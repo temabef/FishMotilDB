@@ -1,0 +1,30 @@
+{
+  "curve_id": "cejko_2018_undiluted_sperm",
+  "species_latin": "Cyprinus carpio",
+  "species_common": "Common Carp",
+  "treatment_category": "control",
+  "treatment_name": "Undiluted sperm",
+  "motility_method": "CASA",
+  "sperm_state": "stored",
+  "time_unit": "hours",
+  "time_points": [
+    0,
+    24,
+    48,
+    72
+  ],
+  "motility_pct": [
+    92.6,
+    81.9,
+    55.7,
+    35.8
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1007/s10695-018-0491-3",
+  "source_authors": "Cejko B.I. et al.",
+  "source_year": 2018,
+  "source_figure": "Fig 1",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

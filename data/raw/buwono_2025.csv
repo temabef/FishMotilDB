@@ -1,0 +1,19 @@
+Time_s,Method,Percent_Motile_Cells
+50,Solution A,80.9
+100,Solution A,74.5
+150,Solution A,66.7
+50,Solution B,82.4
+100,Solution B,75.8
+150,Solution B,68.5
+50,Solution C,86.1
+100,Solution C,78.2
+150,Solution C,73.0
+50,Solution D,91.5
+100,Solution D,88.2
+150,Solution D,86.4
+50,Solution E,63.0
+100,Solution E,61.5
+150,Solution E,59.1
+50,Solution F,43.9
+100,Solution F,42.4
+150,Solution F,40.3

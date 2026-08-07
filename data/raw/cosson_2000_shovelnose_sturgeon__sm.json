@@ -1,0 +1,32 @@
+{
+  "curve_id": "cosson_2000_shovelnose_sturgeon__sm",
+  "species_latin": "Scaphirhynchus platorynchus",
+  "species_common": "Shovelnose Sturgeon",
+  "treatment_category": "activation_media",
+  "treatment_name": "Shovelnose Sturgeon (SM)",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    60,
+    120,
+    180,
+    240,
+    300
+  ],
+  "motility_pct": [
+    87.9,
+    68.9,
+    49.8,
+    30.8,
+    10.5
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1111/j.1095-8649.2000.tb02148.x",
+  "source_authors": "Cosson J. et al.",
+  "source_year": 2000,
+  "source_figure": "Fig 3b",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

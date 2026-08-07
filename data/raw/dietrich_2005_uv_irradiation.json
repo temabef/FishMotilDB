@@ -1,0 +1,30 @@
+{
+  "curve_id": "dietrich_2005_uv_irradiation",
+  "species_latin": "Oncorhynchus mykiss",
+  "species_common": "Rainbow Trout",
+  "treatment_category": "disease_model",
+  "treatment_name": "UV Irradiation",
+  "motility_method": "CASA",
+  "sperm_state": "stored",
+  "time_unit": "minutes",
+  "time_points": [
+    0,
+    5,
+    10,
+    15
+  ],
+  "motility_pct": [
+    88.1,
+    83.7,
+    45.9,
+    7.4
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/j.theriogenology.2005.04.010",
+  "source_authors": "Dietrich G.J. et al.",
+  "source_year": 2005,
+  "source_figure": "Fig 2A",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

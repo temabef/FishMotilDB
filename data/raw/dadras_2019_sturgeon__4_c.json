@@ -1,0 +1,36 @@
+{
+  "curve_id": "dadras_2019_sturgeon__4_c",
+  "species_latin": "Acipenser ruthenus",
+  "species_common": "Sterlet",
+  "treatment_category": "temperature",
+  "treatment_name": "Sturgeon (4\u00b0C)",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    60,
+    180,
+    300,
+    420,
+    720,
+    1020,
+    1320
+  ],
+  "motility_pct": [
+    82.5,
+    79.5,
+    63.2,
+    46.0,
+    42.5,
+    33.8,
+    12.9
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1007/s10695-019-00675-w",
+  "source_authors": "Dadras H. et al.",
+  "source_year": 2019,
+  "source_figure": "Fig 2 a,b",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

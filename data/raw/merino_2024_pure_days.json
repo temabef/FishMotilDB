@@ -1,0 +1,30 @@
+{
+  "curve_id": "merino_2024_pure_days",
+  "species_latin": "Salmo salar",
+  "species_common": "Atlantic Salmon",
+  "treatment_category": "control",
+  "treatment_name": "Pure",
+  "motility_method": "CASA",
+  "sperm_state": "stored",
+  "time_unit": "days",
+  "time_points": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "motility_pct": [
+    92.0,
+    87.0,
+    73.0,
+    70.0
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1016/j.theriogenology.2024.02.008",
+  "source_authors": "Merino O. et al.",
+  "source_year": 2024,
+  "source_figure": "Fig 1f",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

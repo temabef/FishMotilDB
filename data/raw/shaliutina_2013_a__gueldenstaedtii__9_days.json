@@ -1,0 +1,34 @@
+{
+  "curve_id": "shaliutina_2013_a__gueldenstaedtii__9_days",
+  "species_latin": "Acipenser gueldenstaedtii",
+  "species_common": "Russian sturgeon",
+  "treatment_category": "storage",
+  "treatment_name": "A. gueldenstaedtii (9 days)",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "stored",
+  "time_unit": "seconds",
+  "time_points": [
+    10,
+    20,
+    30,
+    40,
+    50,
+    90
+  ],
+  "motility_pct": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/j.anireprosci.2013.03.006",
+  "source_authors": "Shaliutina A. et al.",
+  "source_year": 2013,
+  "source_figure": "Fig 1A",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

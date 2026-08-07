@@ -1,0 +1,21 @@
+Time_s,Method,Percent_Motile_Cells
+60,Paddlefish (Distilled Water),94.4
+120,Paddlefish (Distilled Water),86.5
+180,Paddlefish (Distilled Water),68.2
+240,Paddlefish (Distilled Water),44.7
+300,Paddlefish (Distilled Water),18.2
+60,Paddlefish (SM),85.3
+120,Paddlefish (SM),78.8
+180,Paddlefish (SM),71.2
+240,Paddlefish (SM),64.1
+300,Paddlefish (SM),56.5
+60,Shovelnose Sturgeon (Distilled Water),71.4
+120,Shovelnose Sturgeon (Distilled Water),58.1
+180,Shovelnose Sturgeon (Distilled Water),46.7
+240,Shovelnose Sturgeon (Distilled Water),40.3
+300,Shovelnose Sturgeon (Distilled Water),34.6
+60,Shovelnose Sturgeon (SM),87.9
+120,Shovelnose Sturgeon (SM),68.9
+180,Shovelnose Sturgeon (SM),49.8
+240,Shovelnose Sturgeon (SM),30.8
+300,Shovelnose Sturgeon (SM),10.5

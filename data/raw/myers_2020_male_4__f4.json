@@ -1,0 +1,34 @@
+{
+  "curve_id": "myers_2020_male_4__f4",
+  "species_latin": "Ictalurus furcatus",
+  "species_common": "Blue catfish",
+  "treatment_category": "extender",
+  "treatment_name": "Male 4 (F4)",
+  "motility_method": "CASA",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    10,
+    20,
+    30,
+    40,
+    60,
+    75
+  ],
+  "motility_pct": [
+    13.0,
+    13.0,
+    14.0,
+    10.0,
+    5.0,
+    5.0
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/j.theriogenology.2020.03.022",
+  "source_authors": "Myers J.N. et al.",
+  "source_year": 2020,
+  "source_figure": "Fig 3",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

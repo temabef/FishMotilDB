@@ -1,0 +1,38 @@
+{
+  "curve_id": "kocabas_2019_o_mykiss_2_mm_l_tryptophan",
+  "species_latin": "Oncorhynchus mykiss",
+  "species_common": "Rainbow Trout",
+  "treatment_category": "extender",
+  "treatment_name": "2 mM L-tryptophan",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "stored",
+  "time_unit": "days",
+  "time_points": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "motility_pct": [
+    86.67,
+    76.67,
+    71.25,
+    61.25,
+    26.67,
+    13.33,
+    0.0,
+    0.0
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1080/19396368.2019.1566414",
+  "source_authors": "Kocabas M. et al.",
+  "source_year": 2019,
+  "source_figure": "Table 2 and 4",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

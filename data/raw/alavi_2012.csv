@@ -1,0 +1,35 @@
+Time_s,Method,Percent_Motile_Cells
+45,Paddlefish,95.2
+60,Paddlefish,90.0
+90,Paddlefish,90.0
+120,Paddlefish,90.0
+150,Paddlefish,75.0
+180,Paddlefish,60.0
+210,Paddlefish,39.8
+30,Shovelnose sturgeon,90.0
+45,Shovelnose sturgeon,80.2
+60,Shovelnose sturgeon,54.8
+90,Shovelnose sturgeon,24.8
+120,Shovelnose sturgeon,15.0
+150,Shovelnose sturgeon,9.8
+180,Shovelnose sturgeon,5.2
+15,Sterlet,99.8
+30,Sterlet,98.2
+45,Sterlet,85.5
+60,Sterlet,80.2
+90,Sterlet,65.2
+120,Sterlet,45.0
+150,Sterlet,30.0
+180,Sterlet,24.8
+210,Sterlet,9.8
+240,Sterlet,5.2
+30,Siberian sturgeon,98.2
+45,Siberian sturgeon,90.0
+60,Siberian sturgeon,69.8
+90,Siberian sturgeon,60.0
+120,Siberian sturgeon,50.2
+150,Siberian sturgeon,45.0
+180,Siberian sturgeon,20.2
+210,Siberian sturgeon,15.0
+240,Siberian sturgeon,9.8
+300,Siberian sturgeon,5.2

@@ -1,0 +1,34 @@
+{
+  "curve_id": "bernath_2016_carp_seconds_distilled_water",
+  "species_latin": "Cyprinus carpio",
+  "species_common": "Common Carp",
+  "treatment_category": "cryopreservation",
+  "treatment_name": "Distilled Water",
+  "motility_method": "CASA",
+  "sperm_state": "activated",
+  "time_unit": "seconds",
+  "time_points": [
+    10.0,
+    20.0,
+    30.0,
+    60.0,
+    90.0,
+    120.0
+  ],
+  "motility_pct": [
+    54.8,
+    50.0,
+    34.9,
+    4.8,
+    0.0,
+    0.0
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1016/j.ygcen.2016.08.013",
+  "source_authors": "Bern\u00e1th G. et al.",
+  "source_year": 2016,
+  "source_figure": "Fig 5A",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

@@ -1,0 +1,36 @@
+{
+  "curve_id": "j_theriogenology_2007_02_015_fig2_glycerol_15_",
+  "species_latin": "Danio rerio",
+  "species_common": "Zebrafish",
+  "treatment_category": "cryoprotectant",
+  "treatment_name": "Glycerol 15%",
+  "motility_method": "CASA",
+  "sperm_state": "fresh",
+  "time_unit": "minutes",
+  "time_points": [
+    5.0,
+    15.0,
+    30.0,
+    45.0,
+    60.0,
+    75.0,
+    90.0
+  ],
+  "motility_pct": [
+    67.5,
+    12.5,
+    4.0,
+    2.0,
+    2.0,
+    1.5,
+    1.5
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1016/j.theriogenology.2007.02.015",
+  "source_authors": "Yang H.",
+  "source_year": 2007,
+  "source_figure": "Fig2",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

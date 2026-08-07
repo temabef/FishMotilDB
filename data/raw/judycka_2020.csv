@@ -1,0 +1,43 @@
+Time_min,Method,Percent_Motile_Cells
+5,Equilibration Motility,92.9
+15,Equilibration Motility,93.6
+30,Equilibration Motility,94.9
+60,Equilibration Motility,92.3
+120,Equilibration Motility,66.0
+180,Equilibration Motility,59.0
+0,Equilibration 5 min,68.2
+15,Equilibration 5 min,64.7
+30,Equilibration 5 min,61.2
+60,Equilibration 5 min,59.4
+120,Equilibration 5 min,44.7
+180,Equilibration 5 min,22.4
+0,Equilibration 15 min,67.1
+15,Equilibration 15 min,67.1
+30,Equilibration 15 min,62.9
+60,Equilibration 15 min,62.9
+120,Equilibration 15 min,42.9
+180,Equilibration 15 min,22.4
+0,Equilibration 30 min,67.1
+15,Equilibration 30 min,67.6
+30,Equilibration 30 min,64.1
+60,Equilibration 30 min,58.8
+120,Equilibration 30 min,36.5
+180,Equilibration 30 min,16.5
+0,Equilibration 60 min,63.5
+15,Equilibration 60 min,64.1
+30,Equilibration 60 min,58.2
+60,Equilibration 60 min,52.9
+120,Equilibration 60 min,31.8
+180,Equilibration 60 min,14.7
+0,Equilibration 120 min,61.2
+15,Equilibration 120 min,58.2
+30,Equilibration 120 min,55.9
+60,Equilibration 120 min,46.5
+120,Equilibration 120 min,27.1
+180,Equilibration 120 min,12.9
+0,Equilibration 180 min,47.6
+15,Equilibration 180 min,45.9
+30,Equilibration 180 min,42.4
+60,Equilibration 180 min,33.5
+120,Equilibration 180 min,16.5
+180,Equilibration 180 min,5.9

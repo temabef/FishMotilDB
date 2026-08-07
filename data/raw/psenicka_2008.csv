@@ -1,0 +1,11 @@
+Time_s,Method,Percent_Motile_Cells
+15,Acipenser baerii,100.0
+30,Acipenser baerii,100.0
+60,Acipenser baerii,97.5
+90,Acipenser baerii,87.6
+120,Acipenser baerii,76.5
+15,Acipenser ruthenus,100.0
+30,Acipenser ruthenus,100.0
+60,Acipenser ruthenus,93.7
+90,Acipenser ruthenus,65.4
+120,Acipenser ruthenus,54.3

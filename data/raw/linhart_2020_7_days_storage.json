@@ -1,0 +1,28 @@
+{
+  "curve_id": "linhart_2020_7_days_storage",
+  "species_latin": "Silurus glanis",
+  "species_common": "European catfish",
+  "treatment_category": "storage",
+  "treatment_name": "7 Days Storage",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "stored",
+  "time_unit": "seconds",
+  "time_points": [
+    15,
+    30,
+    45
+  ],
+  "motility_pct": [
+    89.2,
+    86.9,
+    75.4
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/j.aquaculture.2020.735620",
+  "source_authors": "Linhart O. et al.",
+  "source_year": 2020,
+  "source_figure": "Fig 1",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

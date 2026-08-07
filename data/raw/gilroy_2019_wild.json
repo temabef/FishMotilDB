@@ -1,0 +1,30 @@
+{
+  "curve_id": "gilroy_2019_wild",
+  "species_latin": "Acipenser brevirostrum",
+  "species_common": "Shortnose sturgeon",
+  "treatment_category": "control",
+  "treatment_name": "Wild",
+  "motility_method": "CASA",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    0,
+    30,
+    60,
+    180
+  ],
+  "motility_pct": [
+    87.9,
+    86.7,
+    87.9,
+    83.3
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/j.anireprosci.2019.03.022",
+  "source_authors": "Gilroy C.E. et al.",
+  "source_year": 2019,
+  "source_figure": "Fig 3",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

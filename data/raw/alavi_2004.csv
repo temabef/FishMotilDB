@@ -1,0 +1,289 @@
+Time_s,Method,Percent_Motile_Cells
+5,pH 6.0,46.5
+15,pH 6.0,23.5
+30,pH 6.0,11.5
+45,pH 6.0,4.2
+60,pH 6.0,1.8
+5,pH 7.0,66.8
+15,pH 7.0,50.2
+30,pH 7.0,38.5
+45,pH 7.0,20.1
+60,pH 7.0,11.5
+90,pH 7.0,2.8
+5,pH 8.0,91.5
+15,pH 8.0,81.5
+30,pH 8.0,66.5
+45,pH 8.0,44.5
+60,pH 8.0,36.5
+90,pH 8.0,24.5
+120,pH 8.0,13.0
+150,pH 8.0,7.8
+180,pH 8.0,2.0
+5,pH 9.0,74.8
+15,pH 9.0,56.8
+30,pH 9.0,46.5
+45,pH 9.0,24.5
+60,pH 9.0,18.0
+90,pH 9.0,5.2
+5,FW 1:10,64.2
+15,FW 1:10,42.5
+30,FW 1:10,21.8
+45,FW 1:10,10.8
+60,FW 1:10,4.5
+90,FW 1:10,5.2
+5,FW 1:50,70.1
+15,FW 1:50,52.2
+30,FW 1:50,38.1
+45,FW 1:50,21.5
+60,FW 1:50,11.2
+90,FW 1:50,8.8
+120,FW 1:50,6.5
+150,FW 1:50,10.2
+180,FW 1:50,5.1
+5,FW 1:200,66.0
+15,FW 1:200,56.5
+30,FW 1:200,38.5
+45,FW 1:200,24.5
+60,FW 1:200,13.5
+90,FW 1:200,8.5
+120,FW 1:200,7.2
+150,FW 1:200,9.8
+180,FW 1:200,6.2
+5,Tris 1:10,80.2
+15,Tris 1:10,62.8
+30,Tris 1:10,36.5
+45,Tris 1:10,28.2
+60,Tris 1:10,17.2
+90,Tris 1:10,9.5
+120,Tris 1:10,6.8
+150,Tris 1:10,3.8
+180,Tris 1:10,6.5
+5,Tris 1:50,81.5
+15,Tris 1:50,70.2
+30,Tris 1:50,57.5
+45,Tris 1:50,46.2
+60,Tris 1:50,36.2
+90,Tris 1:50,21.8
+120,Tris 1:50,12.5
+150,Tris 1:50,9.8
+180,Tris 1:50,6.2
+5,Tris 1:200,85.5
+15,Tris 1:200,64.2
+30,Tris 1:200,48.5
+45,Tris 1:200,32.5
+60,Tris 1:200,24.2
+90,Tris 1:200,16.5
+120,Tris 1:200,11.2
+150,Tris 1:200,10.2
+180,Tris 1:200,6.5
+210,Tris 1:200,5.1
+5,NaCl Control,80.5
+15,NaCl Control,64.2
+30,NaCl Control,48.5
+45,NaCl Control,39.5
+60,NaCl Control,28.2
+90,NaCl Control,18.5
+120,NaCl Control,10.2
+150,NaCl Control,3.5
+180,NaCl Control,5.2
+210,NaCl Control,3.1
+5,NaCl 25 mM,85.2
+15,NaCl 25 mM,67.5
+30,NaCl 25 mM,42.8
+45,NaCl 25 mM,28.5
+60,NaCl 25 mM,21.2
+90,NaCl 25 mM,16.2
+120,NaCl 25 mM,7.2
+150,NaCl 25 mM,8.5
+180,NaCl 25 mM,7.2
+210,NaCl 25 mM,5.8
+240,NaCl 25 mM,1.5
+270,NaCl 25 mM,1.2
+5,NaCl 50 mM,82.5
+15,NaCl 50 mM,76.2
+30,NaCl 50 mM,66.5
+45,NaCl 50 mM,49.2
+60,NaCl 50 mM,33.5
+90,NaCl 50 mM,21.5
+120,NaCl 50 mM,12.2
+150,NaCl 50 mM,2.2
+180,NaCl 50 mM,0.5
+5,NaCl 100 mM,48.2
+15,NaCl 100 mM,27.5
+30,NaCl 100 mM,13.8
+45,NaCl 100 mM,10.8
+60,NaCl 100 mM,7.2
+5,NaCl 125 mM,36.5
+15,NaCl 125 mM,11.8
+30,NaCl 125 mM,7.2
+45,NaCl 125 mM,3.5
+5,KCl Control,60.2
+15,KCl Control,38.2
+30,KCl Control,30.2
+45,KCl Control,20.1
+60,KCl Control,13.2
+90,KCl Control,6.5
+120,KCl Control,1.2
+5,KCl 0.2 mM,72.5
+15,KCl 0.2 mM,62.8
+30,KCl 0.2 mM,49.2
+45,KCl 0.2 mM,38.1
+60,KCl 0.2 mM,28.8
+90,KCl 0.2 mM,16.8
+120,KCl 0.2 mM,10.2
+150,KCl 0.2 mM,6.8
+180,KCl 0.2 mM,7.8
+210,KCl 0.2 mM,3.2
+5,KCl 0.5 mM,58.8
+15,KCl 0.5 mM,47.2
+30,KCl 0.5 mM,36.5
+45,KCl 0.5 mM,18.8
+60,KCl 0.5 mM,10.2
+90,KCl 0.5 mM,5.2
+5,KCl 1 mM,30.8
+15,KCl 1 mM,18.5
+30,KCl 1 mM,10.2
+45,KCl 1 mM,4.5
+60,KCl 1 mM,0.8
+5,KCl 2 mM,7.8
+15,KCl 2 mM,1.2
+5,CaCl2 Control,79.2
+15,CaCl2 Control,57.2
+30,CaCl2 Control,47.8
+45,CaCl2 Control,41.2
+60,CaCl2 Control,28.5
+90,CaCl2 Control,21.2
+120,CaCl2 Control,11.2
+150,CaCl2 Control,7.5
+180,CaCl2 Control,5.2
+210,CaCl2 Control,3.5
+5,CaCl2 1 mM,78.2
+15,CaCl2 1 mM,58.5
+30,CaCl2 1 mM,41.2
+45,CaCl2 1 mM,34.2
+60,CaCl2 1 mM,29.8
+90,CaCl2 1 mM,19.2
+120,CaCl2 1 mM,12.2
+150,CaCl2 1 mM,8.8
+180,CaCl2 1 mM,6.5
+210,CaCl2 1 mM,2.2
+5,CaCl2 3 mM,73.5
+15,CaCl2 3 mM,53.2
+30,CaCl2 3 mM,48.5
+45,CaCl2 3 mM,42.2
+60,CaCl2 3 mM,31.2
+90,CaCl2 3 mM,28.5
+120,CaCl2 3 mM,16.2
+150,CaCl2 3 mM,12.2
+180,CaCl2 3 mM,8.8
+210,CaCl2 3 mM,5.2
+240,CaCl2 3 mM,0.8
+270,CaCl2 3 mM,0.5
+5,CaCl2 5 mM,68.2
+15,CaCl2 5 mM,51.8
+30,CaCl2 5 mM,39.8
+45,CaCl2 5 mM,33.5
+60,CaCl2 5 mM,27.5
+90,CaCl2 5 mM,22.8
+5,CaCl2 10 mM,55.2
+15,CaCl2 10 mM,38.8
+30,CaCl2 10 mM,19.8
+45,CaCl2 10 mM,11.2
+60,CaCl2 10 mM,7.2
+90,CaCl2 10 mM,5.8
+5,CaCl2 15 mM,38.2
+15,CaCl2 15 mM,18.2
+30,CaCl2 15 mM,12.8
+45,CaCl2 15 mM,4.2
+60,CaCl2 15 mM,2.8
+90,CaCl2 15 mM,1.8
+5,MgCl2 Control,76.5
+15,MgCl2 Control,71.2
+30,MgCl2 Control,53.8
+45,MgCl2 Control,31.2
+60,MgCl2 Control,20.8
+90,MgCl2 Control,13.2
+120,MgCl2 Control,2.8
+5,MgCl2 1 mM,74.2
+15,MgCl2 1 mM,62.8
+30,MgCl2 1 mM,44.2
+45,MgCl2 1 mM,30.2
+60,MgCl2 1 mM,21.5
+90,MgCl2 1 mM,11.2
+120,MgCl2 1 mM,1.8
+5,MgCl2 3 mM,65.8
+15,MgCl2 3 mM,52.2
+30,MgCl2 3 mM,38.8
+45,MgCl2 3 mM,28.5
+60,MgCl2 3 mM,16.2
+90,MgCl2 3 mM,11.8
+120,MgCl2 3 mM,8.2
+150,MgCl2 3 mM,1.8
+180,MgCl2 3 mM,1.8
+5,MgCl2 5 mM,65.2
+15,MgCl2 5 mM,48.2
+30,MgCl2 5 mM,36.5
+45,MgCl2 5 mM,26.2
+60,MgCl2 5 mM,18.8
+90,MgCl2 5 mM,8.8
+120,MgCl2 5 mM,5.2
+5,MgCl2 10 mM,60.8
+15,MgCl2 10 mM,38.2
+30,MgCl2 10 mM,33.5
+45,MgCl2 10 mM,21.2
+60,MgCl2 10 mM,12.8
+90,MgCl2 10 mM,5.2
+5,MgCl2 15 mM,65.8
+15,MgCl2 15 mM,58.8
+30,MgCl2 15 mM,38.8
+45,MgCl2 15 mM,21.2
+60,MgCl2 15 mM,16.8
+90,MgCl2 15 mM,7.8
+120,MgCl2 15 mM,1.8
+5,Osmolality Control,81.5
+15,Osmolality Control,73.2
+30,Osmolality Control,60.2
+45,Osmolality Control,41.2
+60,Osmolality Control,31.5
+90,Osmolality Control,25.2
+120,Osmolality Control,11.8
+150,Osmolality Control,11.2
+180,Osmolality Control,5.2
+210,Osmolality Control,3.5
+5,50 mOsmol,86.8
+15,50 mOsmol,71.5
+30,50 mOsmol,67.2
+45,50 mOsmol,59.8
+60,50 mOsmol,58.8
+90,50 mOsmol,42.8
+120,50 mOsmol,34.2
+150,50 mOsmol,28.8
+180,50 mOsmol,23.5
+210,50 mOsmol,16.5
+240,50 mOsmol,20.2
+270,50 mOsmol,12.2
+300,50 mOsmol,9.2
+330,50 mOsmol,9.2
+360,50 mOsmol,9.2
+390,50 mOsmol,5.2
+420,50 mOsmol,1.8
+5,100 mOsmol,83.2
+15,100 mOsmol,73.5
+30,100 mOsmol,73.2
+45,100 mOsmol,63.2
+60,100 mOsmol,58.8
+90,100 mOsmol,43.2
+120,100 mOsmol,33.5
+150,100 mOsmol,25.2
+180,100 mOsmol,23.8
+210,100 mOsmol,30.2
+240,100 mOsmol,25.2
+270,100 mOsmol,18.2
+300,100 mOsmol,12.8
+330,100 mOsmol,6.2
+360,100 mOsmol,1.2
+5,200 mOsmol,13.8
+15,200 mOsmol,8.2
+30,200 mOsmol,4.2
+45,200 mOsmol,2.2
+60,200 mOsmol,3.2

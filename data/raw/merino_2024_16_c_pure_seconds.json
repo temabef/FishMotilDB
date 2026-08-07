@@ -1,0 +1,36 @@
+{
+  "curve_id": "merino_2024_16_c_pure_seconds",
+  "species_latin": "Salmo salar",
+  "species_common": "Atlantic Salmon",
+  "treatment_category": "temperature",
+  "treatment_name": "16\u00b0C Pure",
+  "motility_method": "CASA",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50,
+    60
+  ],
+  "motility_pct": [
+    100.0,
+    71.0,
+    36.0,
+    19.0,
+    14.0,
+    14.0,
+    13.0
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1016/j.theriogenology.2024.02.008",
+  "source_authors": "Merino O. et al.",
+  "source_year": 2024,
+  "source_figure": "Fig 2a",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

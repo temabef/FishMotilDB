@@ -1,0 +1,28 @@
+Time_days,Method,Percent_Motile_Cells
+0,All Samples Motility,77.8
+1,All Samples Motility,71.4
+2,All Samples Motility,61.9
+3,All Samples Motility,54.5
+4,All Samples Motility,48.7
+5,All Samples Motility,41.3
+6,All Samples Motility,30.7
+7,All Samples Motility,23.8
+8,All Samples Motility,16.4
+0,Motile at pH 6.5,84.7
+1,Motile at pH 6.5,73.5
+2,Motile at pH 6.5,65.6
+3,Motile at pH 6.5,59.3
+4,Motile at pH 6.5,58.7
+5,Motile at pH 6.5,48.1
+6,Motile at pH 6.5,33.3
+7,Motile at pH 6.5,32.8
+8,Motile at pH 6.5,23.3
+0,Immotile at pH 6.5,72.5
+1,Immotile at pH 6.5,70.9
+2,Immotile at pH 6.5,57.7
+3,Immotile at pH 6.5,49.2
+4,Immotile at pH 6.5,39.2
+5,Immotile at pH 6.5,34.4
+6,Immotile at pH 6.5,27.5
+7,Immotile at pH 6.5,15.9
+8,Immotile at pH 6.5,9.0

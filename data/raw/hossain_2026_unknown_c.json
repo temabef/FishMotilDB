@@ -1,0 +1,30 @@
+{
+  "curve_id": "hossain_2026_unknown_c",
+  "species_latin": "Danio rerio",
+  "species_common": "Zebrafish",
+  "treatment_category": "extender",
+  "treatment_name": "C",
+  "motility_method": "CASA",
+  "sperm_state": "stored",
+  "time_unit": "hours",
+  "time_points": [
+    1.0,
+    12.0,
+    24.0,
+    36.0
+  ],
+  "motility_pct": [
+    63.0,
+    41.5,
+    18.0,
+    0.0
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1016/j.anireprosci.2026.108254",
+  "source_authors": "Hossain M. S. et al.",
+  "source_year": 2026,
+  "source_figure": "Unknown",
+  "extraction_method": "raw_data",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "verified"
+}

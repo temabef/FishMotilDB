@@ -220,7 +220,7 @@ def main():
         "source_year": auto_year,
         "source_figure": figure,
         "extraction_method": "webplotdigitizer",
-        "curator": "skolawole",
+        "curator": "Saheed Kolawole",
         "quality_flag": "unverified",
     }
     if activation:

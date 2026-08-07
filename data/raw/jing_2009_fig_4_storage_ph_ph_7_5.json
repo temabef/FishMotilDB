@@ -1,0 +1,30 @@
+{
+  "curve_id": "jing_2009_fig_4_storage_ph_ph_7_5",
+  "species_latin": "Danio rerio",
+  "species_common": "Zebrafish",
+  "treatment_category": "other",
+  "treatment_name": "pH 7.5",
+  "motility_method": "CASA",
+  "sperm_state": "stored",
+  "time_unit": "hours",
+  "time_points": [
+    2.0,
+    4.0,
+    10.0,
+    24.0
+  ],
+  "motility_pct": [
+    78.4,
+    76.9,
+    56.8,
+    0.0
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1016/j.aquaculture.2009.02.027",
+  "source_authors": "Jing R. et al.",
+  "source_year": 2009,
+  "source_figure": "Fig 4 Storage pH",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

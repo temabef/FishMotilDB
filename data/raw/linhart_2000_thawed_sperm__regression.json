@@ -1,0 +1,36 @@
+{
+  "curve_id": "linhart_2000_thawed_sperm__regression",
+  "species_latin": "Cyprinus carpio",
+  "species_common": "Common Carp",
+  "treatment_category": "cryopreservation",
+  "treatment_name": "Thawed sperm (Regression)",
+  "motility_method": "CASA",
+  "sperm_state": "thawed",
+  "time_unit": "seconds",
+  "time_points": [
+    15,
+    30,
+    45,
+    60,
+    75,
+    90,
+    105
+  ],
+  "motility_pct": [
+    74.8,
+    49.9,
+    35.3,
+    25.0,
+    17.0,
+    10.4,
+    4.9
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1006/cryo.2000.2284",
+  "source_authors": "Linhart O. et al.",
+  "source_year": 2000,
+  "source_figure": "Fig 2",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

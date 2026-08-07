@@ -1,0 +1,38 @@
+{
+  "curve_id": "kobayashi_2004_panel_d__ph_9_9",
+  "species_latin": "Oncorhynchus mykiss",
+  "species_common": "Rainbow Trout",
+  "treatment_category": "activation_media",
+  "treatment_name": "Panel D (pH 9.9)",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "stored",
+  "time_unit": "minutes",
+  "time_points": [
+    0,
+    10,
+    20,
+    40,
+    60,
+    90,
+    120,
+    150
+  ],
+  "motility_pct": [
+    0.0,
+    0.0,
+    8.1,
+    27.5,
+    48.8,
+    60.6,
+    79.4,
+    80.6
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1023/B:EBFI.0000022904.35065.e8",
+  "source_authors": "Kobayashi T. et al.",
+  "source_year": 2004,
+  "source_figure": "Fig 2 D-F",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

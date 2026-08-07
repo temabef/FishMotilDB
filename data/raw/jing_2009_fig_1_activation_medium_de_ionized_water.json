@@ -1,0 +1,36 @@
+{
+  "curve_id": "jing_2009_fig_1_activation_medium_de_ionized_water",
+  "species_latin": "Danio rerio",
+  "species_common": "Zebrafish",
+  "treatment_category": "extender",
+  "treatment_name": "De-ionized water",
+  "motility_method": "CASA",
+  "sperm_state": "fresh",
+  "time_unit": "minutes",
+  "time_points": [
+    0.5,
+    1.0,
+    2.0,
+    5.0,
+    10.0,
+    15.0,
+    20.0
+  ],
+  "motility_pct": [
+    92.7,
+    84.9,
+    55.0,
+    45.0,
+    29.9,
+    19.8,
+    3.3
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1016/j.aquaculture.2009.02.027",
+  "source_authors": "Jing R. et al.",
+  "source_year": 2009,
+  "source_figure": "Fig 1 Activation Medium",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

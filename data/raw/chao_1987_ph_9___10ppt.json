@@ -1,0 +1,32 @@
+{
+  "curve_id": "chao_1987_ph_9___10ppt",
+  "species_latin": "Oreochromis sp.",
+  "species_common": "Red tilapia",
+  "treatment_category": "activation_media",
+  "treatment_name": "Activation at pH 9 - 10ppt",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    0,
+    120,
+    240,
+    360,
+    480
+  ],
+  "motility_pct": [
+    91.0,
+    91.0,
+    80.0,
+    80.0,
+    60.0
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1111/j.1095-8649.1987.tb05737.x",
+  "source_authors": "Chao N.-H. et al.",
+  "source_year": 1987,
+  "source_figure": "Fig 2",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

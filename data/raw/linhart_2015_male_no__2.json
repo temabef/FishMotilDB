@@ -1,0 +1,30 @@
+{
+  "curve_id": "linhart_2015_male_no__2",
+  "species_latin": "Cyprinus carpio",
+  "species_common": "Common Carp",
+  "treatment_category": "control",
+  "treatment_name": "male No. 2 (distilled water)",
+  "motility_method": "CASA",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    15,
+    30,
+    45,
+    60
+  ],
+  "motility_pct": [
+    97.0,
+    91.6,
+    67.6,
+    30.4
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1111/jai.12736",
+  "source_authors": "Linhart O. et al.",
+  "source_year": 2015,
+  "source_figure": "Fig 1",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

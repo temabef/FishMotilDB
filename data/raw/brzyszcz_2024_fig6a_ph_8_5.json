@@ -1,0 +1,28 @@
+{
+  "curve_id": "brzyszcz_2024_fig6a_ph_8_5",
+  "species_latin": "Oncorhynchus mykiss",
+  "species_common": "Rainbow Trout",
+  "treatment_category": "disease_model",
+  "treatment_name": "Fig6a_pH_8.5",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "stored",
+  "time_unit": "hours",
+  "time_points": [
+    0.0,
+    24.0,
+    48.0
+  ],
+  "motility_pct": [
+    60.0,
+    85.0,
+    85.5
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/j.aquaculture.2023.740425",
+  "source_authors": "Brzyszcz A. et al.",
+  "source_year": 2024,
+  "source_figure": "Fig 2, 5, 6",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

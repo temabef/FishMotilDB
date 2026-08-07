@@ -1,0 +1,32 @@
+{
+  "curve_id": "jing_2009_fig_3_storage_medium_hbss",
+  "species_latin": "Danio rerio",
+  "species_common": "Zebrafish",
+  "treatment_category": "extender",
+  "treatment_name": "HBSS",
+  "motility_method": "CASA",
+  "sperm_state": "stored",
+  "time_unit": "hours",
+  "time_points": [
+    0.5,
+    2.0,
+    4.0,
+    10.0,
+    24.0
+  ],
+  "motility_pct": [
+    92.0,
+    86.7,
+    81.9,
+    66.8,
+    3.5
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1016/j.aquaculture.2009.02.027",
+  "source_authors": "Jing R. et al.",
+  "source_year": 2009,
+  "source_figure": "Fig 3 Storage Medium",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}

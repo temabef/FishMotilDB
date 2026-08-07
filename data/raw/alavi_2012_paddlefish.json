@@ -1,0 +1,36 @@
+{
+  "curve_id": "alavi_2012_paddlefish",
+  "species_latin": "Polyodon spathula",
+  "species_common": "Paddlefish",
+  "treatment_category": "control",
+  "treatment_name": "Paddlefish",
+  "motility_method": "Microscopy/Visual",
+  "sperm_state": "fresh",
+  "time_unit": "seconds",
+  "time_points": [
+    45,
+    60,
+    90,
+    120,
+    150,
+    180,
+    210
+  ],
+  "motility_pct": [
+    95.2,
+    90.0,
+    90.0,
+    90.0,
+    75.0,
+    60.0,
+    39.8
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1007/s11160-012-9270-x",
+  "source_authors": "Alavi S.M.H. et al.",
+  "source_year": 2012,
+  "source_figure": "Fig 3a",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified"
+}
