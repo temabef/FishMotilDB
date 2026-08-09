@@ -6,12 +6,12 @@
   "treatment_name": "Long-Term Post-Thaw",
   "motility_method": "CASA",
   "sperm_state": "thawed",
-  "time_unit": "hours",
+  "time_unit": "seconds",
   "time_points": [
     0.0,
-    2.0,
-    4.0,
-    6.0
+    7200.0,
+    14400.0,
+    21600.0
   ],
   "motility_pct": [
     55.7,
@@ -26,5 +26,8 @@
   "source_figure": "Fig 6B",
   "extraction_method": "webplotdigitizer",
   "curator": "Saheed Kolawole",
-  "quality_flag": "unverified"
+  "quality_flag": "unverified",
+  "experiment_type": "cold_storage",
+  "family": "Cyprinidae",
+  "habitat": "Freshwater"
 }

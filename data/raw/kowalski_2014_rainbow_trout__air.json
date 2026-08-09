@@ -6,20 +6,20 @@
   "treatment_name": "Rainbow trout (Air)",
   "motility_method": "Microscopy/Visual",
   "sperm_state": "stored",
-  "time_unit": "days",
+  "time_unit": "seconds",
   "time_points": [
-    1,
-    3,
-    6,
-    9,
-    12,
-    15,
-    18,
-    21,
-    24,
-    27,
-    30,
-    33
+    86400,
+    259200,
+    518400,
+    777600,
+    1036800,
+    1296000,
+    1555200,
+    1814400,
+    2073600,
+    2332800,
+    2592000,
+    2851200
   ],
   "motility_pct": [
     88.1,
@@ -42,5 +42,8 @@
   "source_figure": "Fig 1A",
   "extraction_method": "webplotdigitizer",
   "curator": "Saheed Kolawole",
-  "quality_flag": "unverified"
+  "quality_flag": "unverified",
+  "experiment_type": "cold_storage",
+  "family": "Salmonidae",
+  "habitat": "Diadromous"
 }

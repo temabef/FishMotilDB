@@ -1,0 +1,33 @@
+figure,treatment,time_value,time_unit,motility
+Fig 1,Activation,0,min,95
+Fig 1,Activation,1,min,95
+Fig 1,Activation,1.5,min,30
+Fig 1,Activation,2,min,10
+Fig 1,Activation,3,min,0
+Fig 2,Storage,0,hours,95
+Fig 2,Storage,6,hours,95
+Fig 2,Storage,24,hours,20
+Fig 2,Storage,36,hours,15
+Fig 2,Storage,48,hours,10
+Fig 2,Storage,60,hours,5
+Fig 2,Storage,72,hours,5
+Fig 2,Storage,84,hours,0
+Fig 6,Undiluted semen,0,hours,95
+Fig 6,Undiluted semen,6,hours,95
+Fig 6,Undiluted semen,24,hours,20
+Fig 6,Undiluted semen,36,hours,15
+Fig 6,Undiluted semen,48,hours,10
+Fig 6,Undiluted semen,60,hours,5
+Fig 6,Undiluted semen,72,hours,5
+Fig 6,Undiluted semen,84,hours,0
+Fig 6,Undiluted semen,96,hours,0
+Fig 6,Diluted semen,0,hours,85
+Fig 6,Diluted semen,6,hours,85
+Fig 6,Diluted semen,24,hours,45
+Fig 6,Diluted semen,36,hours,40
+Fig 6,Diluted semen,48,hours,20
+Fig 6,Diluted semen,60,hours,20
+Fig 6,Diluted semen,72,hours,18
+Fig 6,Diluted semen,84,hours,12
+Fig 6,Diluted semen,96,hours,3
+Fig 6,Diluted semen,108,hours,0

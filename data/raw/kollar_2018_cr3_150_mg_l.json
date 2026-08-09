@@ -6,16 +6,16 @@
   "treatment_name": "Cr3+ 150 mg/L",
   "motility_method": "CASA",
   "sperm_state": "fresh",
-  "time_unit": "minutes",
+  "time_unit": "seconds",
   "time_points": [
-    30,
-    60,
-    90,
-    120,
-    150,
-    180,
-    210,
-    240
+    1800,
+    3600,
+    5400,
+    7200,
+    9000,
+    10800,
+    12600,
+    14400
   ],
   "motility_pct": [
     37.5,
@@ -34,5 +34,8 @@
   "source_figure": "Cr3+ Exposure",
   "extraction_method": "webplotdigitizer",
   "curator": "Saheed Kolawole",
-  "quality_flag": "unverified"
+  "quality_flag": "unverified",
+  "experiment_type": "toxicity_equilibration",
+  "family": "Cyprinidae",
+  "habitat": "Freshwater"
 }

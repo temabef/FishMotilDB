@@ -1,0 +1,25 @@
+Time_days,Method,Motility_Type,Percent_Motile_Cells,Experiment_Type
+1,Week 1 Cold,total,40.4,cold_storage
+3,Week 1 Cold,total,29.0,cold_storage
+6,Week 1 Cold,total,25.6,cold_storage
+1,Week 1 Cold,progressive,25.0,cold_storage
+3,Week 1 Cold,progressive,22.9,cold_storage
+6,Week 1 Cold,progressive,20.9,cold_storage
+1,Week 2 Cold,total,56.3,cold_storage
+3,Week 2 Cold,total,38.7,cold_storage
+6,Week 2 Cold,total,41.5,cold_storage
+1,Week 2 Cold,progressive,49.0,cold_storage
+3,Week 2 Cold,progressive,33.2,cold_storage
+6,Week 2 Cold,progressive,37.6,cold_storage
+1,Week 1 Cryo,total,9.9,toxicity_equilibration
+3,Week 1 Cryo,total,4.2,toxicity_equilibration
+6,Week 1 Cryo,total,5.2,toxicity_equilibration
+1,Week 1 Cryo,progressive,7.5,toxicity_equilibration
+3,Week 1 Cryo,progressive,2.5,toxicity_equilibration
+6,Week 1 Cryo,progressive,4.0,toxicity_equilibration
+1,Week 2 Cryo,total,5.8,toxicity_equilibration
+3,Week 2 Cryo,total,5.6,toxicity_equilibration
+6,Week 2 Cryo,total,4.4,toxicity_equilibration
+1,Week 2 Cryo,progressive,5.7,toxicity_equilibration
+3,Week 2 Cryo,progressive,4.9,toxicity_equilibration
+6,Week 2 Cryo,progressive,3.9,toxicity_equilibration

@@ -6,11 +6,11 @@
   "treatment_name": "Fig6b_pH_7.5_50mM_Lactic",
   "motility_method": "Microscopy/Visual",
   "sperm_state": "stored",
-  "time_unit": "hours",
+  "time_unit": "seconds",
   "time_points": [
     0.0,
-    24.0,
-    48.0
+    86400.0,
+    172800.0
   ],
   "motility_pct": [
     81.2,
@@ -24,5 +24,8 @@
   "source_figure": "Fig 2, 5, 6",
   "extraction_method": "webplotdigitizer",
   "curator": "Saheed Kolawole",
-  "quality_flag": "unverified"
+  "quality_flag": "unverified",
+  "experiment_type": "cold_storage",
+  "family": "Salmonidae",
+  "habitat": "Diadromous"
 }

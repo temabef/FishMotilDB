@@ -6,14 +6,14 @@
   "treatment_name": "E1",
   "motility_method": "Microscopy/Visual",
   "sperm_state": "stored",
-  "time_unit": "hours",
+  "time_unit": "seconds",
   "time_points": [
-    12,
-    24,
-    36,
-    48,
-    60,
-    72
+    43200,
+    86400,
+    129600,
+    172800,
+    216000,
+    259200
   ],
   "motility_pct": [
     79.4,
@@ -30,5 +30,8 @@
   "source_figure": "Table 3",
   "extraction_method": "webplotdigitizer",
   "curator": "Saheed Kolawole",
-  "quality_flag": "unverified"
+  "quality_flag": "unverified",
+  "experiment_type": "cold_storage",
+  "family": "Salmonidae",
+  "habitat": "Diadromous"
 }

@@ -1,0 +1,29 @@
+{
+  "curve_id": "sayyari_2024_fish_3_total",
+  "species_latin": "Oryzias latipes",
+  "species_common": "Japanese medaka",
+  "treatment_category": "control",
+  "treatment_name": "Fish 3",
+  "motility_method": "microscopy",
+  "sperm_state": "fresh",
+  "experiment_type": "activation",
+  "time_unit": "seconds",
+  "time_points": [
+    10,
+    1810
+  ],
+  "motility_pct": [
+    73.3,
+    25.8
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1038/s41598-024-65376-8",
+  "source_authors": "Sayyari A.",
+  "source_year": 2024,
+  "source_figure": "Fig 4",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified",
+  "family": "Adrianichthyidae",
+  "habitat": "Freshwater"
+}

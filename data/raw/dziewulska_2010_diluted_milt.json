@@ -1,0 +1,35 @@
+{
+  "curve_id": "dziewulska_2010_diluted_milt",
+  "species_latin": "Salmo salar",
+  "species_common": "Atlantic salmon",
+  "treatment_category": "extender",
+  "treatment_name": "Diluted milt",
+  "motility_method": "casa",
+  "sperm_state": "fresh",
+  "experiment_type": "activation",
+  "time_unit": "seconds",
+  "time_points": [
+    7,
+    10,
+    15,
+    20,
+    25
+  ],
+  "motility_pct": [
+    93.7,
+    89.7,
+    78.3,
+    24.0,
+    2.9
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1111/j.1439-0426.2010.01538.x",
+  "source_authors": "Dziewulska K.",
+  "source_year": 2010,
+  "source_figure": "Fig 1h",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified",
+  "family": "Salmonidae",
+  "habitat": "Diadromous"
+}

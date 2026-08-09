@@ -1,0 +1,35 @@
+{
+  "curve_id": "baiandina_2021_male_1___1_10_dilution",
+  "species_latin": "Scophthalmus maximus",
+  "species_common": "Black Sea turbot",
+  "treatment_category": "control",
+  "treatment_name": "Male 1 - 1:10 Dilution",
+  "motility_method": "casa",
+  "sperm_state": "fresh",
+  "experiment_type": "activation",
+  "time_unit": "seconds",
+  "time_points": [
+    60,
+    300,
+    600,
+    900,
+    1200
+  ],
+  "motility_pct": [
+    66.6,
+    54.9,
+    67.1,
+    48.7,
+    76.2
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1088/1755-1315/937/2/022076",
+  "source_authors": "Baiandina Iu.",
+  "source_year": 2021,
+  "source_figure": "Fig 1b",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified",
+  "family": "Scophthalmidae",
+  "habitat": "Marine"
+}

@@ -4,8 +4,8 @@ This document tracks our development progress, achievements, and future ambition
 
 ## 📊 Current Status
 
-- **Total Papers Processed:** 64
-- **Total Curves Extracted:** 527
+- **Total Papers Processed:** 88
+- **Total Curves Extracted:** 654
 - **Current Version:** v2.0 (Vanilla JS Architecture)
 
 ---
@@ -15,14 +15,15 @@ This document tracks our development progress, achievements, and future ambition
 To prove the robustness of the architecture, we are systematically expanding across diverse fish taxa with unique sperm biology:
 1. **Zebrafish (*Danio rerio*) - DONE:** Proved the concept using a biomedical model organism with rapid (1-2 min) motility decay.
 2. **Carp (*Cyprinus carpio*) - DONE:** Successfully hit our 50-curve milestone! Proved the architecture handles advanced temporal scales (days/hours) and complex cryopreservation equilibration toxicity.
-3. **Salmonids (e.g., Rainbow Trout, *Oncorhynchus mykiss*) - IN PROGRESS:** Crucial commercial species. We successfully introduced the first 3 curves for Trout! Known for highly concentrated sperm and very specific Potassium (K+) inhibition mechanisms.
+3. **Salmonids (e.g., Atlantic Salmon, *Salmo salar*) - IN PROGRESS:** Crucial commercial species. We successfully introduced the first curves for Salmon! Known for highly concentrated sperm and very specific Potassium (K+) inhibition mechanisms.
 4. **Sturgeons (*Acipenseridae*) - DONE:** Proved our architecture against non-teleost fish. Amassed over 100 curves!
 5. **Catfish (*Siluriformes*) - DONE:** Warm-water aquaculture staples with distinct dilution requirements. Over 70 curves extracted!
 6. **Characiformes (e.g., Tambaqui, Pacu) - DONE:** Major South American aquaculture species.
-7. **Marine Perciformes (e.g., Sea Bream, Sea Bass) - PLANNED:** Hugely important for European and Mediterranean marine aquaculture.
-8. **Flatfish (e.g., Turbot, Halibut) - PLANNED:** Highly valuable marine species with unique salinity-dependent activation.
+7. **Marine Perciformes (e.g., Gilthead Seabream, European Seabass) - IN PROGRESS:** Hugely important for European and Mediterranean marine aquaculture. We have successfully extracted Seabream and Seabass curves!
+8. **Flatfish (e.g., Black Sea Turbot, *Scophthalmus maximus*) - IN PROGRESS:** Highly valuable marine species with unique salinity-dependent activation. We have successfully extracted 6 Turbot curves!
 9. **Tilapia (*Cichlidae*) - IN PROGRESS:** Global food-security staples with distinct motility kinetics.
-10. **Eels (*Anguillidae*) - PLANNED:** Fascinating reproductive biology and notoriously challenging artificial reproduction.
+10. **Eels (*Anguillidae*) - DONE:** Fascinating reproductive biology and notoriously challenging artificial reproduction. We have successfully extracted our first Eel curve!
+11. **Cod-like Fishes (*Gadiformes*) - IN PROGRESS:** Includes important cold-water marine species like Hake. We have successfully extracted 5 European Hake curves!
 
 ---
 
@@ -58,7 +59,11 @@ Once the database reaches critical mass, we will introduce a "Meta-Analysis Mode
 *Target: 100+ Curves*
 By leveraging our structured dataset, we plan to implement a predictive algorithm. A researcher could input a hypothetical cryoprotectant mixture, and the AI will mathematically predict and draw the motility decline curve before the experiment is even conducted in the lab.
 
-### 3. Public Deployment & Vercel Hosting
+### 3. Pre-Publication Repository Cleanup
+*Target: Pre-Deployment*
+Before making the GitHub repository public, we will configure a strict `.gitignore` to hide all internal/proprietary documentation from the public domain. This includes blocking `MANUSCRIPT_NOTES.md`, `ROADMAP.md`, `AI_WORKFLOW.md`, the `docs/assets/digitization_proofs/` directory, and internal Python scripts, ensuring only the `web/` dashboard and `data/raw/` JSONs are published.
+
+### 4. Public Deployment & Vercel Hosting
 Because our v2.0 architecture is entirely static HTML/JS/CSS, we will deploy the final application to **Vercel's Hobby Tier**. This guarantees massive bandwidth, zero maintenance costs, and a permanent, highly accessible home for the global research community to query the data.
 
 ### 4. Phase 4: FishSpermMorphoDB (Computer Vision & Morphology)

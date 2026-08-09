@@ -6,12 +6,12 @@
   "treatment_name": "Control",
   "motility_method": "Microscopy/Visual",
   "sperm_state": "thawed",
-  "time_unit": "minutes",
+  "time_unit": "seconds",
   "time_points": [
     0,
-    15,
-    60,
-    120
+    900,
+    3600,
+    7200
   ],
   "motility_pct": [
     51.8,
@@ -26,5 +26,8 @@
   "source_figure": "Fig 1A",
   "extraction_method": "webplotdigitizer",
   "curator": "Saheed Kolawole",
-  "quality_flag": "unverified"
+  "quality_flag": "unverified",
+  "experiment_type": "toxicity_equilibration",
+  "family": "Salmonidae",
+  "habitat": "Diadromous"
 }

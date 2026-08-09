@@ -48,5 +48,8 @@
   "source_figure": "Fig 3",
   "extraction_method": "webplotdigitizer",
   "curator": "Saheed Kolawole",
-  "quality_flag": "unverified"
+  "quality_flag": "unverified",
+  "experiment_type": "activation",
+  "family": "Ictaluridae",
+  "habitat": "Freshwater"
 }

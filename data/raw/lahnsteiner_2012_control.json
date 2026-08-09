@@ -1,0 +1,37 @@
+{
+  "curve_id": "lahnsteiner_2012_control",
+  "species_latin": "Sparus aurata",
+  "species_common": "Gilthead seabream",
+  "treatment_category": "control",
+  "treatment_name": "Seawater Activation",
+  "motility_method": "casa",
+  "sperm_state": "fresh",
+  "experiment_type": "activation",
+  "time_unit": "seconds",
+  "time_points": [
+    9,
+    90,
+    180,
+    360,
+    720,
+    2880
+  ],
+  "motility_pct": [
+    81.4,
+    46.5,
+    43.8,
+    41.1,
+    40.3,
+    25.1
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/j.aquaculture.2012.09.034",
+  "source_authors": "Lahnsteiner F.",
+  "source_year": 2012,
+  "source_figure": "Fig 1b",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified",
+  "family": "Sparidae",
+  "habitat": "Marine"
+}

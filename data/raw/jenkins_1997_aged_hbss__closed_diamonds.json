@@ -6,12 +6,12 @@
   "treatment_name": "Aged HBSS (Closed Diamonds) (Cold Storage 4\u00b0C)",
   "motility_method": "Microscopy/Visual",
   "sperm_state": "stored",
-  "time_unit": "days",
+  "time_unit": "seconds",
   "time_points": [
     0,
-    1,
-    2,
-    3
+    86400,
+    172800,
+    259200
   ],
   "motility_pct": [
     60.0,
@@ -26,5 +26,8 @@
   "source_figure": "Fig 1",
   "extraction_method": "webplotdigitizer",
   "curator": "Saheed Kolawole",
-  "quality_flag": "unverified"
+  "quality_flag": "unverified",
+  "experiment_type": "cold_storage",
+  "family": "Ictaluridae",
+  "habitat": "Freshwater"
 }

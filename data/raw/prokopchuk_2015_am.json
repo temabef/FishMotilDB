@@ -52,5 +52,8 @@
   "source_figure": "Fig 2",
   "extraction_method": "raw_data",
   "curator": "Saheed Kolawole",
-  "quality_flag": "unverified"
+  "quality_flag": "unverified",
+  "experiment_type": "activation",
+  "family": "Acipenseridae",
+  "habitat": "Freshwater"
 }

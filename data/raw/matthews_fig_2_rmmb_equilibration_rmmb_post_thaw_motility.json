@@ -6,17 +6,17 @@
   "treatment_name": "RMMB Post-thaw Motility",
   "motility_method": "CASA",
   "sperm_state": "cryopreserved",
-  "time_unit": "minutes",
+  "time_unit": "seconds",
   "time_points": [
-    0.5,
-    1.0,
-    2.0,
-    5.0,
-    10.0,
-    15.0,
     30.0,
-    45.0,
-    60.0
+    60.0,
+    120.0,
+    300.0,
+    600.0,
+    900.0,
+    1800.0,
+    2700.0,
+    3600.0
   ],
   "motility_pct": [
     45.0,
@@ -36,5 +36,8 @@
   "source_figure": "Fig 2 RMMB Equilibration",
   "extraction_method": "ai_visual_estimate",
   "curator": "Antigravity AI",
-  "quality_flag": "unverified"
+  "quality_flag": "unverified",
+  "experiment_type": "toxicity_equilibration",
+  "family": "Cyprinidae",
+  "habitat": "Freshwater"
 }

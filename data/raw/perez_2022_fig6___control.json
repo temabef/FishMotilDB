@@ -1,0 +1,27 @@
+{
+  "curve_id": "perez_2022_fig6___control",
+  "species_latin": "Takifugu alboplumbeus",
+  "species_common": "Pufferfish",
+  "treatment_category": "control",
+  "treatment_name": "Fig6 - Control",
+  "motility_method": "microscopy",
+  "sperm_state": "fresh",
+  "experiment_type": "cold_storage",
+  "time_unit": "seconds",
+  "time_points": [
+    0
+  ],
+  "motility_pct": [
+    93.2
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/j.aquaculture.2022.738146",
+  "source_authors": "Perez L.",
+  "source_year": 2022,
+  "source_figure": "Fig6",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified",
+  "family": "Tetraodontidae",
+  "habitat": "Marine"
+}

@@ -1,0 +1,33 @@
+{
+  "curve_id": "borges_2026_seminal_plasma__progressive_motility",
+  "species_latin": "Dicentrarchus labrax",
+  "species_common": "European seabass",
+  "treatment_category": "control",
+  "treatment_name": "Seminal plasma",
+  "motility_method": "casa",
+  "sperm_state": "fresh",
+  "experiment_type": "cold_storage",
+  "time_unit": "seconds",
+  "time_points": [
+    0,
+    86400,
+    172800,
+    518400
+  ],
+  "motility_pct": [
+    53.0,
+    46.0,
+    47.6,
+    14.3
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1016/j.aqrep.2026.103605",
+  "source_authors": "Borges L.P.",
+  "source_year": 2026,
+  "source_figure": "Fig 1",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified",
+  "family": "Moronidae",
+  "habitat": "Marine"
+}

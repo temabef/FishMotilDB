@@ -1,0 +1,41 @@
+{
+  "curve_id": "alavi_2021_seawater_activation",
+  "species_latin": "Gadus morhua",
+  "species_common": "Atlantic cod",
+  "treatment_category": "control",
+  "treatment_name": "Seawater Activation",
+  "motility_method": "microscopy",
+  "sperm_state": "fresh",
+  "experiment_type": "activation",
+  "time_unit": "seconds",
+  "time_points": [
+    5,
+    15,
+    30,
+    60,
+    90,
+    120,
+    200,
+    360
+  ],
+  "motility_pct": [
+    100,
+    91,
+    85,
+    70,
+    60,
+    60,
+    27,
+    5
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1007/s10695-020-00915-4",
+  "source_authors": "Alavi S.M.H.",
+  "source_year": 2021,
+  "source_figure": "Fig 1a",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified",
+  "family": "Gadidae",
+  "habitat": "Marine"
+}

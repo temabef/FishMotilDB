@@ -6,16 +6,16 @@
   "treatment_name": "Panel E (pH 8.4)",
   "motility_method": "Microscopy/Visual",
   "sperm_state": "stored",
-  "time_unit": "minutes",
+  "time_unit": "seconds",
   "time_points": [
     0,
-    10,
-    20,
-    40,
-    60,
-    90,
-    120,
-    150
+    600,
+    1200,
+    2400,
+    3600,
+    5400,
+    7200,
+    9000
   ],
   "motility_pct": [
     0.0,
@@ -34,5 +34,8 @@
   "source_figure": "Fig 2 D-F",
   "extraction_method": "webplotdigitizer",
   "curator": "Saheed Kolawole",
-  "quality_flag": "unverified"
+  "quality_flag": "unverified",
+  "experiment_type": "toxicity_equilibration",
+  "family": "Salmonidae",
+  "habitat": "Diadromous"
 }

@@ -6,13 +6,13 @@
   "treatment_name": "Short-Term Post-Thaw",
   "motility_method": "CASA",
   "sperm_state": "thawed",
-  "time_unit": "minutes",
+  "time_unit": "seconds",
   "time_points": [
     0.0,
-    15.0,
-    30.0,
-    45.0,
-    60.0
+    900.0,
+    1800.0,
+    2700.0,
+    3600.0
   ],
   "motility_pct": [
     56.3,
@@ -28,5 +28,8 @@
   "source_figure": "Fig 6A",
   "extraction_method": "webplotdigitizer",
   "curator": "Saheed Kolawole",
-  "quality_flag": "unverified"
+  "quality_flag": "unverified",
+  "experiment_type": "toxicity_equilibration",
+  "family": "Cyprinidae",
+  "habitat": "Freshwater"
 }

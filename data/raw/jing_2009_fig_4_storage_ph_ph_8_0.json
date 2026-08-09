@@ -6,12 +6,12 @@
   "treatment_name": "pH 8.0",
   "motility_method": "CASA",
   "sperm_state": "stored",
-  "time_unit": "hours",
+  "time_unit": "seconds",
   "time_points": [
-    2.0,
-    4.0,
-    10.0,
-    24.0
+    7200.0,
+    14400.0,
+    36000.0,
+    86400.0
   ],
   "motility_pct": [
     84.9,
@@ -26,5 +26,8 @@
   "source_figure": "Fig 4 Storage pH",
   "extraction_method": "webplotdigitizer",
   "curator": "Saheed Kolawole",
-  "quality_flag": "unverified"
+  "quality_flag": "unverified",
+  "experiment_type": "cold_storage",
+  "family": "Cyprinidae",
+  "habitat": "Freshwater"
 }

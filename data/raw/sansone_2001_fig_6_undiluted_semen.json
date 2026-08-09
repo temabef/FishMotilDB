@@ -1,0 +1,43 @@
+{
+  "curve_id": "sansone_2001_fig_6_undiluted_semen",
+  "species_latin": "Dicentrarchus labrax",
+  "species_common": "European seabass",
+  "treatment_category": "control",
+  "treatment_name": "Undiluted semen",
+  "motility_method": "microscopy",
+  "sperm_state": "fresh",
+  "experiment_type": "cold_storage",
+  "time_unit": "seconds",
+  "time_points": [
+    0,
+    21600,
+    86400,
+    129600,
+    172800,
+    216000,
+    259200,
+    302400,
+    345600
+  ],
+  "motility_pct": [
+    95,
+    95,
+    20,
+    15,
+    10,
+    5,
+    5,
+    0,
+    0
+  ],
+  "motility_type": "progressive",
+  "source_doi": "10.1016/S0044-8486(01)00776-1",
+  "source_authors": "Sansone G.",
+  "source_year": 2001,
+  "source_figure": "Fig 6",
+  "extraction_method": "manual",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified",
+  "family": "Moronidae",
+  "habitat": "Marine"
+}

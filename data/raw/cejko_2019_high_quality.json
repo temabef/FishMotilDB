@@ -6,11 +6,11 @@
   "treatment_name": "ASP (High Quality Sperm)",
   "motility_method": "CASA",
   "sperm_state": "stored",
-  "time_unit": "hours",
+  "time_unit": "seconds",
   "time_points": [
     0,
-    1,
-    24
+    3600,
+    86400
   ],
   "motility_pct": [
     60.0,
@@ -24,5 +24,8 @@
   "source_figure": "Fig 1A",
   "extraction_method": "visual_ai",
   "curator": "Saheed Kolawole",
-  "quality_flag": "unverified"
+  "quality_flag": "unverified",
+  "experiment_type": "cold_storage",
+  "family": "Cyprinidae",
+  "habitat": "Freshwater"
 }

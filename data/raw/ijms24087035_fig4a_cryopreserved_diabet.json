@@ -23,10 +23,13 @@
   ],
   "motility_type": "progressive",
   "source_doi": "10.3390/ijms24087035",
-  "source_authors": "Diogo P, Martins G, Simão M, Marreiros A, Eufrásio AC, Cabrita E, Gavaia PJ.",
+  "source_authors": "Diogo P, Martins G, Sim\u00e3o M, Marreiros A, Eufr\u00e1sio AC, Cabrita E, Gavaia PJ.",
   "source_year": 2023,
   "source_figure": "Fig4A",
   "extraction_method": "webplotdigitizer",
   "curator": "Saheed Kolawole",
-  "quality_flag": "unverified"
+  "quality_flag": "unverified",
+  "experiment_type": "activation",
+  "family": "Cyprinidae",
+  "habitat": "Freshwater"
 }

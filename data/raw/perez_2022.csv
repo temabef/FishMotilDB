@@ -1,0 +1,122 @@
+Time_days,Method,Percent_Motile_Cells
+0,Fig4 - Control,91.8
+1,Fig4 - Control,84.5
+2,Fig4 - Control,88.0
+3,Fig4 - Control,88.0
+7,Fig4 - Control,82.0
+10,Fig4 - Control,84.0
+14,Fig4 - Control,81.0
+21,Fig4 - Control,30.5
+0,Fig4 - HCO3,91.8
+1,Fig4 - HCO3,90.5
+2,Fig4 - HCO3,87.5
+3,Fig4 - HCO3,86.0
+7,Fig4 - HCO3,78.5
+10,Fig4 - HCO3,71.5
+14,Fig4 - HCO3,65.5
+21,Fig4 - HCO3,22.5
+0,Fig4 - Mg,91.8
+1,Fig4 - Mg,91.5
+2,Fig4 - Mg,88.0
+3,Fig4 - Mg,85.0
+7,Fig4 - Mg,90.0
+10,Fig4 - Mg,84.0
+14,Fig4 - Mg,66.0
+21,Fig4 - Mg,29.5
+0,Fig5 - Control,86.8
+1,Fig5 - Control,95.0
+2,Fig5 - Control,88.5
+3,Fig5 - Control,87.5
+7,Fig5 - Control,91.0
+10,Fig5 - Control,90.0
+14,Fig5 - Control,74.5
+21,Fig5 - Control,92.5
+0,Fig5 - 1 mM MgCl2,86.8
+1,Fig5 - 1 mM MgCl2,92.5
+2,Fig5 - 1 mM MgCl2,88.0
+3,Fig5 - 1 mM MgCl2,83.5
+7,Fig5 - 1 mM MgCl2,88.5
+10,Fig5 - 1 mM MgCl2,81.5
+14,Fig5 - 1 mM MgCl2,77.0
+21,Fig5 - 1 mM MgCl2,80.5
+0,Fig5 - 2 mM MgCl2,86.8
+1,Fig5 - 2 mM MgCl2,92.0
+2,Fig5 - 2 mM MgCl2,84.0
+3,Fig5 - 2 mM MgCl2,84.0
+7,Fig5 - 2 mM MgCl2,89.5
+10,Fig5 - 2 mM MgCl2,88.5
+14,Fig5 - 2 mM MgCl2,74.5
+21,Fig5 - 2 mM MgCl2,75.0
+0,Fig6 - Control,93.2
+0,Fig6 - Treatment A (SLS/7.5),93.2
+1,Fig6 - Treatment A (SLS/7.5),90.5
+2,Fig6 - Treatment A (SLS/7.5),88.5
+3,Fig6 - Treatment A (SLS/7.5),87.0
+7,Fig6 - Treatment A (SLS/7.5),83.0
+10,Fig6 - Treatment A (SLS/7.5),62.0
+14,Fig6 - Treatment A (SLS/7.5),33.0
+21,Fig6 - Treatment A (SLS/7.5),5.0
+0,Fig6 - Treatment B (SLS/8.0),93.2
+1,Fig6 - Treatment B (SLS/8.0),82.0
+2,Fig6 - Treatment B (SLS/8.0),88.0
+3,Fig6 - Treatment B (SLS/8.0),87.5
+7,Fig6 - Treatment B (SLS/8.0),76.0
+10,Fig6 - Treatment B (SLS/8.0),68.5
+14,Fig6 - Treatment B (SLS/8.0),45.5
+21,Fig6 - Treatment B (SLS/8.0),3.0
+0,Fig6 - Treatment C (SLS/8.5),93.2
+1,Fig6 - Treatment C (SLS/8.5),81.5
+2,Fig6 - Treatment C (SLS/8.5),84.0
+3,Fig6 - Treatment C (SLS/8.5),90.5
+7,Fig6 - Treatment C (SLS/8.5),81.5
+10,Fig6 - Treatment C (SLS/8.5),61.5
+14,Fig6 - Treatment C (SLS/8.5),45.5
+21,Fig6 - Treatment C (SLS/8.5),3.5
+0,Fig6 - Treatment D (Mg1/7.5),93.2
+1,Fig6 - Treatment D (Mg1/7.5),83.0
+2,Fig6 - Treatment D (Mg1/7.5),86.0
+3,Fig6 - Treatment D (Mg1/7.5),95.0
+7,Fig6 - Treatment D (Mg1/7.5),88.0
+10,Fig6 - Treatment D (Mg1/7.5),71.5
+14,Fig6 - Treatment D (Mg1/7.5),38.0
+21,Fig6 - Treatment D (Mg1/7.5),5.5
+0,Fig6 - Treatment E (Mg1/8.0),93.2
+1,Fig6 - Treatment E (Mg1/8.0),86.5
+2,Fig6 - Treatment E (Mg1/8.0),88.5
+3,Fig6 - Treatment E (Mg1/8.0),92.0
+7,Fig6 - Treatment E (Mg1/8.0),84.0
+10,Fig6 - Treatment E (Mg1/8.0),73.5
+14,Fig6 - Treatment E (Mg1/8.0),40.5
+21,Fig6 - Treatment E (Mg1/8.0),4.5
+0,Fig6 - Treatment F (Mg1/8.5),93.2
+1,Fig6 - Treatment F (Mg1/8.5),90.0
+2,Fig6 - Treatment F (Mg1/8.5),87.5
+3,Fig6 - Treatment F (Mg1/8.5),90.5
+7,Fig6 - Treatment F (Mg1/8.5),84.5
+10,Fig6 - Treatment F (Mg1/8.5),74.5
+14,Fig6 - Treatment F (Mg1/8.5),36.0
+21,Fig6 - Treatment F (Mg1/8.5),4.5
+0,Fig6 - Treatment G (Mg2/7.5),93.2
+1,Fig6 - Treatment G (Mg2/7.5),89.0
+2,Fig6 - Treatment G (Mg2/7.5),90.0
+3,Fig6 - Treatment G (Mg2/7.5),90.0
+7,Fig6 - Treatment G (Mg2/7.5),84.5
+10,Fig6 - Treatment G (Mg2/7.5),86.5
+14,Fig6 - Treatment G (Mg2/7.5),73.5
+21,Fig6 - Treatment G (Mg2/7.5),5.0
+0,Fig6 - Treatment H (Mg2/8.0),93.2
+1,Fig6 - Treatment H (Mg2/8.0),89.5
+2,Fig6 - Treatment H (Mg2/8.0),86.5
+3,Fig6 - Treatment H (Mg2/8.0),94.0
+7,Fig6 - Treatment H (Mg2/8.0),89.5
+10,Fig6 - Treatment H (Mg2/8.0),57.0
+14,Fig6 - Treatment H (Mg2/8.0),33.5
+21,Fig6 - Treatment H (Mg2/8.0),5.0
+0,Fig6 - Treatment I (Mg2/8.5),93.2
+1,Fig6 - Treatment I (Mg2/8.5),89.5
+2,Fig6 - Treatment I (Mg2/8.5),87.0
+3,Fig6 - Treatment I (Mg2/8.5),90.0
+7,Fig6 - Treatment I (Mg2/8.5),82.5
+10,Fig6 - Treatment I (Mg2/8.5),27.0
+14,Fig6 - Treatment I (Mg2/8.5),18.0
+21,Fig6 - Treatment I (Mg2/8.5),2.0

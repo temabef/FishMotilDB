@@ -6,13 +6,13 @@
   "treatment_name": "E26",
   "motility_method": "CASA",
   "sperm_state": "stored",
-  "time_unit": "hours",
+  "time_unit": "seconds",
   "time_points": [
-    1.0,
-    12.0,
-    24.0,
-    36.0,
-    48.0
+    3600.0,
+    43200.0,
+    86400.0,
+    129600.0,
+    172800.0
   ],
   "motility_pct": [
     93.0,
@@ -28,5 +28,8 @@
   "source_figure": "Fig 2 Extender Optimization",
   "extraction_method": "raw_data",
   "curator": "Saheed Kolawole",
-  "quality_flag": "verified"
+  "quality_flag": "verified",
+  "experiment_type": "cold_storage",
+  "family": "Cyprinidae",
+  "habitat": "Freshwater"
 }

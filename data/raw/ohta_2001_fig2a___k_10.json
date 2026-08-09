@@ -1,0 +1,31 @@
+{
+  "curve_id": "ohta_2001_fig2a___k_10",
+  "species_latin": "Anguilla japonica",
+  "species_common": "Japanese eel",
+  "treatment_category": "extender",
+  "treatment_name": "Fig2a - K-10",
+  "motility_method": "microscopy",
+  "sperm_state": "fresh",
+  "experiment_type": "equilibration",
+  "time_unit": "seconds",
+  "time_points": [
+    0,
+    1800,
+    3600
+  ],
+  "motility_pct": [
+    53.5,
+    50.0,
+    72.2
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/S0044-8486(00)00597-4",
+  "source_authors": "Ohta H.",
+  "source_year": 2001,
+  "source_figure": "Fig 2",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified",
+  "family": "Anguillidae",
+  "habitat": "Diadromous"
+}

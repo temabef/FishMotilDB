@@ -6,21 +6,21 @@
   "treatment_name": "F/4",
   "motility_method": "CASA",
   "sperm_state": "fresh",
-  "time_unit": "hours",
+  "time_unit": "seconds",
   "time_points": [
     0,
-    1,
-    3,
-    6,
-    12,
-    18,
-    24,
-    36,
-    48,
-    72,
-    96,
-    120,
-    144
+    3600,
+    10800,
+    21600,
+    43200,
+    64800,
+    86400,
+    129600,
+    172800,
+    259200,
+    345600,
+    432000,
+    518400
   ],
   "motility_pct": [
     84.4,
@@ -44,5 +44,8 @@
   "source_figure": "Fig 1B",
   "extraction_method": "webplotdigitizer",
   "curator": "Saheed Kolawole",
-  "quality_flag": "unverified"
+  "quality_flag": "unverified",
+  "experiment_type": "cold_storage",
+  "family": "Cyprinidae",
+  "habitat": "Freshwater"
 }

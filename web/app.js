@@ -54,19 +54,19 @@ function populateFilters() {
     const species = new Set();
     const categories = new Set();
     const treatments = new Set();
-    const timeUnits = new Set();
+    const experimentTypes = new Set();
 
     database.forEach(curve => {
         species.add(curve.species_latin);
         categories.add(curve.treatment_category);
         treatments.add(curve.treatment_name);
-        if(curve.time_unit) timeUnits.add(curve.time_unit);
+        if(curve.experiment_type) experimentTypes.add(curve.experiment_type);
     });
 
     populateSelect('species-filter', species, true);
     populateSelect('category-filter', categories, true);
     populateSelect('treatment-filter', treatments, true);
-    populateSelect('time-unit-filter', timeUnits, false);
+    populateSelect('experiment-type-filter', experimentTypes, false);
 }
 
 function populateSelect(elementId, itemsSet, hasDefaultAll = true) {
@@ -87,7 +87,7 @@ function populateSelect(elementId, itemsSet, hasDefaultAll = true) {
 }
 
 function setupEventListeners() {
-    ['species-filter', 'category-filter', 'treatment-filter', 'time-unit-filter'].forEach(id => {
+    ['species-filter', 'category-filter', 'treatment-filter', 'experiment-type-filter'].forEach(id => {
         document.getElementById(id).addEventListener('change', renderDashboard);
     });
 
@@ -156,14 +156,14 @@ function getFilteredData() {
     const species = document.getElementById('species-filter').value;
     const category = document.getElementById('category-filter').value;
     const treatment = document.getElementById('treatment-filter').value;
-    const timeUnit = document.getElementById('time-unit-filter').value;
+    const experimentType = document.getElementById('experiment-type-filter').value;
 
     return database.filter(curve => {
         const matchSpecies = species === 'all' || curve.species_latin === species;
         const matchCategory = category === 'all' || curve.treatment_category === category;
         const matchTreatment = treatment === 'all' || curve.treatment_name === treatment;
-        const matchTimeUnit = timeUnit === 'all' || curve.time_unit === timeUnit;
-        return matchSpecies && matchCategory && matchTreatment && matchTimeUnit;
+        const matchExpType = experimentType === 'all' || curve.experiment_type === experimentType;
+        return matchSpecies && matchCategory && matchTreatment && matchExpType;
     });
 }
 
@@ -237,7 +237,20 @@ function renderChart(data) {
                     titleColor: '#f8fafc',
                     bodyColor: '#e2e8f0',
                     borderColor: 'rgba(255,255,255,0.1)',
-                    borderWidth: 1
+                    borderWidth: 1,
+                    callbacks: {
+                        title: function(context) {
+                            let value = context[0].parsed.x;
+                            let formatted = value + 's';
+                            if (value >= 86400) formatted += ` (${(value/86400).toFixed(2)} days)`;
+                            else if (value >= 3600) formatted += ` (${(value/3600).toFixed(2)} hours)`;
+                            else if (value >= 60) formatted += ` (${(value/60).toFixed(1)} min)`;
+                            return `Time: ${formatted}`;
+                        },
+                        label: function(context) {
+                            return `${context.dataset.label}: ${context.parsed.y}% Motility`;
+                        }
+                    }
                 }
             },
             scales: {
@@ -249,7 +262,16 @@ function renderChart(data) {
                         color: '#94a3b8'
                     },
                     grid: { color: 'rgba(255,255,255,0.05)' },
-                    ticks: { color: '#94a3b8' }
+                    ticks: { 
+                        color: '#94a3b8',
+                        callback: function(value) {
+                            if (value === 0) return '0';
+                            if (value >= 86400) return (value / 86400).toFixed(1) + 'd';
+                            if (value >= 3600) return (value / 3600).toFixed(1) + 'h';
+                            if (value >= 300) return (value / 60).toFixed(0) + 'm';
+                            return value + 's';
+                        }
+                    }
                 },
                 y: {
                     title: {
@@ -329,17 +351,24 @@ function toggleAllCurves() {
 }
 
 function getXAxisLabel() {
-    const timeUnit = document.getElementById('time-unit-filter').value;
-    if (timeUnit === 'seconds') return 'Time Post-Activation (Seconds)';
-    if (timeUnit === 'minutes') return 'Equilibration Time (Minutes)';
-    if (timeUnit === 'hours') return 'Storage Time (Hours)';
-    if (timeUnit === 'days') return 'Storage Time (Days)';
-    return 'Time (Mixed Units - Please Filter)';
+    const expType = document.getElementById('experiment-type-filter').value;
+    if (expType === 'activation') return 'Time Post-Activation (Dynamic Scale)';
+    if (expType === 'toxicity_equilibration') return 'Equilibration Time (Dynamic Scale)';
+    if (expType === 'cold_storage') return 'Storage Time (Dynamic Scale)';
+    return 'Time (Dynamic Scale)';
 }
 
 function renderTable(data) {
     const tbody = document.getElementById('metadata-body');
     tbody.innerHTML = ''; // clear
+
+    function formatTime(s) {
+        if (s === null || s === undefined) return 'N/A';
+        if (s >= 86400) return (s / 86400).toFixed(1) + 'd';
+        if (s >= 3600) return (s / 3600).toFixed(1) + 'h';
+        if (s >= 60) return (s / 60).toFixed(1) + 'm';
+        return s + 's';
+    }
 
     data.forEach(curve => {
         const tr = document.createElement('tr');
@@ -347,11 +376,23 @@ function renderTable(data) {
         // Extract first author
         const author = curve.source_authors ? curve.source_authors.split(',')[0] : 'Unknown';
         
+        const mMax = curve.m_max !== undefined ? curve.m_max + '%' : 'N/A';
+        const tHalf = formatTime(curve.t_half);
+        const tEnd = formatTime(curve.t_end);
+        
         tr.innerHTML = `
             <td>${author} et al. (${curve.source_year})</td>
-            <td><i>${curve.species_latin}</i></td>
-            <td>${curve.treatment_name} <span style="font-size: 11px; color: #94a3b8;">(${curve.treatment_category})</span></td>
+            <td>
+                <i>${curve.species_latin}</i><br>
+                <span style="font-size: 11px; color: #94a3b8;">${curve.family || 'Unknown'} | ${curve.habitat || 'Unknown'}</span>
+            </td>
+            <td>${curve.treatment_name} <br><span style="font-size: 11px; color: #94a3b8;">(${curve.treatment_category})</span></td>
             <td>${curve.motility_method}</td>
+            <td>
+                <span style="font-size: 11px;"><b>M<sub>max</sub>:</b> ${mMax}</span><br>
+                <span style="font-size: 11px;"><b>T<sub>½</sub>:</b> ${tHalf}</span><br>
+                <span style="font-size: 11px;"><b>T<sub>end</sub>:</b> ${tEnd}</span>
+            </td>
             <td>
                 <a href="https://doi.org/${curve.source_doi}" target="_blank" class="btn-link">Read Paper ↗</a>
             </td>

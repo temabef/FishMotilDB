@@ -1,0 +1,35 @@
+{
+  "curve_id": "herranz_jusdado_2019_figure_2_20__c_still",
+  "species_latin": "Anguilla anguilla",
+  "species_common": "European eel",
+  "treatment_category": "control",
+  "treatment_name": "Figure 2 - 20 \u00b0C still",
+  "motility_method": "casa",
+  "sperm_state": "fresh",
+  "experiment_type": "cold_storage",
+  "time_unit": "seconds",
+  "time_points": [
+    3600,
+    86400,
+    172800,
+    259200,
+    604800
+  ],
+  "motility_pct": [
+    78,
+    53,
+    32,
+    8,
+    0
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/j.aquaculture.2019.03.019",
+  "source_authors": "Herranz-Jusdado J.G.",
+  "source_year": 2019,
+  "source_figure": "Figure 2",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified",
+  "family": "Anguillidae",
+  "habitat": "Diadromous"
+}

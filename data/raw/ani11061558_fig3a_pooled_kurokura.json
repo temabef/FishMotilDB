@@ -6,10 +6,10 @@
   "treatment_name": "Pooled Kurokura",
   "motility_method": "CASA",
   "sperm_state": "fresh",
-  "time_unit": "hours",
+  "time_unit": "seconds",
   "time_points": [
-    15.96,
-    24.83
+    57456.0,
+    89388.0
   ],
   "motility_pct": [
     2.85,
@@ -17,10 +17,13 @@
   ],
   "motility_type": "progressive",
   "source_doi": "10.3390/ani11061558",
-  "source_authors": "Cheng Y, Franěk R, Rodina M, Xin M, Cosson J, Zhang S, Linhart O.",
+  "source_authors": "Cheng Y, Fran\u00c4\u203ak R, Rodina M, Xin M, Cosson J, Zhang S, Linhart O.",
   "source_year": 2021,
   "source_figure": "Fig3A",
   "extraction_method": "webplotdigitizer",
   "curator": "Saheed Kolawole",
-  "quality_flag": "unverified"
+  "quality_flag": "unverified",
+  "experiment_type": "cold_storage",
+  "family": "Cyprinidae",
+  "habitat": "Freshwater"
 }

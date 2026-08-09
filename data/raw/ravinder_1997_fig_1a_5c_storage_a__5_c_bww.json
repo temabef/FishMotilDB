@@ -6,19 +6,19 @@
   "treatment_name": "(a) 5\u00b0C_BWW",
   "motility_method": "CASA",
   "sperm_state": "stored",
-  "time_unit": "hours",
+  "time_unit": "seconds",
   "time_points": [
     0,
-    4,
-    8,
-    12,
-    16,
-    24,
-    36,
-    48,
-    60,
-    72,
-    84
+    14400,
+    28800,
+    43200,
+    57600,
+    86400,
+    129600,
+    172800,
+    216000,
+    259200,
+    302400
   ],
   "motility_pct": [
     88.0,
@@ -40,5 +40,8 @@
   "source_figure": "Fig 1a 5C Storage",
   "extraction_method": "webplotdigitizer",
   "curator": "Saheed Kolawole",
-  "quality_flag": "unverified"
+  "quality_flag": "unverified",
+  "experiment_type": "cold_storage",
+  "family": "Cyprinidae",
+  "habitat": "Freshwater"
 }

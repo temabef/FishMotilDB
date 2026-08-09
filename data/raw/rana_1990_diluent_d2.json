@@ -1,0 +1,35 @@
+{
+  "curve_id": "rana_1990_diluent_d2",
+  "species_latin": "Oreochromis niloticus",
+  "species_common": "Nile tilapia",
+  "treatment_category": "extender",
+  "treatment_name": "Diluent D2",
+  "motility_method": "microscopy",
+  "sperm_state": "fresh",
+  "experiment_type": "toxicity_equilibration",
+  "time_unit": "seconds",
+  "time_points": [
+    900,
+    1800,
+    2700,
+    3600,
+    5400
+  ],
+  "motility_pct": [
+    14,
+    11,
+    4,
+    0,
+    0
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1111/j.1365-2109.1990.tb00379.x",
+  "source_authors": "Rana K.J.",
+  "source_year": 1990,
+  "source_figure": "Table 2",
+  "extraction_method": "manual_transcription",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified",
+  "family": "Cichlidae",
+  "habitat": "Freshwater"
+}

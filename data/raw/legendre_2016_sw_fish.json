@@ -1,0 +1,39 @@
+{
+  "curve_id": "legendre_2016_sw_fish",
+  "species_latin": "Sarotherodon melanotheron heudelotii",
+  "species_common": "Blackchin tilapia",
+  "treatment_category": "salinity_acclimation",
+  "treatment_name": "SW Fish",
+  "motility_method": "microscopy",
+  "sperm_state": "fresh",
+  "experiment_type": "activation",
+  "time_unit": "seconds",
+  "time_points": [
+    0,
+    1800,
+    3600,
+    5400,
+    7200,
+    9000,
+    10800
+  ],
+  "motility_pct": [
+    88.3,
+    73.3,
+    46.6,
+    36.6,
+    19.0,
+    6.6,
+    3.6
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/j.theriogenology.2016.04.066",
+  "source_authors": "Legendre M.",
+  "source_year": 2016,
+  "source_figure": "Fig 12",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified",
+  "family": "Cichlidae",
+  "habitat": "Estuarine"
+}

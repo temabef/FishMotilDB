@@ -1,0 +1,35 @@
+{
+  "curve_id": "malahoua_2026_dmso_10",
+  "species_latin": "Oreochromis niloticus",
+  "species_common": "Nile tilapia",
+  "treatment_category": "cryoprotectant",
+  "treatment_name": "DMSO 10%",
+  "motility_method": "microscopy",
+  "sperm_state": "fresh",
+  "experiment_type": "toxicity_equilibration",
+  "time_unit": "seconds",
+  "time_points": [
+    0,
+    7200,
+    14400,
+    21600,
+    86400
+  ],
+  "motility_pct": [
+    67.5,
+    62.5,
+    22.5,
+    0.0,
+    0.0
+  ],
+  "motility_type": "total",
+  "source_doi": "10.36347/sajb.2026.v14i01.007",
+  "source_authors": "Malahoua K.V.P.",
+  "source_year": 2026,
+  "source_figure": "Table 2",
+  "extraction_method": "manual_transcription",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified",
+  "family": "Cichlidae",
+  "habitat": "Freshwater"
+}

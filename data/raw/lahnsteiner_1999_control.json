@@ -26,5 +26,8 @@
   "source_figure": "Table 1",
   "extraction_method": "manual",
   "curator": "Saheed Kolawole",
-  "quality_flag": "unverified"
+  "quality_flag": "unverified",
+  "experiment_type": "activation",
+  "family": "Cyprinidae",
+  "habitat": "Freshwater"
 }

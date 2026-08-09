@@ -1,0 +1,41 @@
+{
+  "curve_id": "perez_2022_fig5___1_mm_mgcl2",
+  "species_latin": "Takifugu alboplumbeus",
+  "species_common": "Pufferfish",
+  "treatment_category": "extender",
+  "treatment_name": "Fig5 - 1 mM MgCl2",
+  "motility_method": "microscopy",
+  "sperm_state": "fresh",
+  "experiment_type": "cold_storage",
+  "time_unit": "seconds",
+  "time_points": [
+    0,
+    86400,
+    172800,
+    259200,
+    604800,
+    864000,
+    1209600,
+    1814400
+  ],
+  "motility_pct": [
+    86.8,
+    92.5,
+    88.0,
+    83.5,
+    88.5,
+    81.5,
+    77.0,
+    80.5
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/j.aquaculture.2022.738146",
+  "source_authors": "Perez L.",
+  "source_year": 2022,
+  "source_figure": "Fig5",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified",
+  "family": "Tetraodontidae",
+  "habitat": "Marine"
+}

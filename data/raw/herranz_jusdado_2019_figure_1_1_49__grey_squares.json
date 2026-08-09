@@ -1,0 +1,35 @@
+{
+  "curve_id": "herranz_jusdado_2019_figure_1_1_49__grey_squares",
+  "species_latin": "Anguilla anguilla",
+  "species_common": "European eel",
+  "treatment_category": "control",
+  "treatment_name": "Figure 1 - 1:49 (grey squares)",
+  "motility_method": "casa",
+  "sperm_state": "fresh",
+  "experiment_type": "cold_storage",
+  "time_unit": "seconds",
+  "time_points": [
+    3600,
+    86400,
+    172800,
+    259200,
+    604800
+  ],
+  "motility_pct": [
+    79,
+    68,
+    63,
+    52,
+    8
+  ],
+  "motility_type": "total",
+  "source_doi": "10.1016/j.aquaculture.2019.03.019",
+  "source_authors": "Herranz-Jusdado J.G.",
+  "source_year": 2019,
+  "source_figure": "Figure 1",
+  "extraction_method": "webplotdigitizer",
+  "curator": "Saheed Kolawole",
+  "quality_flag": "unverified",
+  "family": "Anguillidae",
+  "habitat": "Diadromous"
+}

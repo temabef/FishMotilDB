@@ -6,12 +6,12 @@
   "treatment_name": "Perchec solution + 20 min warming",
   "motility_method": "CASA",
   "sperm_state": "stored",
-  "time_unit": "days",
+  "time_unit": "seconds",
   "time_points": [
     0,
-    3,
-    6,
-    9
+    259200,
+    518400,
+    777600
   ],
   "motility_pct": [
     75.0,
@@ -26,5 +26,8 @@
   "source_figure": "Fig 2A Transposed",
   "extraction_method": "webplotdigitizer",
   "curator": "Saheed Kolawole",
-  "quality_flag": "unverified"
+  "quality_flag": "unverified",
+  "experiment_type": "cold_storage",
+  "family": "Cyprinidae",
+  "habitat": "Freshwater"
 }

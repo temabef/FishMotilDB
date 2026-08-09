@@ -6,15 +6,15 @@
   "treatment_name": "Glycerol 5%",
   "motility_method": "CASA",
   "sperm_state": "fresh",
-  "time_unit": "minutes",
+  "time_unit": "seconds",
   "time_points": [
-    5.0,
-    15.0,
-    30.0,
-    45.0,
-    60.0,
-    75.0,
-    90.0
+    300.0,
+    900.0,
+    1800.0,
+    2700.0,
+    3600.0,
+    4500.0,
+    5400.0
   ],
   "motility_pct": [
     75.0,
@@ -32,5 +32,8 @@
   "source_figure": "Fig2",
   "extraction_method": "webplotdigitizer",
   "curator": "Saheed Kolawole",
-  "quality_flag": "unverified"
+  "quality_flag": "unverified",
+  "experiment_type": "toxicity_equilibration",
+  "family": "Cyprinidae",
+  "habitat": "Freshwater"
 }

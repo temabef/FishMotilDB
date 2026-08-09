@@ -6,14 +6,14 @@
   "treatment_name": "Post-mortem storage",
   "motility_method": "CASA",
   "sperm_state": "stored",
-  "time_unit": "minutes",
+  "time_unit": "seconds",
   "time_points": [
     0,
-    20,
-    40,
-    60,
-    80,
-    100
+    1200,
+    2400,
+    3600,
+    4800,
+    6000
   ],
   "motility_pct": [
     88.2,
@@ -30,5 +30,8 @@
   "source_figure": "Fig 2b",
   "extraction_method": "webplotdigitizer",
   "curator": "Saheed Kolawole",
-  "quality_flag": "unverified"
+  "quality_flag": "unverified",
+  "experiment_type": "toxicity_equilibration",
+  "family": "Salmonidae",
+  "habitat": "Diadromous"
 }

@@ -6,16 +6,16 @@
   "treatment_name": "male 1 (50 mM NaCl)",
   "motility_method": "Microscopy/Visual",
   "sperm_state": "fresh",
-  "time_unit": "minutes",
+  "time_unit": "seconds",
   "time_points": [
-    0.2,
-    0.59,
-    1.1,
-    1.59,
-    2.08,
-    3.09,
-    4.1,
-    5.1
+    12.0,
+    35.4,
+    66.0,
+    95.4,
+    124.80000000000001,
+    185.39999999999998,
+    245.99999999999997,
+    306.0
   ],
   "motility_pct": [
     97.7,
@@ -34,5 +34,8 @@
   "source_figure": "Fig 4",
   "extraction_method": "webplotdigitizer",
   "curator": "Saheed Kolawole",
-  "quality_flag": "unverified"
+  "quality_flag": "unverified",
+  "experiment_type": "activation",
+  "family": "Cyprinidae",
+  "habitat": "Freshwater"
 }

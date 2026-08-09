@@ -6,15 +6,15 @@
   "treatment_name": "B_CuO_25_mg/L",
   "motility_method": "Microscopy/Visual",
   "sperm_state": "stored",
-  "time_unit": "hours",
+  "time_unit": "seconds",
   "time_points": [
     0,
-    2,
-    12,
-    24,
-    48,
-    72,
-    96
+    7200,
+    43200,
+    86400,
+    172800,
+    259200,
+    345600
   ],
   "motility_pct": [
     87.0,
@@ -32,5 +32,8 @@
   "source_figure": "Fig 1 A-C",
   "extraction_method": "webplotdigitizer",
   "curator": "Saheed Kolawole",
-  "quality_flag": "unverified"
+  "quality_flag": "unverified",
+  "experiment_type": "cold_storage",
+  "family": "Salmonidae",
+  "habitat": "Diadromous"
 }
